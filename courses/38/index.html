@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 38 机器学习导论 — 信息与计算科学学习站</title>
+<meta name="description" content="机器学习导论：共 7 章 26 节，前置 册01、册02、册15、册16、册05。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 38 · 机器学习导论</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="38-01"><span class="num">01</span><span class="ttl">学习问题与评估</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="38-02"><span class="num">02</span><span class="ttl">线性模型</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="38-03"><span class="num">03</span><span class="ttl">经典分类器</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="38-04"><span class="num">04</span><span class="ttl">集成学习</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="38-05"><span class="num">05</span><span class="ttl">无监督</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="38-06"><span class="num">06</span><span class="ttl">神经网络初步</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch07.html" data-ch-link="38-07"><span class="num">07</span><span class="ttl">实践陷阱</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="38" data-total="7"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 38</span></nav>
+<header class="page-head">
+<p class="kicker">篇八　综合与实践 · 册 38</p>
+<h1>机器学习导论</h1>
+<p class="lead">核心问题：风险、正则、集成、神经网络</p>
+<div class="meta-row"><span class="tag">7 章 · 26 节</span><span class="tag">4.3 万字</span><span class="tag">前置：<a href="../01/index.html">册 01 数学分析</a>、<a href="../02/index.html">册 02 高等代数</a>、<a href="../15/index.html">册 15 概率论</a>、<a href="../16/index.html">册 16 数理统计</a>、<a href="../05/index.html">册 05 Python 程序设计</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="38" data-total="7"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：如何从有限样本学出能泛化到新数据的规律，并量化它有多可信？<strong>框架树</strong>：</p>
+<ol>
+<li>学习问题与评估——经验风险、过拟合、交叉验证与偏差方差分解。</li>
+<li>线性模型——回归、岭与 Lasso、逻辑回归同属线性加损失加正则。</li>
+<li>经典分类器——KNN、朴素 Bayes、SVM 与核、决策树各押一种归纳偏置。</li>
+<li>集成学习——Bagging 降方差，Boosting 降偏差，随机森林与 GBDT 是代表。</li>
+<li>无监督——K-means 与层次聚类找群，PCA 降维保方差。</li>
+<li>神经网络初步——反向传播算梯度，优化器与正则管训练。</li>
+<li>实践陷阱——数据泄漏、类别不平衡、调参与早停决定成败下限。<strong>必会清单</strong>：偏差方差分解；交叉验证与泄漏防范；岭/Lasso 的几何与稀疏性；逻辑回归梯度推导；SVM 间隔与核技巧；决策树分裂准则；AdaBoost/GBDT 迭代思想；PCA 与 SVD 关系；反向传播链式法则推导；ROC/AUC 读法。<strong>速通顺序</strong>：先 1→2→3，再 4、5，6、7 后补但 7 必读；第 5 章 t-SNE 只记局限可跳读，第 6 章先会推两层网络梯度再看优化器细节。<strong>出处与连接</strong>：细节在册 38 第 1–7 章，册末「考点与丢分点」「自测」查泄漏与评估；前接<a class="xref" href="../01/index.html">册 01</a>/02/15/16/05，后供<a class="xref" href="../25/index.html">册 25</a> 数据分析、37 建模、29 可视化呈现。<strong>合并提醒</strong>：最小二乘/回归与<a class="xref" href="../16/index.html">册 16</a>/25/37 合并，此处只看正则与泛化增量；PCA 与<a class="xref" href="../20/index.html">册 20</a> SVD、<a class="xref" href="../02/index.html">册 02</a> 特征值合并；优化（梯度下降）与<a class="xref" href="../18/ch07.html">册 18 第 7 章</a>、37 第 3 章合并，此处看随机梯度与早停；交叉验证/ROC 与<a class="xref" href="../25/index.html">册 25</a> 第 3、4 章合并，只学一次。</li>
+</ol>
+<p><strong>深挖要点</strong>：第一难是泛化评估：训练误差低可能只是过拟合，数据泄漏（如先用全数据标准化、目标编码）会让交叉验证虚高，突破口是把预处理放进每折内部、按时间或个体分组切分。其次是线性模型与正则的几何：岭回归 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">L_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 收缩不置零、Lasso <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">L_1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 产生稀疏，逻辑回归梯度 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>p</mi><mo>−</mo><mi>y</mi><mo stretchy="false">)</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">(p-y)x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mord mathnormal">x</span></span></span></span> 要能手推，特征尺度不统一时正则惩罚不公平。第三难是偏差—方差与集成对应：Bagging 降方差、Boosting 降偏差，树深、学习率、迭代数共同决定过拟合点；SVM 的间隔与核、PCA 保方差不保类别可分也常被误读。典型任务：一是手推逻辑回归与岭回归梯度、算混淆矩阵与 AUC；二是编程做无泄漏的交叉验证、调参并比较基线；三是诊断类别不平衡与泄漏并给出修正方案。调参时先立简单基线再上复杂模型，若提升来自泄漏或偶然切分，换随机种子复测便会现形，这一步不可省略。过关标志：能设计可信评估、解释模型为何泛化或失效，而非只报一个准确率。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="38-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　学习问题与评估</h3><p class="ch-sum">经验风险、过拟合、交叉验证、偏差方差分解</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a><a href="ch01.html#s-1-4">1.4</a></span></span><span class="ch-side"><span>约 6,148 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="38-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　线性模型</h3><p class="ch-sum">线性回归、岭与 Lasso、逻辑回归、梯度推导</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a><a href="ch02.html#s-2-4">2.4</a></span></span><span class="ch-side"><span>约 4,929 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="38-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　经典分类器</h3><p class="ch-sum">KNN、朴素 Bayes、SVM 与核、决策树分裂准则</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a><a href="ch03.html#s-3-4">3.4</a></span></span><span class="ch-side"><span>约 5,654 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="38-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　集成学习</h3><p class="ch-sum">Bagging、随机森林、AdaBoost 与 GBDT</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a></span></span><span class="ch-side"><span>约 5,337 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="38-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　无监督</h3><p class="ch-sum">K-means、层次聚类、PCA、t-SNE 的局限</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a><a href="ch05.html#s-5-4">5.4</a></span></span><span class="ch-side"><span>约 5,478 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="38-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　神经网络初步</h3><p class="ch-sum">反向传播推导、激活函数、优化器、正则与 Dropout</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a><a href="ch06.html#s-6-4">6.4</a></span></span><span class="ch-side"><span>约 5,148 字</span></span></a><a class="chapter-item" href="ch07.html" data-card-ch="38-07"><span class="ch-no">07</span><span class="ch-main"><h3>第 7 章　实践陷阱</h3><p class="ch-sum">数据泄漏、类别不平衡、调参与早停</p><span class="ch-secs"><a href="ch07.html#s-7-1">7.1</a><a href="ch07.html#s-7-2">7.2</a><a href="ch07.html#s-7-3">7.3</a></span></span><span class="ch-side"><span>约 5,480 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../37/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：数学建模</span></a><a class="next" href="../39/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：软件工程/团队项目</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

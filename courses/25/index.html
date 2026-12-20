@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 25 数据分析/统计计算 — 信息与计算科学学习站</title>
+<meta name="description" content="数据分析/统计计算：共 6 章 17 节，前置 册15、册16、册05。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 25 · 数据分析_统计计算</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="25-01"><span class="num">01</span><span class="ttl">数据清洗与描述</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="25-02"><span class="num">02</span><span class="ttl">回归建模</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="25-03"><span class="num">03</span><span class="ttl">重采样</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="25-04"><span class="num">04</span><span class="ttl">模型评估</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="25-05"><span class="num">05</span><span class="ttl">可重复分析</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="25-06"><span class="num">06</span><span class="ttl">端到端案例</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="25" data-total="6"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 25</span></nav>
+<header class="page-head">
+<p class="kicker">篇六　信息与计算 · 册 25</p>
+<h1>数据分析/统计计算</h1>
+<p class="lead">核心问题：重采样、评估、可复现</p>
+<div class="meta-row"><span class="tag">6 章 · 17 节</span><span class="tag">3.6 万字</span><span class="tag">前置：<a href="../15/index.html">册 15 概率论</a>、<a href="../16/index.html">册 16 数理统计</a>、<a href="../05/index.html">册 05 Python 程序设计</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="25" data-total="6"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：面对真实脏数据，怎样走完清洗、建模、评估到可复现结论的完整链路。<strong>框架树</strong>：</p>
+<ol>
+<li>数据清洗与描述——缺失机制、异常值与分布诊断决定数据能否入模。</li>
+<li>回归建模——线性/广义线性模型、交互项与多重共线性。</li>
+<li>重采样——Bootstrap、交叉验证与置换检验估计不确定性与泛化误差。</li>
+<li>模型评估——ROC/AUC、校准、信息准则与嵌套模型比较。</li>
+<li>可重复分析——脚本化、环境锁定与报告自动化保证结果可复现。</li>
+<li>端到端案例——从原始表到结论的完整链路与常见坑。<strong>必会清单</strong>：MCAR/MAR/MNAR 区分；VIF 诊断共线性；Logistic 回归解释；Bootstrap 置信区间；<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 折交叉验证防泄漏；AUC 与校准的区别；AIC/BIC 选择；随机种子与环境记录。<strong>速通顺序</strong>：先 1→2→4 建建模评估线，再 3 补不确定性，最后 6 串全流程；第 5 章工具细节可边做边查，但脚本化与种子固定要从第一天执行。<strong>出处与连接</strong>：具体内容在册 25 第 1–6 章，册末有「考点与丢分点」「自测」；前置<a class="xref" href="../15/index.html">册 15</a>/16 推断、<a class="xref" href="../05/index.html">册 05</a> Pandas，后续连接<a class="xref" href="../29/index.html">册 29</a> 可视化表达、<a class="xref" href="../37/index.html">册 37</a> 建模与<a class="xref" href="../38/index.html">册 38</a> 机器学习。<strong>合并提醒</strong>：回归推断在<a class="xref" href="../16/index.html">册 16</a> 主学、最小二乘求解在<a class="xref" href="../19/index.html">册 19</a>/20 主学，此处只看数据流程与诊断增量；交叉验证、ROC 与<a class="xref" href="../38/index.html">册 38</a> 合并，<a class="xref" href="../38/index.html">册 38</a> 主学模型族，此处主学评估纪律；Bootstrap 承接<a class="xref" href="../15/index.html">册 15</a> 极限定理直觉。</li>
+</ol>
+<p><strong>深挖要点</strong>：最易翻车在数据泄漏：用全数据做标准化、特征选择再交叉验证，分数虚高；所有“从数据学参数”的步骤必须进训练折内，Pipeline 正是为此。第二，缺失与异常不问机制就删或填均值，MNAR 时结论系统性偏；先看缺失与变量的关系再选处理。第三，只报 AUC 不看校准与阈值代价，或把相关当因果、共线性下硬解释单个系数；VIF 高时系数符号都不可靠。典型任务：一是完成清洗、建模、交叉验证、评估的端到端脚本并固定随机种子；二是用 Bootstrap 给系数或 AUC 置信区间；三是诊断一份回归的残差、共线性与影响点并改模型。类别不平衡时准确率几乎无信息量，应看 PR 曲线、召回率与业务代价选阈值；时间序列数据更不能随机打乱划分，须按时间切分防未来信息泄漏到训练集。报告时还要给样本量与每类样本数，指标脱离分母无法复核。过关标志：换一份同结构新数据，脚本一键跑通且结论、区间、局限都说得清。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="25-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　数据清洗与描述</h3><p class="ch-sum">缺失机制、异常值、分布诊断</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a></span></span><span class="ch-side"><span>约 4,803 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="25-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　回归建模</h3><p class="ch-sum">线性与广义线性、交互项、多重共线</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a></span></span><span class="ch-side"><span>约 5,201 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="25-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　重采样</h3><p class="ch-sum">Bootstrap、交叉验证、置换检验</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a></span></span><span class="ch-side"><span>约 4,665 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="25-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　模型评估</h3><p class="ch-sum">ROC 与 AUC、校准、信息准则、嵌套比较</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a><a href="ch04.html#s-4-4">4.4</a></span></span><span class="ch-side"><span>约 5,805 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="25-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　可重复分析</h3><p class="ch-sum">脚本化、环境锁定、报告自动化</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a></span></span><span class="ch-side"><span>约 5,350 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="25-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　端到端案例</h3><p class="ch-sum">从原始表到结论的完整链路与常见坑</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a></span></span><span class="ch-side"><span>约 6,447 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../24/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：数字信号处理</span></a><a class="next" href="../26/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：控制论基础</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

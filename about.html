@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于本站 — 信息与计算科学学习站</title>
+<meta name="description" content="数据来源、更新说明、技术说明与致谢">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="index.html">首页</a><a href="framework.html">框架速通</a><a href="courses/index.html">全部册</a><a href="sprint/index.html">7 天速通</a><a href="terms.html">术语表</a><a href="about.html" aria-current="page">关于</a></nav>
+<form class="searchbox" action="search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#h-1"><span class="num">1</span><span class="ttl">数据来源</span></a><a href="#h-2"><span class="num">2</span><span class="ttl">更新说明</span></a><a href="#h-3"><span class="num">3</span><span class="ttl">技术说明</span></a><a href="#h-4"><span class="num">4</span><span class="ttl">使用提示</span></a><a href="#h-5"><span class="num">5</span><span class="ttl">致谢</span></a></nav></div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="courses/index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="index.html">首页</a></span><span>关于本站</span></nav>
+<header class="page-head"><h1>关于本站</h1></header>
+<article class="page-body">
+<p>本站是「信息与计算科学」41 门课的纯静态学习站：以《全量速通手册》41 册为底稿，逐节补上直觉、推导、例题、易错点与延伸拓展。不依赖后端与构建工具即可阅读，可离线双击打开，也可部署到 GitHub Pages。</p>
+<h2 id="h-1">数据来源</h2>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">材料</th><th style="text-align:left">在本站的位置</th><th style="text-align:left">说明</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">《信息与计算科学 · 全量速通手册》41 册（00 总册 + 01–41）</td><td style="text-align:left"><a href="courses/index.html">全部 41 册</a>、各册章节页与册末页</td><td style="text-align:left">约 160 万字、289 章。原文只增不删，按章分页照录</td></tr>
+<tr><td style="text-align:left">《框架速通手册》</td><td style="text-align:left"><a href="framework.html">框架速通手册</a></td><td style="text-align:left">九篇总图、六条跨课主线、重复合并表、逐课框架、学习路线与附录自测</td></tr>
+<tr><td style="text-align:left">数学分析 / 高等代数《7 天打卡表》</td><td style="text-align:left"><a href="sprint/index.html">7 天速通</a></td><td style="text-align:left">按天组织，链到全量册对应章节，打卡状态存本机</td></tr>
+<tr><td style="text-align:left">本站新增的拓充稿</td><td style="text-align:left">嵌在各章节页相应小节之后，带「拓充」徽章</td><td style="text-align:left">直觉与动机、推导与拆解、例题精解、错误诊断、延伸拓展、随堂自测、交互演示</td></tr>
+</tbody></table></div>
+<h2 id="h-2">更新说明</h2>
+<ul>
+<li><p class="lbl-key"><strong>原文只增不删。</strong> 底稿的全部文字都保留在页面里；新增内容放在独立的拓充稿中，由生成脚本合并到对应小节之后，并统一标注「拓充」徽章。「勘误」框用于注明底稿中的错误与改正。</p></li>
+<li><p class="lbl-key"><strong>底稿排版瑕疵的容错。</strong> 生成时在渲染层对下列写法做了处理，不改动原文：</p>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">位置</th><th style="text-align:left">底稿写法</th><th style="text-align:left">本站处理</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left"><a class="xref" href="courses/36/index.html">册 36</a> 计算机网络</td><td style="text-align:left">行内公式写作 &lt;code&gt;<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">/</mi><mn>31</mn></mrow><annotation encoding="application/x-tex">/31</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">/31</span></span></span></span>&lt;/code&gt;、&lt;code&gt;<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">/</mi><mn>32</mn></mrow><annotation encoding="application/x-tex">/32</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">/32</span></span></span></span>&lt;/code&gt;（开头的 $ 后多一个空格）</td><td style="text-align:left">仍按行内公式渲染</td></tr>
+<tr><td style="text-align:left"><a class="xref" href="courses/02/index.html">册 02</a> 高等代数</td><td style="text-align:left">公式里的 &lt;code&gt;\存在&lt;/code&gt;（应为 &lt;code&gt;\exists&lt;/code&gt;）</td><td style="text-align:left">渲染为 ∃</td></tr>
+<tr><td style="text-align:left"><a class="xref" href="courses/35/index.html">册 35</a> 编译原理</td><td style="text-align:left">支配关系记号 &lt;code&gt;\dom&lt;/code&gt;（KaTeX 无此命令）</td><td style="text-align:left">渲染为直立的关系词 dom</td></tr>
+</tbody></table></div></li>
+<li><p class="lbl-key"><strong>重新生成。</strong> 本站由 <code>tools/build.py</code> 从底稿与拓充稿自动生成；修改任一源稿后重新运行即可，结果可重现。</p></li>
+</ul>
+<h2 id="h-3">技术说明</h2>
+<ul>
+<li>纯 HTML + CSS + 原生 JavaScript，没有任何外部 CDN、在线字体、统计脚本；所有资源使用相对路径，可部署在 <code>https://&lt;user&gt;.github.io/&lt;repo&gt;/</code> 子路径下。</li>
+<li>公式由本地打包的 KaTeX 在<strong>构建时</strong>预渲染成 HTML，页面打开即见，不依赖脚本，打印同样完整；全部公式在构建时逐条校验，任何一条 LaTeX 出错都会使构建失败。</li>
+<li>学习进度、「已学」勾选、速通打卡与自测成绩保存在浏览器 <code>localStorage</code>（键名 <code>ics-progress-v1</code>），不上传任何数据。换浏览器或清除站点数据后进度会丢失。</li>
+<li>全站搜索的索引按篇分片，随站点一起发布，在本机加载；标题可即时搜索，正文索引加载完成后支持全文搜索。</li>
+<li>深浅主题默认跟随系统，手动切换后记住选择（键名 <code>ics-theme</code>）。</li>
+</ul>
+<h2 id="h-4">使用提示</h2>
+<ul>
+<li>按 <code>/</code> 聚焦搜索框；章节页顶部的按钮可把本章标记为「已学」，首页与册入口页会汇总进度。</li>
+<li>册末「自测」与随堂自测的答案、解析默认折叠，先做再展开；自测题选题或填空后即时判分。</li>
+<li>浏览器打印（Ctrl/Cmd + P）会自动隐藏导航、目录与按钮，并展开全部折叠内容。</li>
+</ul>
+<h2 id="h-5">致谢</h2>
+<ul>
+<li>底稿：《信息与计算科学学习成果包》《数学速通手册》。</li>
+<li>公式渲染：<a href="https://katex.org/" class="ext" target="_blank" rel="noopener">KaTeX</a>（MIT 许可），字体与样式随站点本地打包。</li>
+<li>字体使用系统字体栈：中文优先苹方 / 微软雅黑 / 思源黑体，代码使用 Cascadia Code / Consolas 等。</li>
+</ul>
+
+</article>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="terms.html">术语表</a> · <a href="about.html">关于本站</a> · <a href="search.html">全站搜索</a> · <a href="framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="assets/js/site.js"></script>
+</body>
+</html>

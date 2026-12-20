@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 28 并行计算 — 信息与计算科学学习站</title>
+<meta name="description" content="并行计算：共 6 章 21 节，前置 册04、册30、册19。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 28 · 并行计算</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="28-01"><span class="num">01</span><span class="ttl">并行模型</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="28-02"><span class="num">02</span><span class="ttl">MPI</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="28-03"><span class="num">03</span><span class="ttl">OpenMP</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="28-04"><span class="num">04</span><span class="ttl">GPU 入门</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="28-05"><span class="num">05</span><span class="ttl">并行算法</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="28-06"><span class="num">06</span><span class="ttl">性能分析</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="28" data-total="6"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 28</span></nav>
+<header class="page-head">
+<p class="kicker">篇六　信息与计算 · 册 28</p>
+<h1>并行计算</h1>
+<p class="lead">核心问题：MPI/OpenMP/GPU、扩展性</p>
+<div class="meta-row"><span class="tag">6 章 · 21 节</span><span class="tag">3.6 万字</span><span class="tag">前置：<a href="../04/index.html">册 04 程序设计基础</a>、<a href="../30/index.html">册 30 数据结构</a>、<a href="../19/index.html">册 19 数值分析</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="28" data-total="6"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：多核、多机与 GPU 并行时，怎样切分任务并让通信不吃掉加速收益。<strong>框架树</strong>：</p>
+<ol>
+<li>并行模型——共享内存与消息传递、Amdahl/Gustafson 定律与加速比。</li>
+<li>MPI——点对点、集合通信、死锁与缓冲、通信子划分。</li>
+<li>OpenMP——并行域、竞争条件、归约与调度策略。</li>
+<li>GPU 入门——线程层次、共享内存、合并访问与占用率。</li>
+<li>并行算法——矩阵乘、归约、前缀和、分块与通信避免。</li>
+<li>性能分析——profiling、带宽与计算强度、可扩展性测试。<strong>必会清单</strong>：Amdahl 上限计算；MPI 发送/接收匹配与集合通信语义；OpenMP reduction 与临界区；GPU 线程块与合并访存；分块矩阵乘的通信量估计；强/弱可扩展性区分；Roofline 思想。<strong>速通顺序</strong>：先 1→5→6 建立“模型—算法—测量”框架，再按硬件选 2、3、4 中一条线深学；三套编程模型不必同时精通，先通一门再对照迁移。<strong>出处与连接</strong>：具体内容在册 28 第 1–6 章，册末有「考点与丢分点」「自测」；前置<a class="xref" href="../04/index.html">册 04</a> C/C++、<a class="xref" href="../30/index.html">册 30</a> 数据结构、<a class="xref" href="../19/index.html">册 19</a> 数值算法，后续连接<a class="xref" href="../20/index.html">册 20</a> 大型矩阵、<a class="xref" href="../21/index.html">册 21</a> 网格求解与<a class="xref" href="../33/index.html">册 33</a> 并发概念。<strong>合并提醒</strong>：Amdahl 定律与<a class="xref" href="../31/index.html">册 31</a> 性能分析合并，只学一次；矩阵乘与迭代求解在<a class="xref" href="../20/index.html">册 20</a>/21 主学算法，此处只看分块与通信增量；竞争条件与<a class="xref" href="../33/index.html">册 33</a> 同步合并，<a class="xref" href="../33/index.html">册 33</a> 主学操作系统机制。</li>
+</ol>
+<p><strong>深挖要点</strong>：第一卡是加速比预期过高：Amdahl 定律中串行比例 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">s</span></span></span></span> 封顶 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">1/s</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/</span><span class="mord mathnormal">s</span></span></span></span>，通信与同步还会随核数增长；先估串行段与通信量再谈并行。第二，MPI 死锁与 OpenMP 竞争条件难复现：阻塞发送接收顺序错位、共享变量无归约或临界区，结果时对时错；用集合通信与 reduction 替代手工同步。第三，GPU 只看线程数不看访存：非合并访问、分支发散让占用率虚高，共享内存分块才是关键。典型任务：一是手算 Amdahl 上限与分块矩阵乘通信量；二是编程实现 MPI 归约或 OpenMP 矩阵乘并测强、弱扩展；三是做 profiling，指出瓶颈在计算、带宽还是同步。负载均衡也要量化：静态划分遇不规则网格会让慢核拖住全体，应比较动态调度与任务窃取的开销；计时须含通信与同步，只报计算段时间的加速比没有意义。小规模问题更可能越并行越慢。过关标志：能用实测加速比曲线解释瓶颈，并给出下一步优化而非盲目加核。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="28-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　并行模型</h3><p class="ch-sum">共享内存与消息传递、Amdahl 与 Gustafson、加速比</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a></span></span><span class="ch-side"><span>约 4,819 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="28-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　MPI</h3><p class="ch-sum">点对点、集合通信、死锁与缓冲、通信子</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a><a href="ch02.html#s-2-4">2.4</a></span></span><span class="ch-side"><span>约 6,062 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="28-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　OpenMP</h3><p class="ch-sum">并行域、竞争条件、归约、调度策略</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a><a href="ch03.html#s-3-4">3.4</a></span></span><span class="ch-side"><span>约 5,624 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="28-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　GPU 入门</h3><p class="ch-sum">线程层次、共享内存、合并访问、占用率</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a><a href="ch04.html#s-4-4">4.4</a></span></span><span class="ch-side"><span>约 5,827 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="28-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　并行算法</h3><p class="ch-sum">矩阵乘、归约与前缀和、分块与通信避免</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a></span></span><span class="ch-side"><span>约 5,079 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="28-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　性能分析</h3><p class="ch-sum">profiling、带宽与计算强度、可扩展性测试</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a></span></span><span class="ch-side"><span>约 4,920 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../27/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：数学物理方法</span></a><a class="next" href="../29/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：科学可视化/科学计算实践</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

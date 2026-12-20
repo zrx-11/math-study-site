@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 18 运筹与优化 — 信息与计算科学学习站</title>
+<meta name="description" content="运筹与优化：共 7 章 23 节，前置 册01、册02。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 18 · 运筹与优化</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="18-01"><span class="num">01</span><span class="ttl">线性规划</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="18-02"><span class="num">02</span><span class="ttl">对偶理论</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="18-03"><span class="num">03</span><span class="ttl">运输与指派</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="18-04"><span class="num">04</span><span class="ttl">整数规划</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="18-05"><span class="num">05</span><span class="ttl">图与网络</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="18-06"><span class="num">06</span><span class="ttl">凸优化</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch07.html" data-ch-link="18-07"><span class="num">07</span><span class="ttl">无约束与启发式</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="18" data-total="7"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 18</span></nav>
+<header class="page-head">
+<p class="kicker">篇五　计算数学 · 册 18</p>
+<h1>运筹与优化</h1>
+<p class="lead">核心问题：单纯形、对偶、KKT</p>
+<div class="meta-row"><span class="tag">7 章 · 23 节</span><span class="tag">3.7 万字</span><span class="tag">前置：<a href="../01/index.html">册 01 数学分析</a>、<a href="../02/index.html">册 02 高等代数</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="18" data-total="7"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：在资源、路径或约束有限时，怎样证明一个方案最优并高效找到它。<strong>框架树</strong>：</p>
+<ol>
+<li>线性规划——标准形、单纯形法、大 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span></span></span></span> 与两阶段法沿顶点改进目标。</li>
+<li>对偶理论——对偶构造、强对偶、影子价格与灵敏度解释约束的边际价值。</li>
+<li>运输与指派——表上作业、位势法与匈牙利算法处理特殊线性规划。</li>
+<li>整数规划——分支定界、割平面与 0-1 建模处理不可分割决策。</li>
+<li>图与网络——最短路、最大流最小割、最小费用流把优化放进网络。</li>
+<li>凸优化——凸集、凸函数、KKT 条件与对偶间隙给非线性最优判据。</li>
+<li>无约束与启发式——梯度、Newton、线搜索，以及遗传、模拟退火处理难问题。<strong>必会清单</strong>：化标准形；单纯形主元与最优性检验；互补松弛；匈牙利算法；分支定界剪枝；Dijkstra、最大流增广路；KKT 条件；梯度下降与 Newton 步。<strong>速通顺序</strong>：先 1→2→6 抓住“原问题—对偶—最优条件”，再按需选 3、4、5 的模型族，最后 7；运输表细节可跳读，但位势判优思想要保留。<strong>出处与连接</strong>：具体内容在册 18 第 1–7 章，册末有「考点与丢分点」「自测」；前置<a class="xref" href="../01/index.html">册 01</a> 极值、<a class="xref" href="../02/index.html">册 02</a> 线性方程组，后续连接<a class="xref" href="../37/index.html">册 37</a> 优化建模、<a class="xref" href="../38/index.html">册 38</a> 损失最小化与<a class="xref" href="../41/index.html">册 41</a> 优化实验。<strong>合并提醒</strong>：线性方程组与矩阵秩在<a class="xref" href="../02/index.html">册 02</a> 主学，此处只看顶点、对偶增量；图算法与<a class="xref" href="../06/index.html">册 06</a>/32 重叠，<a class="xref" href="../32/index.html">册 32</a> 主学复杂度与实现，此处只看流与费用的建模；梯度/Newton 与<a class="xref" href="../19/index.html">册 19</a> 非线性方程合并理解迭代思想。</li>
+</ol>
+<p><strong>深挖要点</strong>：最卡的是建模而非算法：变量、目标、约束写不全，后面全错；先用一句话说清“每单位决策代表什么”，再逐条翻译资源限制。第二，对偶与 KKT 容易只背形式、不懂互补松弛：原约束松弛则对偶变量为零，这正是影子价格的来源，须用小例子对照。第三，整数规划把 LP 松弛解四舍五入当最优，或梯度法在病态问题上锯齿爬行；前者靠分支定界剪枝，后者要看条件数与步长、预条件。典型任务：一是手算两变量 LP 的单纯形表并写对偶、读影子价格；二是把排班、选址写成 0–1 模型并用求解器验证；三是编程实现梯度下降、Newton 法并比较收敛轨迹。灵敏度分析也要落到范围：影子价格只在最优基不变的区间内有效，右端项变化超限须重解；启发式算法则必须报告与下界的间隙，否则“找到好解”无法证明接近最优。对偶间隙为零才是最优的硬证书。过关标志：能独立建模、给出最优性证书，并解释约束收紧一单位的代价。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="18-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　线性规划</h3><p class="ch-sum">标准形、单纯形法、大 M 与两阶段、退化与循环</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a><a href="ch01.html#s-1-4">1.4</a></span></span><span class="ch-side"><span>约 5,255 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="18-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　对偶理论</h3><p class="ch-sum">对偶问题构造、强对偶、影子价格、灵敏度分析</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a><a href="ch02.html#s-2-4">2.4</a></span></span><span class="ch-side"><span>约 4,997 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="18-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　运输与指派</h3><p class="ch-sum">表上作业法、位势法、匈牙利算法</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a></span></span><span class="ch-side"><span>约 5,098 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="18-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　整数规划</h3><p class="ch-sum">分支定界、割平面、0-1 建模技巧</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a></span></span><span class="ch-side"><span>约 4,726 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="18-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　图与网络</h3><p class="ch-sum">最短路、最大流最小割、最小费用流</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a></span></span><span class="ch-side"><span>约 4,361 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="18-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　凸优化</h3><p class="ch-sum">凸集与凸函数、KKT 条件、对偶间隙</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a></span></span><span class="ch-side"><span>约 4,096 字</span></span></a><a class="chapter-item" href="ch07.html" data-card-ch="18-07"><span class="ch-no">07</span><span class="ch-main"><h3>第 7 章　无约束与启发式</h3><p class="ch-sum">梯度与 Newton、线搜索、遗传与模拟退火</p><span class="ch-secs"><a href="ch07.html#s-7-1">7.1</a><a href="ch07.html#s-7-2">7.2</a><a href="ch07.html#s-7-3">7.3</a></span></span><span class="ch-side"><span>约 4,740 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../17/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：随机过程</span></a><a class="next" href="../19/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：数值分析</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 24 数字信号处理 — 信息与计算科学学习站</title>
+<meta name="description" content="数字信号处理：共 6 章 23 节，前置 册08、册02、册04。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 24 · 数字信号处理</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="24-01"><span class="num">01</span><span class="ttl">信号与采样</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="24-02"><span class="num">02</span><span class="ttl">z 变换</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="24-03"><span class="num">03</span><span class="ttl">DFT 与 FFT</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="24-04"><span class="num">04</span><span class="ttl">FIR 设计</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="24-05"><span class="num">05</span><span class="ttl">IIR 设计</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="24-06"><span class="num">06</span><span class="ttl">实现与谱分析</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="24" data-total="6"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 24</span></nav>
+<header class="page-head">
+<p class="kicker">篇六　信息与计算 · 册 24</p>
+<h1>数字信号处理</h1>
+<p class="lead">核心问题：采样、DFT/FFT、滤波器</p>
+<div class="meta-row"><span class="tag">6 章 · 23 节</span><span class="tag">3.4 万字</span><span class="tag">前置：<a href="../08/index.html">册 08 复变函数</a>、<a href="../02/index.html">册 02 高等代数</a>、<a href="../04/index.html">册 04 程序设计基础</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="24" data-total="6"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：连续信号采样成序列后，怎样分析频谱并设计可实现的数字滤波器。<strong>框架树</strong>：</p>
+<ol>
+<li>信号与采样——抽样定理、混叠、量化噪声与重建决定离散化是否丢信息。</li>
+<li>z 变换——收敛域、逆变换、系统函数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo stretchy="false">(</mo><mi>z</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">H(z)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="mclose">)</span></span></span></span> 与零极点图判稳定性。</li>
+<li>DFT 与 FFT——DFT 性质、循环卷积、蝶形复杂度、频谱泄露与加窗。</li>
+<li>FIR 设计——线性相位条件、窗函数法、频率采样法与等波纹设计。</li>
+<li>IIR 设计——模拟原型、脉冲响应不变、双线性变换与稳定性保持。</li>
+<li>实现与谱分析——直接/级联结构、量化效应与功率谱估计。<strong>必会清单</strong>：Nyquist 采样率；混叠频率折叠；z 变换收敛域与因果稳定关系；DFT 与线性卷积的补零长度；FFT 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>N</mi><mi>log</mi><mo>⁡</mo><mi>N</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(N\log N)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mclose">)</span></span></span></span>；双线性变换的频率弯折；窗的泄漏—分辨率权衡。<strong>速通顺序</strong>：先 1→2→3 建“采样—变换—频谱”主线，再 4、5 对照 FIR/IIR 设计；等波纹与谱估计细节可后补，零极点判稳与 FFT 机制不可跳。<strong>出处与连接</strong>：具体内容在册 24 第 1–6 章，册末有「考点与丢分点」「自测」；前置<a class="xref" href="../08/index.html">册 08</a> 复变、<a class="xref" href="../02/index.html">册 02</a> 线性系统、<a class="xref" href="../04/index.html">册 04</a> 编程，后续连接<a class="xref" href="../22/index.html">册 22</a>/23 通信链路与<a class="xref" href="../26/index.html">册 26</a> 频域控制。<strong>合并提醒</strong>：Fourier 在<a class="xref" href="../01/ch08.html">册 01 第 8 章</a>主学级数与正交性、<a class="xref" href="../27/index.html">册 27</a> 主学连续变换，此处只看 DFT/FFT 与离散频谱增量；卷积与<a class="xref" href="../22/index.html">册 22</a>/27 合并理解；FFT 分治与<a class="xref" href="../32/index.html">册 32</a> 合并，<a class="xref" href="../32/index.html">册 32</a> 主学复杂度证明。</li>
+</ol>
+<p><strong>深挖要点</strong>：第一卡是采样与混叠：高于 Nyquist 的频率折叠成低频假信号，事后滤波救不回，须在采样前抗混叠；折叠频率要动手算。第二，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.044em;">z</span></span></span></span> 变换只看表达式不看收敛域，同一 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo stretchy="false">(</mo><mi>z</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">H(z)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="mclose">)</span></span></span></span> 可对应因果或非因果系统，稳定性看收敛域是否含单位圆。第三，DFT 把信号默认周期延拓，截断造成频谱泄露，加窗压泄露却展宽主瓣、降分辨率；循环卷积补零不足还会时域混叠。典型任务：一是手算混叠频率、零极点与系统稳定性；二是编程用 FFT 做频谱分析，对比矩形窗与 Hann 窗；三是设计 FIR/IIR 低通滤波器并画幅频响应、验双线性变换的频率弯折。滤波器设计须先把指标翻译成通带波纹、阻带衰减与过渡带宽，再决定阶数；定点实现时系数量化会移动极点，高阶 IIR 应拆成二阶节级联以保稳定。采样前模拟抗混叠滤波的衰减也要留裕量，不能贴着 Nyquist 设计。过关标志：能从采样率、窗长、零极点三处预判频谱图会出什么问题。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="24-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　信号与采样</h3><p class="ch-sum">抽样定理、混叠、量化噪声、重建</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a><a href="ch01.html#s-1-4">1.4</a></span></span><span class="ch-side"><span>约 5,007 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="24-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　z 变换</h3><p class="ch-sum">收敛域、逆变换三法、系统函数、零极点图</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a><a href="ch02.html#s-2-4">2.4</a></span></span><span class="ch-side"><span>约 4,772 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="24-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　DFT 与 FFT</h3><p class="ch-sum">DFT 定义与性质、循环卷积、蝶形与复杂度、频谱泄露与窗</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a><a href="ch03.html#s-3-4">3.4</a></span></span><span class="ch-side"><span>约 5,119 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="24-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　FIR 设计</h3><p class="ch-sum">线性相位条件、窗函数法、频率采样法、等波纹</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a><a href="ch04.html#s-4-4">4.4</a></span></span><span class="ch-side"><span>约 5,326 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="24-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　IIR 设计</h3><p class="ch-sum">模拟原型、脉冲响应不变、双线性变换、稳定性</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a><a href="ch05.html#s-5-4">5.4</a></span></span><span class="ch-side"><span>约 5,320 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="24-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　实现与谱分析</h3><p class="ch-sum">直接型与级联型、量化效应、功率谱估计</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a></span></span><span class="ch-side"><span>约 4,625 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../23/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：编码理论</span></a><a class="next" href="../25/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：数据分析/统计计算</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

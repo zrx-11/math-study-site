@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 11 偏微分方程 — 信息与计算科学学习站</title>
+<meta name="description" content="偏微分方程：共 8 章 30 节，前置 册01、册07。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 11 · 偏微分方程</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="11-01"><span class="num">01</span><span class="ttl">二阶方程分类</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="11-02"><span class="num">02</span><span class="ttl">一阶方程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="11-03"><span class="num">03</span><span class="ttl">波动方程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="11-04"><span class="num">04</span><span class="ttl">热方程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="11-05"><span class="num">05</span><span class="ttl">Laplace 方程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="11-06"><span class="num">06</span><span class="ttl">分离变量与特征展开</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch07.html" data-ch-link="11-07"><span class="num">07</span><span class="ttl">特殊函数</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch08.html" data-ch-link="11-08"><span class="num">08</span><span class="ttl">弱解与变分</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="11" data-total="8"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 11</span></nav>
+<header class="page-head">
+<p class="kicker">篇二　分析 · 册 11</p>
+<h1>偏微分方程</h1>
+<p class="lead">核心问题：分离变量、能量法、弱解</p>
+<div class="meta-row"><span class="tag">8 章 · 30 节</span><span class="tag">4 万字</span><span class="tag">前置：<a href="../01/index.html">册 01 数学分析</a>、<a href="../07/index.html">册 07 常微分方程</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="11" data-total="8"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：三类二阶方程（波动、热、Laplace）各自的传播/扩散/平衡机制与适定性如何。<strong>框架树</strong>：</p>
+<ol>
+<li>二阶方程分类——主部符号、特征方程、化标准形、三类代表</li>
+<li>一阶方程——特征线法、拟线性、守恒律与激波</li>
+<li>波动方程——d'Alembert 公式、依赖域、能量法、反射</li>
+<li>热方程——基本解、最大值原理、光滑化效应、初边值</li>
+<li>Laplace 方程——调和函数、极值原理、Green 函数、镜像法</li>
+<li>分离变量与特征展开——Sturm-Liouville、本征函数展开</li>
+<li>特殊函数——Legendre 与球谐、Bessel 与柱函数</li>
+<li>弱解与变分——弱导数、弱形式、Lax-Milgram、Ritz-Galerkin<strong>必会清单</strong>：判别式分类与化标准形；特征线法解一阶方程；d'Alembert 公式应用；热核与最大值原理推唯一性；Green 函数/镜像法解边值问题；分离变量五步流程；Sturm-Liouville 特征值实性与正交性；弱形式推导（分部积分+边界项）。<strong>速通顺序</strong>：1 快速过后 3→4→5 三类方程各抓一个代表公式与一个原理，6 是计算主力须练熟；2 只看特征线法、激波可跳读，7 查表使用不推导，8 只看弱形式与 Lax-Milgram 陈述。理由：先建立“三类方程三种性格”的框架，细节按需回查。<strong>出处与连接</strong>：41 册册 11 第 1–8 章，册末有「考点与丢分点」「自测」。前置 01（重积分与场论）、07（分离变量归结的 ODE 与特征值问题）。后续支撑 21 数值解、27 数学物理方法、37 建模；第 8 章与 10 泛函直接衔接。<strong>合并提醒</strong>：与 27 数学物理方法大面积重复（分离变量、特殊函数、Green 函数），合并学一遍：此处学原理与适定性，27 只看积分变换等增量；调和函数与 08 第 7 章重复，此处学边值问题；弱解与 10 重复、有限元与 21 重复，此处只看弱形式来源；傅里叶展开与 01 第 8 章重复，直接调用。</li>
+</ol>
+<p><strong>深挖要点</strong>：①卡点一是三类方程性格混淆：波动方程有限速度传播、热方程无限速度且瞬间光滑化、Laplace 方程无时间演化只求平衡，初边值条件给法因此完全不同；二是分离变量的流程断裂，设 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>X</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mi>T</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">u=X(x)T(t)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mopen">(</span><span class="mord mathnormal">t</span><span class="mclose">)</span></span></span></span> 后特征值问题带边界条件，特征函数正交性决定展开系数，漏边界条件便求错特征值；三是最大值原理的用途，它同时给出热与 Laplace 方程的唯一性和稳定性，是适定性论证的主力而非计算技巧。②典型任务：分类并化标准形；用 d'Alembert 公式与热核求解初值问题；分离变量解矩形或圆域边值问题；推导弱形式。求解后务必回代验算：把解代回方程与初边值条件，并检查能量是否守恒或衰减、极值是否越界，物理量级对不上往往意味着展开系数或边界处理有误。三类方程各备一个标准例题反复演练，流程熟练后变式并不难。③过关标志：拿到方程先判类型与适定性，再选公式、分离变量或 Green 函数求解。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="11-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　二阶方程分类</h3><p class="ch-sum">主部符号、特征方程、化标准形、三类代表方程</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a><a href="ch01.html#s-1-4">1.4</a></span></span><span class="ch-side"><span>约 4,826 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="11-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　一阶方程</h3><p class="ch-sum">特征线法、拟线性、守恒律与激波、Rankine-Hugoniot</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a><a href="ch02.html#s-2-4">2.4</a></span></span><span class="ch-side"><span>约 4,870 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="11-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　波动方程</h3><p class="ch-sum">d'Alembert 公式、依赖域与影响域、能量法、反射</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a><a href="ch03.html#s-3-4">3.4</a></span></span><span class="ch-side"><span>约 5,249 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="11-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　热方程</h3><p class="ch-sum">基本解、最大值原理、光滑化效应、初边值</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a><a href="ch04.html#s-4-4">4.4</a></span></span><span class="ch-side"><span>约 5,096 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="11-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　Laplace 方程</h3><p class="ch-sum">调和函数性质、极值原理、Green 函数、镜像法</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a><a href="ch05.html#s-5-4">5.4</a></span></span><span class="ch-side"><span>约 4,807 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="11-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　分离变量与特征展开</h3><p class="ch-sum">Sturm-Liouville 理论、本征函数展开、非齐次处理</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a></span></span><span class="ch-side"><span>约 4,075 字</span></span></a><a class="chapter-item" href="ch07.html" data-card-ch="11-07"><span class="ch-no">07</span><span class="ch-main"><h3>第 7 章　特殊函数</h3><p class="ch-sum">Legendre 与球谐、Bessel 与柱函数、渐近行为</p><span class="ch-secs"><a href="ch07.html#s-7-1">7.1</a><a href="ch07.html#s-7-2">7.2</a><a href="ch07.html#s-7-3">7.3</a></span></span><span class="ch-side"><span>约 4,465 字</span></span></a><a class="chapter-item" href="ch08.html" data-card-ch="11-08"><span class="ch-no">08</span><span class="ch-main"><h3>第 8 章　弱解与变分</h3><p class="ch-sum">弱导数、弱形式、Lax-Milgram、Ritz-Galerkin</p><span class="ch-secs"><a href="ch08.html#s-8-1">8.1</a><a href="ch08.html#s-8-2">8.2</a><a href="ch08.html#s-8-3">8.3</a><a href="ch08.html#s-8-4">8.4</a></span></span><span class="ch-side"><span>约 4,418 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../10/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：泛函分析</span></a><a class="next" href="../12/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：抽象代数</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

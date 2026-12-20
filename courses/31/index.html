@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 31 计算机组成原理 — 信息与计算科学学习站</title>
+<meta name="description" content="计算机组成原理：共 7 章 20 节，前置 册04。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 31 · 计算机组成原理</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="31-01"><span class="num">01</span><span class="ttl">数据表示</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="31-02"><span class="num">02</span><span class="ttl">运算器</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="31-03"><span class="num">03</span><span class="ttl">CPU 与指令周期</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="31-04"><span class="num">04</span><span class="ttl">存储层次</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="31-05"><span class="num">05</span><span class="ttl">总线与 I/O</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="31-06"><span class="num">06</span><span class="ttl">指令系统</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch07.html" data-ch-link="31-07"><span class="num">07</span><span class="ttl">性能分析</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="31" data-total="7"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 31</span></nav>
+<header class="page-head">
+<p class="kicker">篇七　计算机 · 册 31</p>
+<h1>计算机组成原理</h1>
+<p class="lead">核心问题：流水线、Cache、虚拟内存</p>
+<div class="meta-row"><span class="tag">7 章 · 20 节</span><span class="tag">4.3 万字</span><span class="tag">前置：<a href="../04/index.html">册 04 程序设计基础</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="31" data-total="7"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：一条指令从取指到写回，硬件如何用数据通路、流水线与存储层次把它跑快？<strong>框架树</strong>：</p>
+<ol>
+<li>数据表示——补码统一加减，IEEE754 以符号、阶码、尾数表示浮点。</li>
+<li>运算器——加法器进位链决定速度，Booth 乘法与恢复余数除法是移位加减。</li>
+<li>CPU 与指令周期——取指、译码、执行、访存、写回，流水线重叠各段。</li>
+<li>存储层次——Cache 与虚拟内存用局部性弥合 CPU 与主存速度差。</li>
+<li>总线与 I/O——中断与 DMA 让慢设备不拖住 CPU。</li>
+<li>指令系统——寻址方式与 RISC/CISC 取舍决定编译器目标。</li>
+<li>性能分析——执行时间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mtext>指令数</mtext><mo>×</mo><mtext>CPI</mtext><mi mathvariant="normal">/</mi><mtext>主频</mtext></mrow><annotation encoding="application/x-tex">=\text{指令数}\times\text{CPI}/\text{主频}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord cjk_fallback">指令数</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">CPI</span></span><span class="mord">/</span><span class="mord text"><span class="mord cjk_fallback">主频</span></span></span></span></span>，三者不可只看其一。<strong>必会清单</strong>：补码溢出判据；IEEE754 编解码与舍入；Booth 乘法步骤；流水线结构/数据/控制冒险及转发、阻塞、分支预测；Cache 直接/全相联/组相联映射与平均访问时间；TLB 与缺页；中断与 DMA 流程；Amdahl 定律。<strong>速通顺序</strong>：先 1→3→4 主线，再 7 算账，2、6 随后，5 最后；第 2 章除法细节、第 5 章接口标准可跳读后补，考试前再看。<strong>出处与连接</strong>：细节在册 31 第 1–7 章，册末「考点与丢分点」「自测」练计算题；前接<a class="xref" href="../04/index.html">册 04</a> 的类型与内存布局，后供<a class="xref" href="../33/index.html">册 33</a> 内存管理、35 代码生成、28 并行计算。<strong>合并提醒</strong>：浮点误差与<a class="xref" href="../04/ch01.html">册 04 第 1 章</a>、<a class="xref" href="../19/ch01.html">册 19 第 1 章</a>合并，此处只看表示与舍入；虚拟内存/TLB 与<a class="xref" href="../33/ch04.html">册 33 第 4 章</a>合并，此处看硬件通路、33 看页表与置换策略；中断/DMA 与<a class="xref" href="../33/ch06.html">册 33 第 6 章</a>合并，此处看流程、33 看驱动分层；Amdahl 与<a class="xref" href="../28/ch01.html">册 28 第 1 章</a>合并，此处只算单机加速比。</li>
+</ol>
+<p><strong>深挖要点</strong>：第一难是补码与浮点的“位模式≠数值”：补码溢出看同号相加变号，IEEE754 要分清阶码偏置、隐含 1、非规格化数与舍入，卡住多因十进制直觉，突破口是凡计算先写位串再解释。第二难是流水线冒险的时间图：数据冒险能否转发取决于结果产生段与使用段的距离，控制冒险要算分支判定点与冲刷条数，不能只记名称，须逐周期画五段图并标数据通路。第三难是 Cache 与虚存的地址拆分：组相联先按块偏移、组索引、标记切位，TLB 未命中不等于缺页，两层翻译混在一起最易错。典型任务：一是手算补码加减、浮点编解码与舍入；二是给指令序列算流水线周期数、CPI 与加速比；三是给地址流算命中率、平均访存时间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>AMAT</mtext><mo>=</mo><msub><mi>t</mi><mrow><mi>h</mi><mi>i</mi><mi>t</mi></mrow></msub><mo>+</mo><msub><mi>r</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi><mi>s</mi></mrow></msub><mo>⋅</mo><msub><mi>t</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi><mi>s</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\text{AMAT}=t_{hit}+r_{miss}\cdot t_{miss}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">AMAT</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">hi</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.5945em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">mi</span><span class="mord mathnormal mtight">ss</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">mi</span><span class="mord mathnormal mtight">ss</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>。做题时把主频、CPI、指令数三者分开记账，任何只提高主频却拉长流水线或增加访存的方案都要重新算总时间。过关标志：拿到一条指令与一个地址，能完整追踪它在数据通路、流水线和存储层次中的去向与耗时。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="31-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　数据表示</h3><p class="ch-sum">原反补码、IEEE754、溢出与舍入</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a></span></span><span class="ch-side"><span>约 5,172 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="31-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　运算器</h3><p class="ch-sum">加法器进位、乘法 Booth、除法恢复余数</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a></span></span><span class="ch-side"><span>约 3,942 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="31-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　CPU 与指令周期</h3><p class="ch-sum">取指译码执行、流水线、三类冒险与解决</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a></span></span><span class="ch-side"><span>约 5,311 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="31-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　存储层次</h3><p class="ch-sum">Cache 三种映射、命中率与平均访问时间、虚拟内存与 TLB</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a></span></span><span class="ch-side"><span>约 6,104 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="31-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　总线与 I/O</h3><p class="ch-sum">中断流程、DMA、接口标准</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a></span></span><span class="ch-side"><span>约 6,624 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="31-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　指令系统</h3><p class="ch-sum">寻址方式、RISC 与 CISC 取舍</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a></span></span><span class="ch-side"><span>约 6,408 字</span></span></a><a class="chapter-item" href="ch07.html" data-card-ch="31-07"><span class="ch-no">07</span><span class="ch-main"><h3>第 7 章　性能分析</h3><p class="ch-sum">CPI 与主频、Amdahl 定律、基准测试陷阱</p><span class="ch-secs"><a href="ch07.html#s-7-1">7.1</a><a href="ch07.html#s-7-2">7.2</a><a href="ch07.html#s-7-3">7.3</a></span></span><span class="ch-side"><span>约 5,299 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../30/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：数据结构</span></a><a class="next" href="../32/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：算法设计与分析</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

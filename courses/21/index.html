@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 21 微分方程数值解 — 信息与计算科学学习站</title>
+<meta name="description" content="微分方程数值解：共 6 章 23 节，前置 册07、册19、册11。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 21 · 微分方程数值解</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="21-01"><span class="num">01</span><span class="ttl">差分基础</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="21-02"><span class="num">02</span><span class="ttl">常微分初值问题</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="21-03"><span class="num">03</span><span class="ttl">抛物型方程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="21-04"><span class="num">04</span><span class="ttl">双曲型方程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="21-05"><span class="num">05</span><span class="ttl">椭圆型方程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="21-06"><span class="num">06</span><span class="ttl">有限元初步</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="21" data-total="6"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 21</span></nav>
+<header class="page-head">
+<p class="kicker">篇五　计算数学 · 册 21</p>
+<h1>微分方程数值解</h1>
+<p class="lead">核心问题：差分格式、稳定性</p>
+<div class="meta-row"><span class="tag">6 章 · 23 节</span><span class="tag">3.4 万字</span><span class="tag">前置：<a href="../07/index.html">册 07 常微分方程</a>、<a href="../19/index.html">册 19 数值分析</a>、<a href="../11/index.html">册 11 偏微分方程</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="21" data-total="6"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：把连续微分方程离散成网格计算时，怎样保证格式稳定且逼近真解。<strong>框架树</strong>：</p>
+<ol>
+<li>差分基础——网格、截断误差、相容性、稳定性、收敛性与 Lax 等价定理。</li>
+<li>常微分初值问题——Euler、Runge-Kutta、刚性、A-稳定性与步长控制。</li>
+<li>抛物型方程——显/隐格式、Crank-Nicolson 与 von Neumann 稳定性分析。</li>
+<li>双曲型方程——CFL 条件、迎风格式、Lax-Wendroff 与数值色散。</li>
+<li>椭圆型方程——五点差分、边界处理、迭代求解与收敛阶。</li>
+<li>有限元初步——弱形式、形函数、单元组装与误差估计。<strong>必会清单</strong>：局部截断误差阶；显式热方程 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>α</mi><mi mathvariant="normal">Δ</mi><mi>t</mi><mi mathvariant="normal">/</mi><msup><mi>h</mi><mn>2</mn></msup><mo>≤</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">r=\alpha\Delta t/h^2\le 1/2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mord">Δ</span><span class="mord mathnormal">t</span><span class="mord">/</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/2</span></span></span></span>；CFL 数；RK4 公式；刚性与隐式方法选择；五点 Laplace 格式；有限元刚度矩阵组装逻辑。<strong>速通顺序</strong>：先 1→2，再按方程类型选 3、4、5 中一至两章深看，最后 6 补弱形式视角；von Neumann 分析细节可后补，但稳定性结论与步长限制不可跳。<strong>出处与连接</strong>：具体内容在册 21 第 1–6 章，册末有「考点与丢分点」「自测」；前置<a class="xref" href="../07/index.html">册 07</a> ODE、<a class="xref" href="../11/index.html">册 11</a> PDE 分类、<a class="xref" href="../19/index.html">册 19</a> 误差迭代，后续连接<a class="xref" href="../28/index.html">册 28</a> 并行求解与<a class="xref" href="../29/index.html">册 29</a> 场数据可视化。<strong>合并提醒</strong>：误差与迭代在<a class="xref" href="../19/index.html">册 19</a> 主学、线性系统求解在<a class="xref" href="../20/index.html">册 20</a> 主学，此处只看离散格式的相容/稳定增量；弱形式与<a class="xref" href="../11/ch08.html">册 11 第 8 章</a>合并，<a class="xref" href="../11/index.html">册 11</a> 主学存在性，此处主学形函数与组装；分离变量解析解归<a class="xref" href="../27/index.html">册 27</a>。</li>
+</ol>
+<p><strong>深挖要点</strong>：核心卡点是相容、稳定、收敛三者关系：格式截断误差小不等于算得对，显式热格式 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>α</mi><mi mathvariant="normal">Δ</mi><mi>t</mi><mi mathvariant="normal">/</mi><msup><mi>h</mi><mn>2</mn></msup><mo>&gt;</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">r=\alpha\Delta t/h^2&gt;1/2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mord">Δ</span><span class="mord mathnormal">t</span><span class="mord">/</span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/2</span></span></span></span> 时误差被放大，须先做 von Neumann 或能量分析。第二，刚性问题用显式 RK 会被快衰减分量逼到极小步长，明明解已平滑却算不动；识别特征值尺度分离后改隐式或 BDF。第三，双曲问题只看 CFL 不够，迎风格式稳定却数值耗散大、激波被抹平，要在阶数、单调性间取舍；有限元则卡在弱形式分部积分与边界项。典型任务：一是手推 Euler、显式热格式的截断误差与稳定条件；二是编程解热方程、波动方程并做网格加密验阶；三是比较刚性 ODE 上显式与隐式方法的步数。边界条件离散同样决定阶数：Neumann 条件用一阶单边差分会拖低整体精度，须用虚拟点或二阶单边格式；非线性问题还要检查 Newton 内迭代是否真正收敛，而非只看外层步长。过关标志：给定方程能选格式、定步长，并用加密实验验证收敛阶。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="21-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　差分基础</h3><p class="ch-sum">网格、截断误差、相容性、稳定性、收敛性三者关系、Lax 等价</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a><a href="ch01.html#s-1-4">1.4</a></span></span><span class="ch-side"><span>约 5,146 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="21-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　常微分初值问题</h3><p class="ch-sum">Euler、RK 家族、刚性、A-稳定性、步长控制</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a><a href="ch02.html#s-2-4">2.4</a><a href="ch02.html#s-2-5">2.5</a></span></span><span class="ch-side"><span>约 6,089 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="21-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　抛物型方程</h3><p class="ch-sum">显式与隐式、Crank-Nicolson、von Neumann 稳定性分析</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a></span></span><span class="ch-side"><span>约 4,924 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="21-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　双曲型方程</h3><p class="ch-sum">CFL 条件、迎风格式、Lax-Wendroff、数值色散</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a><a href="ch04.html#s-4-4">4.4</a></span></span><span class="ch-side"><span>约 4,811 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="21-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　椭圆型方程</h3><p class="ch-sum">五点差分、边界处理、迭代求解与收敛阶</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a></span></span><span class="ch-side"><span>约 4,745 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="21-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　有限元初步</h3><p class="ch-sum">弱形式、形函数、单元组装、误差估计</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a><a href="ch06.html#s-6-4">6.4</a></span></span><span class="ch-side"><span>约 5,135 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../20/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：数值代数</span></a><a class="next" href="../22/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：信息科学基础（信息论）</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

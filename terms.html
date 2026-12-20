@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>术语表 — 信息与计算科学学习站</title>
+<meta name="description" content="全站 41 册的核心术语：一句话解释与所在章节，按主题分组">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="index.html">首页</a><a href="framework.html">框架速通</a><a href="courses/index.html">全部册</a><a href="sprint/index.html">7 天速通</a><a href="terms.html" aria-current="page">术语表</a><a href="about.html">关于</a></nav>
+<form class="searchbox" action="search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#h-1"><span class="num">1</span><span class="ttl">数学基础</span></a><a href="#h-2"><span class="num">2</span><span class="ttl">分析、方程与几何</span></a><a href="#h-3"><span class="num">3</span><span class="ttl">概率、统计与优化</span></a><a href="#h-4"><span class="num">4</span><span class="ttl">数值与计算</span></a><a href="#h-5"><span class="num">5</span><span class="ttl">离散、信息与信号</span></a><a href="#h-6"><span class="num">6</span><span class="ttl">编程、系统与控制</span></a><a href="#h-7"><span class="num">7</span><span class="ttl">机器学习</span></a></nav></div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="courses/index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="index.html">首页</a></span><span>术语表</span></nav>
+<header class="page-head"><h1>术语表</h1></header>
+<article class="page-body">
+<p>全站 41 册的核心术语，按主题分组。每条给一句话解释和首次系统讲授的章节，点「册 NN 第 M 章」直接跳转。用法：复习时扫一遍解释，说不清的再回去读那一章；跨册的同一个词（例如「范数」「卷积」「熵」）在不同册里的侧重不同，表中给出的是各自的讲授位置。</p>
+<h2 id="h-1">数学基础</h2>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">术语</th><th style="text-align:left">一句话解释</th><th style="text-align:left">讲授位置</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">确界</td><td style="text-align:left">非空有上界集合的最小上界，实数完备性的起点</td><td style="text-align:left"><a class="xref" href="courses/01/ch01.html">册 01 第 1 章</a></td></tr>
+<tr><td style="text-align:left">闭区间套定理</td><td style="text-align:left">互相嵌套、长度趋零的闭区间有唯一公共点</td><td style="text-align:left"><a class="xref" href="courses/01/ch01.html">册 01 第 1 章</a></td></tr>
+<tr><td style="text-align:left">ε-N 语言</td><td style="text-align:left">用「任给 ε、存在 N、当 n &gt; N 时」刻画数列极限</td><td style="text-align:left"><a class="xref" href="courses/01/ch02.html">册 01 第 2 章</a></td></tr>
+<tr><td style="text-align:left">柯西准则</td><td style="text-align:left">任意两项靠后之后距离可任意小，则数列收敛</td><td style="text-align:left"><a class="xref" href="courses/01/ch02.html">册 01 第 2 章</a></td></tr>
+<tr><td style="text-align:left">上极限与下极限</td><td style="text-align:left">尾部确界的极限，刻画数列最大与最小的聚点</td><td style="text-align:left"><a class="xref" href="courses/01/ch02.html">册 01 第 2 章</a></td></tr>
+<tr><td style="text-align:left">ε-δ 语言</td><td style="text-align:left">用邻域刻画函数极限，N 换成 δ</td><td style="text-align:left"><a class="xref" href="courses/01/ch03.html">册 01 第 3 章</a></td></tr>
+<tr><td style="text-align:left">一致连续</td><td style="text-align:left">对精度的回应不依赖于点的连续性</td><td style="text-align:left"><a class="xref" href="courses/01/ch03.html">册 01 第 3 章</a></td></tr>
+<tr><td style="text-align:left">泰勒公式</td><td style="text-align:left">用多项式逼近函数并给出余项估计</td><td style="text-align:left"><a class="xref" href="courses/01/ch04.html">册 01 第 4 章</a></td></tr>
+<tr><td style="text-align:left">洛必达法则</td><td style="text-align:left">在满足条件时用导数之比求未定式极限</td><td style="text-align:left"><a class="xref" href="courses/01/ch04.html">册 01 第 4 章</a></td></tr>
+<tr><td style="text-align:left">黎曼可积</td><td style="text-align:left">上积分与下积分相等的函数</td><td style="text-align:left"><a class="xref" href="courses/01/ch05.html">册 01 第 5 章</a></td></tr>
+<tr><td style="text-align:left">微积分基本定理</td><td style="text-align:left">变上限积分的导数等于被积函数</td><td style="text-align:left"><a class="xref" href="courses/01/ch05.html">册 01 第 5 章</a></td></tr>
+<tr><td style="text-align:left">反常积分</td><td style="text-align:left">无界区间或无界函数上的极限式积分</td><td style="text-align:left"><a class="xref" href="courses/01/ch05.html">册 01 第 5 章</a></td></tr>
+<tr><td style="text-align:left">绝对收敛与条件收敛</td><td style="text-align:left">各项取绝对值后级数是否仍收敛</td><td style="text-align:left"><a class="xref" href="courses/01/ch06.html">册 01 第 6 章</a></td></tr>
+<tr><td style="text-align:left">阿贝尔判别法与狄利克雷判别法</td><td style="text-align:left">变号级数与函数项级数收敛的两个充分条件</td><td style="text-align:left"><a class="xref" href="courses/01/ch06.html">册 01 第 6 章</a></td></tr>
+<tr><td style="text-align:left">一致收敛</td><td style="text-align:left">余项的上确界趋于零的收敛，极限运算可以交换</td><td style="text-align:left"><a class="xref" href="courses/01/ch07.html">册 01 第 7 章</a></td></tr>
+<tr><td style="text-align:left">幂级数与收敛半径</td><td style="text-align:left">幂级数在圆盘内绝对收敛、圆盘外发散</td><td style="text-align:left"><a class="xref" href="courses/01/ch07.html">册 01 第 7 章</a></td></tr>
+<tr><td style="text-align:left">傅里叶级数</td><td style="text-align:left">用正交三角函数系展开函数</td><td style="text-align:left"><a class="xref" href="courses/01/ch08.html">册 01 第 8 章</a></td></tr>
+<tr><td style="text-align:left">帕塞瓦尔等式</td><td style="text-align:left">内积与范数在正交系下可以逐项计算</td><td style="text-align:left"><a class="xref" href="courses/01/ch08.html">册 01 第 8 章</a></td></tr>
+<tr><td style="text-align:left">全微分</td><td style="text-align:left">多元函数增量的线性主部</td><td style="text-align:left"><a class="xref" href="courses/01/ch09.html">册 01 第 9 章</a></td></tr>
+<tr><td style="text-align:left">隐函数定理</td><td style="text-align:left">方程在局部确定可微函数的条件</td><td style="text-align:left"><a class="xref" href="courses/01/ch09.html">册 01 第 9 章</a></td></tr>
+<tr><td style="text-align:left">拉格朗日乘数法</td><td style="text-align:left">把条件极值化为无约束方程组</td><td style="text-align:left"><a class="xref" href="courses/01/ch09.html">册 01 第 9 章</a></td></tr>
+<tr><td style="text-align:left">雅可比行列式</td><td style="text-align:left">多元换元时体积元的伸缩因子</td><td style="text-align:left"><a class="xref" href="courses/01/ch10.html">册 01 第 10 章</a></td></tr>
+<tr><td style="text-align:left">三大公式</td><td style="text-align:left">Green、Gauss、Stokes 公式：区域积分与边界积分的互化</td><td style="text-align:left"><a class="xref" href="courses/01/ch11.html">册 01 第 11 章</a></td></tr>
+<tr><td style="text-align:left">保守场</td><td style="text-align:left">曲线积分只与起点终点有关、与路径无关的向量场</td><td style="text-align:left"><a class="xref" href="courses/01/ch11.html">册 01 第 11 章</a></td></tr>
+<tr><td style="text-align:left">带余除法</td><td style="text-align:left">除式次数降低的辗转过程，整除理论的起点</td><td style="text-align:left"><a class="xref" href="courses/02/ch01.html">册 02 第 1 章</a></td></tr>
+<tr><td style="text-align:left">重因式</td><td style="text-align:left">同时是真因式的因式，决定根的重数</td><td style="text-align:left"><a class="xref" href="courses/02/ch01.html">册 02 第 1 章</a></td></tr>
+<tr><td style="text-align:left">行列式</td><td style="text-align:left">线性变换的体积缩放与定向</td><td style="text-align:left"><a class="xref" href="courses/02/ch02.html">册 02 第 2 章</a></td></tr>
+<tr><td style="text-align:left">克拉默法则</td><td style="text-align:left">用行列式写出线性方程组的解</td><td style="text-align:left"><a class="xref" href="courses/02/ch02.html">册 02 第 2 章</a></td></tr>
+<tr><td style="text-align:left">范德蒙德行列式</td><td style="text-align:left">各行是变量逐次幂的行列式</td><td style="text-align:left"><a class="xref" href="courses/02/ch02.html">册 02 第 2 章</a></td></tr>
+<tr><td style="text-align:left">秩</td><td style="text-align:left">线性无关的列（行）向量的最大个数</td><td style="text-align:left"><a class="xref" href="courses/02/ch03.html">册 02 第 3 章</a></td></tr>
+<tr><td style="text-align:left">初等变换</td><td style="text-align:left">换行、倍乘、倍加，保持方程组的解集</td><td style="text-align:left"><a class="xref" href="courses/02/ch03.html">册 02 第 3 章</a></td></tr>
+<tr><td style="text-align:left">基础解系</td><td style="text-align:left">齐次方程组解空间的极大线性无关组</td><td style="text-align:left"><a class="xref" href="courses/02/ch03.html">册 02 第 3 章</a></td></tr>
+<tr><td style="text-align:left">线性空间</td><td style="text-align:left">对加法与数乘封闭并满足八条公理的集合</td><td style="text-align:left"><a class="xref" href="courses/02/ch04.html">册 02 第 4 章</a></td></tr>
+<tr><td style="text-align:left">过渡矩阵</td><td style="text-align:left">同一空间两组基之间的坐标变换</td><td style="text-align:left"><a class="xref" href="courses/02/ch04.html">册 02 第 4 章</a></td></tr>
+<tr><td style="text-align:left">直和</td><td style="text-align:left">子空间的交为零时的和空间分解</td><td style="text-align:left"><a class="xref" href="courses/02/ch04.html">册 02 第 4 章</a></td></tr>
+<tr><td style="text-align:left">核与像</td><td style="text-align:left">线性变换的零空间与值域</td><td style="text-align:left"><a class="xref" href="courses/02/ch05.html">册 02 第 5 章</a></td></tr>
+<tr><td style="text-align:left">不变子空间</td><td style="text-align:left">在变换下映回自身的子空间</td><td style="text-align:left"><a class="xref" href="courses/02/ch05.html">册 02 第 5 章</a></td></tr>
+<tr><td style="text-align:left">特征值与特征向量</td><td style="text-align:left">满足 Ax = λx 的数与非零向量</td><td style="text-align:left"><a class="xref" href="courses/02/ch06.html">册 02 第 6 章</a></td></tr>
+<tr><td style="text-align:left">可对角化</td><td style="text-align:left">存在一组基使变换的矩阵是对角阵</td><td style="text-align:left"><a class="xref" href="courses/02/ch06.html">册 02 第 6 章</a></td></tr>
+<tr><td style="text-align:left">最小多项式</td><td style="text-align:left">零化矩阵的次数最低的首一多项式</td><td style="text-align:left"><a class="xref" href="courses/02/ch06.html">册 02 第 6 章</a></td></tr>
+<tr><td style="text-align:left">若尔当标准形</td><td style="text-align:left">复矩阵按相似分类的标准块对角形</td><td style="text-align:left"><a class="xref" href="courses/02/ch07.html">册 02 第 7 章</a></td></tr>
+<tr><td style="text-align:left">施密特正交化</td><td style="text-align:left">由线性无关组构造单位正交组</td><td style="text-align:left"><a class="xref" href="courses/02/ch08.html">册 02 第 8 章</a></td></tr>
+<tr><td style="text-align:left">正交补</td><td style="text-align:left">与子空间每个向量都正交的向量全体</td><td style="text-align:left"><a class="xref" href="courses/02/ch08.html">册 02 第 8 章</a></td></tr>
+<tr><td style="text-align:left">二次型</td><td style="text-align:left">齐次二次多项式，对应一个对称双线性型</td><td style="text-align:left"><a class="xref" href="courses/02/ch09.html">册 02 第 9 章</a></td></tr>
+<tr><td style="text-align:left">惯性定理</td><td style="text-align:left">合同标准形里正、负项个数的唯一性</td><td style="text-align:left"><a class="xref" href="courses/02/ch09.html">册 02 第 9 章</a></td></tr>
+<tr><td style="text-align:left">正定二次型</td><td style="text-align:left">对一切非零向量都取正值的二次型</td><td style="text-align:left"><a class="xref" href="courses/02/ch09.html">册 02 第 9 章</a></td></tr>
+<tr><td style="text-align:left">混合积</td><td style="text-align:left">三个向量的行列式，平行六面体的有向体积</td><td style="text-align:left"><a class="xref" href="courses/03/ch01.html">册 03 第 1 章</a></td></tr>
+<tr><td style="text-align:left">离心率</td><td style="text-align:left">椭圆小于 1、抛物线等于 1、双曲线大于 1 的分类量</td><td style="text-align:left"><a class="xref" href="courses/03/ch03.html">册 03 第 3 章</a></td></tr>
+<tr><td style="text-align:left">极点与极线</td><td style="text-align:left">关于二次曲线互为对偶的点与直线</td><td style="text-align:left"><a class="xref" href="courses/03/ch03.html">册 03 第 3 章</a></td></tr>
+<tr><td style="text-align:left">截痕法</td><td style="text-align:left">用坐标面去截曲面，由截线判断形状</td><td style="text-align:left"><a class="xref" href="courses/03/ch04.html">册 03 第 4 章</a></td></tr>
+<tr><td style="text-align:left">直纹面</td><td style="text-align:left">由一族直线生成的曲面</td><td style="text-align:left"><a class="xref" href="courses/03/ch04.html">册 03 第 4 章</a></td></tr>
+<tr><td style="text-align:left">正交变换</td><td style="text-align:left">保持长度与夹角的线性变换</td><td style="text-align:left"><a class="xref" href="courses/03/ch05.html">册 03 第 5 章</a></td></tr>
+<tr><td style="text-align:left">极坐标</td><td style="text-align:left">用距离和角度确定平面上的点</td><td style="text-align:left"><a class="xref" href="courses/03/ch06.html">册 03 第 6 章</a></td></tr>
+</tbody></table></div>
+<h2 id="h-2">分析、方程与几何</h2>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">术语</th><th style="text-align:left">一句话解释</th><th style="text-align:left">讲授位置</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">利普希茨条件</td><td style="text-align:left">右端函数满足增量受控，保证解存在唯一</td><td style="text-align:left"><a class="xref" href="courses/07/ch02.html">册 07 第 2 章</a></td></tr>
+<tr><td style="text-align:left">朗斯基行列式</td><td style="text-align:left">判断函数组线性无关的行列式</td><td style="text-align:left"><a class="xref" href="courses/07/ch03.html">册 07 第 3 章</a></td></tr>
+<tr><td style="text-align:left">特征方程</td><td style="text-align:left">常系数线性方程对应的代数方程</td><td style="text-align:left"><a class="xref" href="courses/07/ch03.html">册 07 第 3 章</a></td></tr>
+<tr><td style="text-align:left">相平面</td><td style="text-align:left">把方程组的解画成平面上的轨线</td><td style="text-align:left"><a class="xref" href="courses/07/ch06.html">册 07 第 6 章</a></td></tr>
+<tr><td style="text-align:left">解析函数</td><td style="text-align:left">在邻域内处处可导的复函数</td><td style="text-align:left"><a class="xref" href="courses/08/ch02.html">册 08 第 2 章</a></td></tr>
+<tr><td style="text-align:left">柯西–黎曼方程</td><td style="text-align:left">复函数可导时实部与虚部的偏导条件</td><td style="text-align:left"><a class="xref" href="courses/08/ch02.html">册 08 第 2 章</a></td></tr>
+<tr><td style="text-align:left">柯西积分定理</td><td style="text-align:left">解析函数沿同伦闭路的积分为零</td><td style="text-align:left"><a class="xref" href="courses/08/ch03.html">册 08 第 3 章</a></td></tr>
+<tr><td style="text-align:left">洛朗级数</td><td style="text-align:left">圆环内解析函数带负幂项的展开</td><td style="text-align:left"><a class="xref" href="courses/08/ch04.html">册 08 第 4 章</a></td></tr>
+<tr><td style="text-align:left">留数</td><td style="text-align:left">洛朗展开中负一次项的系数，用来计算积分</td><td style="text-align:left"><a class="xref" href="courses/08/ch05.html">册 08 第 5 章</a></td></tr>
+<tr><td style="text-align:left">共形映射</td><td style="text-align:left">保持角度大小的解析映射</td><td style="text-align:left"><a class="xref" href="courses/08/ch06.html">册 08 第 6 章</a></td></tr>
+<tr><td style="text-align:left">调和函数</td><td style="text-align:left">满足拉普拉斯方程、可作解析函数实部的函数</td><td style="text-align:left"><a class="xref" href="courses/08/ch07.html">册 08 第 7 章</a></td></tr>
+<tr><td style="text-align:left">勒贝格测度</td><td style="text-align:left">对一大类集合可加地定义的长度、面积</td><td style="text-align:left"><a class="xref" href="courses/09/ch01.html">册 09 第 1 章</a></td></tr>
+<tr><td style="text-align:left">可测函数</td><td style="text-align:left">能被简单函数逐点逼近的函数</td><td style="text-align:left"><a class="xref" href="courses/09/ch02.html">册 09 第 2 章</a></td></tr>
+<tr><td style="text-align:left">勒贝格积分</td><td style="text-align:left">按函数值分段的积分，比黎曼积分适用面广</td><td style="text-align:left"><a class="xref" href="courses/09/ch03.html">册 09 第 3 章</a></td></tr>
+<tr><td style="text-align:left">控制收敛定理</td><td style="text-align:left">被可积函数控制时极限与积分可交换</td><td style="text-align:left"><a class="xref" href="courses/09/ch04.html">册 09 第 4 章</a></td></tr>
+<tr><td style="text-align:left">Lᵖ 空间</td><td style="text-align:left">p 次幂可积（等价类）函数构成的空间</td><td style="text-align:left"><a class="xref" href="courses/09/ch06.html">册 09 第 6 章</a></td></tr>
+<tr><td style="text-align:left">度量空间</td><td style="text-align:left">定义了距离并满足度量公理的集合</td><td style="text-align:left"><a class="xref" href="courses/10/ch01.html">册 10 第 1 章</a></td></tr>
+<tr><td style="text-align:left">完备性</td><td style="text-align:left">每个柯西列都收敛</td><td style="text-align:left"><a class="xref" href="courses/10/ch01.html">册 10 第 1 章</a></td></tr>
+<tr><td style="text-align:left">压缩映射原理</td><td style="text-align:left">压缩映射有唯一不动点，迭代收敛到它</td><td style="text-align:left"><a class="xref" href="courses/10/index.html">册 10</a></td></tr>
+<tr><td style="text-align:left">赋范空间</td><td style="text-align:left">用范数刻画长度的线性空间</td><td style="text-align:left"><a class="xref" href="courses/10/ch02.html">册 10 第 2 章</a></td></tr>
+<tr><td style="text-align:left">希尔伯特空间</td><td style="text-align:left">有完备内积的空间，有正交投影</td><td style="text-align:left"><a class="xref" href="courses/10/ch03.html">册 10 第 3 章</a></td></tr>
+<tr><td style="text-align:left">算子范数</td><td style="text-align:left">线性算子对单位向量的最大伸缩</td><td style="text-align:left"><a class="xref" href="courses/10/ch04.html">册 10 第 4 章</a></td></tr>
+<tr><td style="text-align:left">三大基本定理</td><td style="text-align:left">开映射、闭图像、一致有界原理</td><td style="text-align:left"><a class="xref" href="courses/10/ch05.html">册 10 第 5 章</a></td></tr>
+<tr><td style="text-align:left">谱</td><td style="text-align:left">使 T − λI 不可逆的复数全体</td><td style="text-align:left"><a class="xref" href="courses/10/ch06.html">册 10 第 6 章</a></td></tr>
+<tr><td style="text-align:left">弱收敛</td><td style="text-align:left">对每个泛函都收敛，比按范数收敛弱</td><td style="text-align:left"><a class="xref" href="courses/10/ch07.html">册 10 第 7 章</a></td></tr>
+<tr><td style="text-align:left">双曲型、抛物型、椭圆型</td><td style="text-align:left">二阶线性偏微分方程按主部符号的分类</td><td style="text-align:left"><a class="xref" href="courses/11/ch01.html">册 11 第 1 章</a></td></tr>
+<tr><td style="text-align:left">特征函数展开</td><td style="text-align:left">用本征问题的解展开定解问题的解</td><td style="text-align:left"><a class="xref" href="courses/11/ch06.html">册 11 第 6 章</a></td></tr>
+<tr><td style="text-align:left">弱解</td><td style="text-align:left">分部积分后满足方程的广义解</td><td style="text-align:left"><a class="xref" href="courses/11/ch08.html">册 11 第 8 章</a></td></tr>
+<tr><td style="text-align:left">群</td><td style="text-align:left">有单位元、有逆元、乘法结合的集合</td><td style="text-align:left"><a class="xref" href="courses/12/ch01.html">册 12 第 1 章</a></td></tr>
+<tr><td style="text-align:left">陪集与商群</td><td style="text-align:left">按子群划分等价类，在类之间定义运算</td><td style="text-align:left"><a class="xref" href="courses/12/ch02.html">册 12 第 2 章</a></td></tr>
+<tr><td style="text-align:left">群作用</td><td style="text-align:left">群到集合的双射群的同态</td><td style="text-align:left"><a class="xref" href="courses/12/ch03.html">册 12 第 3 章</a></td></tr>
+<tr><td style="text-align:left">理想</td><td style="text-align:left">环中对乘法封闭的子环</td><td style="text-align:left"><a class="xref" href="courses/12/ch04.html">册 12 第 4 章</a></td></tr>
+<tr><td style="text-align:left">唯一分解整环</td><td style="text-align:left">每个非零元能唯一分解为不可约元之积的整环</td><td style="text-align:left"><a class="xref" href="courses/12/ch05.html">册 12 第 5 章</a></td></tr>
+<tr><td style="text-align:left">域扩张</td><td style="text-align:left">在一个域上添加元素得到更大的域</td><td style="text-align:left"><a class="xref" href="courses/12/ch06.html">册 12 第 6 章</a></td></tr>
+<tr><td style="text-align:left">伽罗瓦理论</td><td style="text-align:left">用扩张的自同构群判断方程能否根式求解</td><td style="text-align:left"><a class="xref" href="courses/12/ch07.html">册 12 第 7 章</a></td></tr>
+<tr><td style="text-align:left">第一基本形式</td><td style="text-align:left">曲面上曲线长度的二次型</td><td style="text-align:left"><a class="xref" href="courses/13/ch02.html">册 13 第 2 章</a></td></tr>
+<tr><td style="text-align:left">第二基本形式</td><td style="text-align:left">刻画曲面弯曲程度的法向变化率</td><td style="text-align:left"><a class="xref" href="courses/13/ch03.html">册 13 第 3 章</a></td></tr>
+<tr><td style="text-align:left">高斯曲率</td><td style="text-align:left">两个主曲率之积，内蕴几何的核心量</td><td style="text-align:left"><a class="xref" href="courses/13/ch03.html">册 13 第 3 章</a></td></tr>
+<tr><td style="text-align:left">测地线</td><td style="text-align:left">局部最短的曲线</td><td style="text-align:left"><a class="xref" href="courses/13/ch05.html">册 13 第 5 章</a></td></tr>
+<tr><td style="text-align:left">高斯–博内定理</td><td style="text-align:left">曲率的积分与欧拉示性数的关系</td><td style="text-align:left"><a class="xref" href="courses/13/ch06.html">册 13 第 6 章</a></td></tr>
+<tr><td style="text-align:left">拓扑基</td><td style="text-align:left">用并集生成全部开集的一族集合</td><td style="text-align:left"><a class="xref" href="courses/14/ch01.html">册 14 第 1 章</a></td></tr>
+<tr><td style="text-align:left">同胚</td><td style="text-align:left">连续且逆映射也连续的双射</td><td style="text-align:left"><a class="xref" href="courses/14/ch02.html">册 14 第 2 章</a></td></tr>
+<tr><td style="text-align:left">紧性</td><td style="text-align:left">每个开覆盖都有有限子覆盖</td><td style="text-align:left"><a class="xref" href="courses/14/ch03.html">册 14 第 3 章</a></td></tr>
+<tr><td style="text-align:left">连通性</td><td style="text-align:left">不能分成两个互不相交的开集</td><td style="text-align:left"><a class="xref" href="courses/14/ch04.html">册 14 第 4 章</a></td></tr>
+<tr><td style="text-align:left">基本群</td><td style="text-align:left">闭路按同伦分类构成的群</td><td style="text-align:left"><a class="xref" href="courses/14/ch05.html">册 14 第 5 章</a></td></tr>
+<tr><td style="text-align:left">欧拉示性数</td><td style="text-align:left">顶点数减边数加面数，曲面的拓扑不变量</td><td style="text-align:left"><a class="xref" href="courses/14/ch06.html">册 14 第 6 章</a></td></tr>
+<tr><td style="text-align:left">拉普拉斯变换</td><td style="text-align:left">把微分方程化为代数方程的积分变换</td><td style="text-align:left"><a class="xref" href="courses/27/ch02.html">册 27 第 2 章</a></td></tr>
+<tr><td style="text-align:left">格林函数</td><td style="text-align:left">边值问题里表示点源影响的基本解</td><td style="text-align:left"><a class="xref" href="courses/27/ch07.html">册 27 第 7 章</a></td></tr>
+</tbody></table></div>
+<h2 id="h-3">概率、统计与优化</h2>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">术语</th><th style="text-align:left">一句话解释</th><th style="text-align:left">讲授位置</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">概率空间</td><td style="text-align:left">样本空间、事件 σ 代数与概率测度</td><td style="text-align:left"><a class="xref" href="courses/15/ch01.html">册 15 第 1 章</a></td></tr>
+<tr><td style="text-align:left">全概率公式与贝叶斯公式</td><td style="text-align:left">由原因求结果、由结果反推原因</td><td style="text-align:left"><a class="xref" href="courses/15/ch01.html">册 15 第 1 章</a></td></tr>
+<tr><td style="text-align:left">随机变量</td><td style="text-align:left">把样本点对应到实数的函数</td><td style="text-align:left"><a class="xref" href="courses/15/ch02.html">册 15 第 2 章</a></td></tr>
+<tr><td style="text-align:left">分布函数</td><td style="text-align:left">F(x) = P(X ≤ x)</td><td style="text-align:left"><a class="xref" href="courses/15/ch02.html">册 15 第 2 章</a></td></tr>
+<tr><td style="text-align:left">边缘分布与条件分布</td><td style="text-align:left">只看一个分量、或固定其余分量时的分布</td><td style="text-align:left"><a class="xref" href="courses/15/ch03.html">册 15 第 3 章</a></td></tr>
+<tr><td style="text-align:left">数学期望与方差</td><td style="text-align:left">随机变量的平均位置与离散程度</td><td style="text-align:left"><a class="xref" href="courses/15/ch04.html">册 15 第 4 章</a></td></tr>
+<tr><td style="text-align:left">协方差与相关系数</td><td style="text-align:left">两个随机变量线性关系强弱的度量</td><td style="text-align:left"><a class="xref" href="courses/15/ch04.html">册 15 第 4 章</a></td></tr>
+<tr><td style="text-align:left">特征函数</td><td style="text-align:left">E(e^(itX))，分布的傅里叶变换</td><td style="text-align:left"><a class="xref" href="courses/15/ch05.html">册 15 第 5 章</a></td></tr>
+<tr><td style="text-align:left">大数定律</td><td style="text-align:left">独立重复下频率趋于概率</td><td style="text-align:left"><a class="xref" href="courses/15/ch06.html">册 15 第 6 章</a></td></tr>
+<tr><td style="text-align:left">中心极限定理</td><td style="text-align:left">独立随机变量之和的标准化分布趋于正态分布</td><td style="text-align:left"><a class="xref" href="courses/15/ch07.html">册 15 第 7 章</a></td></tr>
+<tr><td style="text-align:left">统计量</td><td style="text-align:left">样本的不含未知参数的函数</td><td style="text-align:left"><a class="xref" href="courses/16/ch01.html">册 16 第 1 章</a></td></tr>
+<tr><td style="text-align:left">χ²、t、F 分布</td><td style="text-align:left">由正态样本构造的三个抽样分布</td><td style="text-align:left"><a class="xref" href="courses/16/ch02.html">册 16 第 2 章</a></td></tr>
+<tr><td style="text-align:left">矩估计与最大似然估计</td><td style="text-align:left">用样本矩替换、或让样本出现的概率最大</td><td style="text-align:left"><a class="xref" href="courses/16/ch03.html">册 16 第 3 章</a></td></tr>
+<tr><td style="text-align:left">无偏性</td><td style="text-align:left">估计量的期望等于被估计的参数</td><td style="text-align:left"><a class="xref" href="courses/16/ch03.html">册 16 第 3 章</a></td></tr>
+<tr><td style="text-align:left">充分统计量</td><td style="text-align:left">含有样本中全部参数信息的统计量</td><td style="text-align:left"><a class="xref" href="courses/16/ch04.html">册 16 第 4 章</a></td></tr>
+<tr><td style="text-align:left">置信区间</td><td style="text-align:left">以规定的概率盖住参数的随机区间</td><td style="text-align:left"><a class="xref" href="courses/16/ch05.html">册 16 第 5 章</a></td></tr>
+<tr><td style="text-align:left">两类错误</td><td style="text-align:left">假设检验中的弃真与取伪</td><td style="text-align:left"><a class="xref" href="courses/16/ch06.html">册 16 第 6 章</a></td></tr>
+<tr><td style="text-align:left">马尔可夫性</td><td style="text-align:left">已知现在时，未来与过去无关</td><td style="text-align:left"><a class="xref" href="courses/17/ch02.html">册 17 第 2 章</a></td></tr>
+<tr><td style="text-align:left">平稳分布</td><td style="text-align:left">马尔可夫链长时间运行后的不变分布</td><td style="text-align:left"><a class="xref" href="courses/17/ch02.html">册 17 第 2 章</a></td></tr>
+<tr><td style="text-align:left">泊松过程</td><td style="text-align:left">独立增量、计数服从泊松分布的随机过程</td><td style="text-align:left"><a class="xref" href="courses/17/ch03.html">册 17 第 3 章</a></td></tr>
+<tr><td style="text-align:left">布朗运动</td><td style="text-align:left">增量独立平稳、路径连续的随机过程</td><td style="text-align:left"><a class="xref" href="courses/17/ch04.html">册 17 第 4 章</a></td></tr>
+<tr><td style="text-align:left">鞅</td><td style="text-align:left">条件期望等于当前值的随机过程</td><td style="text-align:left"><a class="xref" href="courses/17/ch05.html">册 17 第 5 章</a></td></tr>
+<tr><td style="text-align:left">线性规划</td><td style="text-align:left">目标与约束都是线性的优化问题</td><td style="text-align:left"><a class="xref" href="courses/18/ch01.html">册 18 第 1 章</a></td></tr>
+<tr><td style="text-align:left">对偶问题</td><td style="text-align:left">每个线性规划都对应一个对偶的线性规划</td><td style="text-align:left"><a class="xref" href="courses/18/ch02.html">册 18 第 2 章</a></td></tr>
+<tr><td style="text-align:left">凸集与凸函数</td><td style="text-align:left">两点的连线仍在集合内；弦在曲线上方</td><td style="text-align:left"><a class="xref" href="courses/18/ch06.html">册 18 第 6 章</a></td></tr>
+<tr><td style="text-align:left">KKT 条件</td><td style="text-align:left">带约束优化问题一阶必要的条件</td><td style="text-align:left"><a class="xref" href="courses/18/ch06.html">册 18 第 6 章</a></td></tr>
+<tr><td style="text-align:left">梯度下降</td><td style="text-align:left">沿负梯度方向逐步减小目标函数</td><td style="text-align:left"><a class="xref" href="courses/18/ch07.html">册 18 第 7 章</a></td></tr>
+<tr><td style="text-align:left">自助法</td><td style="text-align:left">有放回地重抽样来估计统计量的分布</td><td style="text-align:left"><a class="xref" href="courses/25/ch03.html">册 25 第 3 章</a></td></tr>
+<tr><td style="text-align:left">过拟合</td><td style="text-align:left">模型记住了噪声，泛化能力变差</td><td style="text-align:left"><a class="xref" href="courses/25/ch04.html">册 25 第 4 章</a></td></tr>
+</tbody></table></div>
+<h2 id="h-4">数值与计算</h2>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">术语</th><th style="text-align:left">一句话解释</th><th style="text-align:left">讲授位置</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">条件数</td><td style="text-align:left">输入的相对误差被放大成输出相对误差的倍数</td><td style="text-align:left"><a class="xref" href="courses/19/ch01.html">册 19 第 1 章</a></td></tr>
+<tr><td style="text-align:left">有效数字</td><td style="text-align:left">从第一个非零数字起可信的位数</td><td style="text-align:left"><a class="xref" href="courses/19/ch01.html">册 19 第 1 章</a></td></tr>
+<tr><td style="text-align:left">拉格朗日插值</td><td style="text-align:left">过给定节点的多项式插值</td><td style="text-align:left"><a class="xref" href="courses/19/ch02.html">册 19 第 2 章</a></td></tr>
+<tr><td style="text-align:left">牛顿差商</td><td style="text-align:left">逐个添加节点的插值公式</td><td style="text-align:left"><a class="xref" href="courses/19/ch02.html">册 19 第 2 章</a></td></tr>
+<tr><td style="text-align:left">龙格现象</td><td style="text-align:left">等距节点上的高次插值在端点附近剧烈振荡</td><td style="text-align:left"><a class="xref" href="courses/19/ch02.html">册 19 第 2 章</a></td></tr>
+<tr><td style="text-align:left">三次样条</td><td style="text-align:left">分段三次、二阶导数连续的插值</td><td style="text-align:left"><a class="xref" href="courses/19/ch02.html">册 19 第 2 章</a></td></tr>
+<tr><td style="text-align:left">高斯求积</td><td style="text-align:left">选取节点和权，使低阶公式达到最高代数精度</td><td style="text-align:left"><a class="xref" href="courses/19/ch04.html">册 19 第 4 章</a></td></tr>
+<tr><td style="text-align:left">龙贝格积分</td><td style="text-align:left">对梯形值逐次外推以加速收敛</td><td style="text-align:left"><a class="xref" href="courses/19/ch04.html">册 19 第 4 章</a></td></tr>
+<tr><td style="text-align:left">牛顿法</td><td style="text-align:left">用切线近似求根，达到平方收敛</td><td style="text-align:left"><a class="xref" href="courses/19/ch05.html">册 19 第 5 章</a></td></tr>
+<tr><td style="text-align:left">列主元消元</td><td style="text-align:left">每步选绝对值最大的元作主元以控制误差</td><td style="text-align:left"><a class="xref" href="courses/19/ch06.html">册 19 第 6 章</a></td></tr>
+<tr><td style="text-align:left">LU 分解</td><td style="text-align:left">把方阵分解为单位下三角阵与上三角阵之积</td><td style="text-align:left"><a class="xref" href="courses/19/ch06.html">册 19 第 6 章</a></td></tr>
+<tr><td style="text-align:left">谱半径判据</td><td style="text-align:left">线性迭代法收敛当且仅当迭代矩阵的谱半径小于 1</td><td style="text-align:left"><a class="xref" href="courses/19/ch07.html">册 19 第 7 章</a></td></tr>
+<tr><td style="text-align:left">矩阵范数</td><td style="text-align:left">与向量范数相容的矩阵大小度量</td><td style="text-align:left"><a class="xref" href="courses/20/ch01.html">册 20 第 1 章</a></td></tr>
+<tr><td style="text-align:left">QR 分解与最小二乘</td><td style="text-align:left">正交阵乘上三角阵，用于求最小二乘解</td><td style="text-align:left"><a class="xref" href="courses/20/ch03.html">册 20 第 3 章</a></td></tr>
+<tr><td style="text-align:left">奇异值分解</td><td style="text-align:left">A = UΣVᵀ，把矩阵正交对角化</td><td style="text-align:left"><a class="xref" href="courses/20/ch05.html">册 20 第 5 章</a></td></tr>
+<tr><td style="text-align:left">Krylov 子空间迭代</td><td style="text-align:left">只用矩阵与向量的乘积构造近似解的迭代法</td><td style="text-align:left"><a class="xref" href="courses/20/ch06.html">册 20 第 6 章</a></td></tr>
+<tr><td style="text-align:left">欧拉法与龙格–库塔法</td><td style="text-align:left">用斜率的组合逐步推进常微分方程的数值解</td><td style="text-align:left"><a class="xref" href="courses/21/ch02.html">册 21 第 2 章</a></td></tr>
+<tr><td style="text-align:left">CFL 条件</td><td style="text-align:left">显式格式保持稳定的步长与网格比限制</td><td style="text-align:left"><a class="xref" href="courses/21/ch03.html">册 21 第 3 章</a></td></tr>
+<tr><td style="text-align:left">有限元法</td><td style="text-align:left">剖分区域、用分片多项式求近似解</td><td style="text-align:left"><a class="xref" href="courses/21/ch06.html">册 21 第 6 章</a></td></tr>
+<tr><td style="text-align:left">阿姆达尔定律</td><td style="text-align:left">加速比受串行部分限制</td><td style="text-align:left"><a class="xref" href="courses/28/ch01.html">册 28 第 1 章</a></td></tr>
+<tr><td style="text-align:left">MPI</td><td style="text-align:left">分布式内存并行的消息传递接口</td><td style="text-align:left"><a class="xref" href="courses/28/ch02.html">册 28 第 2 章</a></td></tr>
+<tr><td style="text-align:left">OpenMP</td><td style="text-align:left">共享内存并行的编译制导接口</td><td style="text-align:left"><a class="xref" href="courses/28/ch03.html">册 28 第 3 章</a></td></tr>
+<tr><td style="text-align:left">等值线</td><td style="text-align:left">标量场取值相等的点连成的线</td><td style="text-align:left"><a class="xref" href="courses/29/ch02.html">册 29 第 2 章</a></td></tr>
+<tr><td style="text-align:left">体绘制</td><td style="text-align:left">直接由三维数据生成图像的可视化方法</td><td style="text-align:left"><a class="xref" href="courses/29/ch04.html">册 29 第 4 章</a></td></tr>
+</tbody></table></div>
+<h2 id="h-5">离散、信息与信号</h2>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">术语</th><th style="text-align:left">一句话解释</th><th style="text-align:left">讲授位置</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">真值表</td><td style="text-align:left">列出命题变元所有取值以判定推理形式</td><td style="text-align:left"><a class="xref" href="courses/06/ch01.html">册 06 第 1 章</a></td></tr>
+<tr><td style="text-align:left">量词</td><td style="text-align:left">「所有」「存在」的符号化：∀ 与 ∃</td><td style="text-align:left"><a class="xref" href="courses/06/ch02.html">册 06 第 2 章</a></td></tr>
+<tr><td style="text-align:left">等价关系与划分</td><td style="text-align:left">自反、对称、传递的关系与集合分类一一对应</td><td style="text-align:left"><a class="xref" href="courses/06/ch03.html">册 06 第 3 章</a></td></tr>
+<tr><td style="text-align:left">基数</td><td style="text-align:left">元素个数的推广，区分可数与不可数</td><td style="text-align:left"><a class="xref" href="courses/06/ch04.html">册 06 第 4 章</a></td></tr>
+<tr><td style="text-align:left">欧拉公式</td><td style="text-align:left">连通平面图满足 V − E + F = 2</td><td style="text-align:left"><a class="xref" href="courses/06/ch05.html">册 06 第 5 章</a></td></tr>
+<tr><td style="text-align:left">欧拉图与哈密顿图</td><td style="text-align:left">经过每条边一次、经过每个点一次的回路</td><td style="text-align:left"><a class="xref" href="courses/06/ch06.html">册 06 第 6 章</a></td></tr>
+<tr><td style="text-align:left">鸽巢原理</td><td style="text-align:left">n 个抽屉放进多于 n 个物体必有一个抽屉有重合</td><td style="text-align:left"><a class="xref" href="courses/06/ch07.html">册 06 第 7 章</a></td></tr>
+<tr><td style="text-align:left">生成函数</td><td style="text-align:left">用幂级数的系数编码数列的计数工具</td><td style="text-align:left"><a class="xref" href="courses/06/ch07.html">册 06 第 7 章</a></td></tr>
+<tr><td style="text-align:left">同态</td><td style="text-align:left">保持运算的映射</td><td style="text-align:left"><a class="xref" href="courses/06/ch08.html">册 06 第 8 章</a></td></tr>
+<tr><td style="text-align:left">熵</td><td style="text-align:left">随机变量不确定性的度量</td><td style="text-align:left"><a class="xref" href="courses/22/ch01.html">册 22 第 1 章</a></td></tr>
+<tr><td style="text-align:left">互信息</td><td style="text-align:left">两个随机变量共享的信息量</td><td style="text-align:left"><a class="xref" href="courses/22/ch01.html">册 22 第 1 章</a></td></tr>
+<tr><td style="text-align:left">信源编码定理</td><td style="text-align:left">平均码长以熵为下界且可以逼近它</td><td style="text-align:left"><a class="xref" href="courses/22/ch02.html">册 22 第 2 章</a></td></tr>
+<tr><td style="text-align:left">信道容量</td><td style="text-align:left">互信息在输入分布上的最大值</td><td style="text-align:left"><a class="xref" href="courses/22/ch03.html">册 22 第 3 章</a></td></tr>
+<tr><td style="text-align:left">线性码</td><td style="text-align:left">码字构成有限域上线性子空间的纠错码</td><td style="text-align:left"><a class="xref" href="courses/23/ch01.html">册 23 第 1 章</a></td></tr>
+<tr><td style="text-align:left">汉明码</td><td style="text-align:left">能纠正一个差错的完备码</td><td style="text-align:left"><a class="xref" href="courses/23/ch02.html">册 23 第 2 章</a></td></tr>
+<tr><td style="text-align:left">循环码</td><td style="text-align:left">循环移位后仍是码字的线性码</td><td style="text-align:left"><a class="xref" href="courses/23/ch03.html">册 23 第 3 章</a></td></tr>
+<tr><td style="text-align:left">卷积码</td><td style="text-align:left">输出与当前及之前若干输入有关的编码</td><td style="text-align:left"><a class="xref" href="courses/23/ch04.html">册 23 第 4 章</a></td></tr>
+<tr><td style="text-align:left">采样定理</td><td style="text-align:left">采样频率超过带宽的两倍即可无失真重建</td><td style="text-align:left"><a class="xref" href="courses/24/ch01.html">册 24 第 1 章</a></td></tr>
+<tr><td style="text-align:left">z 变换</td><td style="text-align:left">离散序列的洛朗级数表示</td><td style="text-align:left"><a class="xref" href="courses/24/ch02.html">册 24 第 2 章</a></td></tr>
+<tr><td style="text-align:left">离散傅里叶变换与 FFT</td><td style="text-align:left">有限长序列的频域表示及其快速算法</td><td style="text-align:left"><a class="xref" href="courses/24/ch03.html">册 24 第 3 章</a></td></tr>
+<tr><td style="text-align:left">卷积</td><td style="text-align:left">输出等于输入与系统冲激响应的卷积和</td><td style="text-align:left"><a class="xref" href="courses/24/ch03.html">册 24 第 3 章</a></td></tr>
+<tr><td style="text-align:left">FIR 与 IIR 滤波器</td><td style="text-align:left">冲激响应有限长与无限长的两类数字滤波器</td><td style="text-align:left"><a class="xref" href="courses/24/ch04.html">册 24 第 4 章</a></td></tr>
+</tbody></table></div>
+<h2 id="h-6">编程、系统与控制</h2>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">术语</th><th style="text-align:left">一句话解释</th><th style="text-align:left">讲授位置</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">递归</td><td style="text-align:left">函数调用自身，必须有基准情形</td><td style="text-align:left"><a class="xref" href="courses/04/ch03.html">册 04 第 3 章</a></td></tr>
+<tr><td style="text-align:left">指针</td><td style="text-align:left">存放地址的变量</td><td style="text-align:left"><a class="xref" href="courses/04/ch05.html">册 04 第 5 章</a></td></tr>
+<tr><td style="text-align:left">栈与堆</td><td style="text-align:left">按作用域自动回收与手动管理的内存区域</td><td style="text-align:left"><a class="xref" href="courses/04/ch05.html">册 04 第 5 章</a></td></tr>
+<tr><td style="text-align:left">作用域</td><td style="text-align:left">名字可见的范围，查找按由内向外进行</td><td style="text-align:left"><a class="xref" href="courses/05/ch03.html">册 05 第 3 章</a></td></tr>
+<tr><td style="text-align:left">异常处理</td><td style="text-align:left">用 try、except、finally 处理运行时错误</td><td style="text-align:left"><a class="xref" href="courses/05/ch05.html">册 05 第 5 章</a></td></tr>
+<tr><td style="text-align:left">广播</td><td style="text-align:left">NumPy 按维度自动对齐扩展数组的运算规则</td><td style="text-align:left"><a class="xref" href="courses/05/ch06.html">册 05 第 6 章</a></td></tr>
+<tr><td style="text-align:left">时间复杂度</td><td style="text-align:left">运行时间随输入规模增长的阶</td><td style="text-align:left"><a class="xref" href="courses/30/ch01.html">册 30 第 1 章</a></td></tr>
+<tr><td style="text-align:left">抽象数据类型</td><td style="text-align:left">只规定操作接口、不规定实现的数据类型</td><td style="text-align:left"><a class="xref" href="courses/30/ch01.html">册 30 第 1 章</a></td></tr>
+<tr><td style="text-align:left">平衡二叉搜索树</td><td style="text-align:left">左右子树高度差受限，保证对数时间的查找</td><td style="text-align:left"><a class="xref" href="courses/30/ch03.html">册 30 第 3 章</a></td></tr>
+<tr><td style="text-align:left">广度优先与深度优先搜索</td><td style="text-align:left">分别用队列与栈遍历图</td><td style="text-align:left"><a class="xref" href="courses/30/ch04.html">册 30 第 4 章</a></td></tr>
+<tr><td style="text-align:left">比较排序的下界</td><td style="text-align:left">基于比较的排序至少需要约 n log n 次比较</td><td style="text-align:left"><a class="xref" href="courses/30/ch05.html">册 30 第 5 章</a></td></tr>
+<tr><td style="text-align:left">哈希表</td><td style="text-align:left">用哈希函数把键映射到桶，平均常数时间查找</td><td style="text-align:left"><a class="xref" href="courses/30/ch06.html">册 30 第 6 章</a></td></tr>
+<tr><td style="text-align:left">KMP 算法</td><td style="text-align:left">利用已匹配的信息做线性时间的串匹配</td><td style="text-align:left"><a class="xref" href="courses/30/ch07.html">册 30 第 7 章</a></td></tr>
+<tr><td style="text-align:left">补码</td><td style="text-align:left">用同余表示有符号整数的编码</td><td style="text-align:left"><a class="xref" href="courses/31/ch01.html">册 31 第 1 章</a></td></tr>
+<tr><td style="text-align:left">IEEE 754 浮点数</td><td style="text-align:left">符号、阶码、尾数的二进制浮点标准</td><td style="text-align:left"><a class="xref" href="courses/31/ch01.html">册 31 第 1 章</a></td></tr>
+<tr><td style="text-align:left">流水线</td><td style="text-align:left">把指令执行分成阶段并重叠进行</td><td style="text-align:left"><a class="xref" href="courses/31/ch03.html">册 31 第 3 章</a></td></tr>
+<tr><td style="text-align:left">局部性</td><td style="text-align:left">程序倾向于访问最近的或相邻的数据，缓存据此加速</td><td style="text-align:left"><a class="xref" href="courses/31/ch04.html">册 31 第 4 章</a></td></tr>
+<tr><td style="text-align:left">分治</td><td style="text-align:left">递归求解子问题后合并结果</td><td style="text-align:left"><a class="xref" href="courses/32/ch02.html">册 32 第 2 章</a></td></tr>
+<tr><td style="text-align:left">动态规划</td><td style="text-align:left">把重叠子问题的解存表复用</td><td style="text-align:left"><a class="xref" href="courses/32/ch03.html">册 32 第 3 章</a></td></tr>
+<tr><td style="text-align:left">贪心算法</td><td style="text-align:left">每一步取当前最优，正确性靠交换论证</td><td style="text-align:left"><a class="xref" href="courses/32/ch04.html">册 32 第 4 章</a></td></tr>
+<tr><td style="text-align:left">戴克斯特拉算法</td><td style="text-align:left">非负权图上单源最短路的贪心算法</td><td style="text-align:left"><a class="xref" href="courses/32/ch05.html">册 32 第 5 章</a></td></tr>
+<tr><td style="text-align:left">NP 完全性</td><td style="text-align:left">NP 中最难的问题类，一个有多项式算法则全部有</td><td style="text-align:left"><a class="xref" href="courses/32/ch06.html">册 32 第 6 章</a></td></tr>
+<tr><td style="text-align:left">近似比</td><td style="text-align:left">近似解与最优解之比的上界</td><td style="text-align:left"><a class="xref" href="courses/32/ch07.html">册 32 第 7 章</a></td></tr>
+<tr><td style="text-align:left">进程与线程</td><td style="text-align:left">操作系统的资源分配单位与调度单位</td><td style="text-align:left"><a class="xref" href="courses/33/ch01.html">册 33 第 1 章</a></td></tr>
+<tr><td style="text-align:left">临界区与互斥</td><td style="text-align:left">一次只允许一个执行流进入的代码段</td><td style="text-align:left"><a class="xref" href="courses/33/ch03.html">册 33 第 3 章</a></td></tr>
+<tr><td style="text-align:left">死锁</td><td style="text-align:left">循环等待引起的永久阻塞</td><td style="text-align:left"><a class="xref" href="courses/33/ch03.html">册 33 第 3 章</a></td></tr>
+<tr><td style="text-align:left">虚拟内存</td><td style="text-align:left">用页表把虚拟地址映射到物理内存</td><td style="text-align:left"><a class="xref" href="courses/33/ch04.html">册 33 第 4 章</a></td></tr>
+<tr><td style="text-align:left">范式</td><td style="text-align:left">消除冗余和异常的关系模式级别</td><td style="text-align:left"><a class="xref" href="courses/34/ch03.html">册 34 第 3 章</a></td></tr>
+<tr><td style="text-align:left">事务的 ACID</td><td style="text-align:left">原子性、一致性、隔离性、持久性</td><td style="text-align:left"><a class="xref" href="courses/34/ch04.html">册 34 第 4 章</a></td></tr>
+<tr><td style="text-align:left">B+ 树</td><td style="text-align:left">适合磁盘访问的多路平衡查找树</td><td style="text-align:left"><a class="xref" href="courses/34/ch05.html">册 34 第 5 章</a></td></tr>
+<tr><td style="text-align:left">正则表达式与有限自动机</td><td style="text-align:left">词法分析的工具与等价的识别模型</td><td style="text-align:left"><a class="xref" href="courses/35/ch01.html">册 35 第 1 章</a></td></tr>
+<tr><td style="text-align:left">LL 与 LR 分析</td><td style="text-align:left">自顶向下与自底向上的语法分析方法</td><td style="text-align:left"><a class="xref" href="courses/35/ch02.html">册 35 第 2 章</a></td></tr>
+<tr><td style="text-align:left">三地址码</td><td style="text-align:left">编译器常用的中间表示</td><td style="text-align:left"><a class="xref" href="courses/35/ch05.html">册 35 第 5 章</a></td></tr>
+<tr><td style="text-align:left">分层模型</td><td style="text-align:left">网络协议按功能分层（OSI、TCP/IP）</td><td style="text-align:left"><a class="xref" href="courses/36/ch01.html">册 36 第 1 章</a></td></tr>
+<tr><td style="text-align:left">子网掩码</td><td style="text-align:left">区分 IP 地址的网络位与主机位</td><td style="text-align:left"><a class="xref" href="courses/36/ch03.html">册 36 第 3 章</a></td></tr>
+<tr><td style="text-align:left">三次握手</td><td style="text-align:left">TCP 建立连接的过程</td><td style="text-align:left"><a class="xref" href="courses/36/ch04.html">册 36 第 4 章</a></td></tr>
+<tr><td style="text-align:left">拥塞控制</td><td style="text-align:left">TCP 根据网络状况调整发送速率</td><td style="text-align:left"><a class="xref" href="courses/36/ch04.html">册 36 第 4 章</a></td></tr>
+<tr><td style="text-align:left">单元测试</td><td style="text-align:left">对最小可测单元的自动化验证</td><td style="text-align:left"><a class="xref" href="courses/39/ch03.html">册 39 第 3 章</a></td></tr>
+<tr><td style="text-align:left">持续集成</td><td style="text-align:left">频繁合并并自动构建、测试</td><td style="text-align:left"><a class="xref" href="courses/39/ch04.html">册 39 第 4 章</a></td></tr>
+<tr><td style="text-align:left">状态空间</td><td style="text-align:left">用一阶方程组描述线性系统</td><td style="text-align:left"><a class="xref" href="courses/26/ch01.html">册 26 第 1 章</a></td></tr>
+<tr><td style="text-align:left">李雅普诺夫稳定性</td><td style="text-align:left">用能量型函数判定平衡点稳定</td><td style="text-align:left"><a class="xref" href="courses/26/ch02.html">册 26 第 2 章</a></td></tr>
+<tr><td style="text-align:left">能控性与能观性</td><td style="text-align:left">输入能否驾驭状态、输出能否反映状态</td><td style="text-align:left"><a class="xref" href="courses/26/ch03.html">册 26 第 3 章</a></td></tr>
+<tr><td style="text-align:left">PID 控制</td><td style="text-align:left">按比例、积分、微分三项合成控制量</td><td style="text-align:left"><a class="xref" href="courses/26/ch05.html">册 26 第 5 章</a></td></tr>
+</tbody></table></div>
+<h2 id="h-7">机器学习</h2>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">术语</th><th style="text-align:left">一句话解释</th><th style="text-align:left">讲授位置</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">偏差与方差</td><td style="text-align:left">模型误差来自假设过简，还是对训练数据过敏</td><td style="text-align:left"><a class="xref" href="courses/38/ch01.html">册 38 第 1 章</a></td></tr>
+<tr><td style="text-align:left">交叉验证</td><td style="text-align:left">轮流留出子集验证，以估计泛化误差</td><td style="text-align:left"><a class="xref" href="courses/38/ch01.html">册 38 第 1 章</a></td></tr>
+<tr><td style="text-align:left">逻辑回归</td><td style="text-align:left">用 sigmoid 把线性模型的输出变成概率</td><td style="text-align:left"><a class="xref" href="courses/38/ch02.html">册 38 第 2 章</a></td></tr>
+<tr><td style="text-align:left">支持向量机</td><td style="text-align:left">以最大间隔分隔两类的分类器</td><td style="text-align:left"><a class="xref" href="courses/38/ch03.html">册 38 第 3 章</a></td></tr>
+<tr><td style="text-align:left">集成学习</td><td style="text-align:left">组合多个弱学习器以降低方差或偏差</td><td style="text-align:left"><a class="xref" href="courses/38/ch04.html">册 38 第 4 章</a></td></tr>
+<tr><td style="text-align:left">K 均值聚类</td><td style="text-align:left">按到中心的距离迭代分配样本的聚类算法</td><td style="text-align:left"><a class="xref" href="courses/38/ch05.html">册 38 第 5 章</a></td></tr>
+<tr><td style="text-align:left">反向传播</td><td style="text-align:left">用链式法则逐层计算神经网络的梯度</td><td style="text-align:left"><a class="xref" href="courses/38/ch06.html">册 38 第 6 章</a></td></tr>
+</tbody></table></div>
+
+</article>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="terms.html">术语表</a> · <a href="about.html">关于本站</a> · <a href="search.html">全站搜索</a> · <a href="framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="assets/js/site.js"></script>
+</body>
+</html>

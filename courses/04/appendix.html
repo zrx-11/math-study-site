@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程序设计基础 · 考点与自测 — 信息与计算科学学习站</title>
+<meta name="description" content="程序设计基础（C/C++） 册末考点与综合自测">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#a-points"><span class="num">§</span><span class="ttl">考点与丢分点</span></a><a href="#a-selftest"><span class="num">§</span><span class="ttl">自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 04 · 程序设计基础</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="04-01"><span class="num">01</span><span class="ttl">类型与表达式</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="04-02"><span class="num">02</span><span class="ttl">控制流</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="04-03"><span class="num">03</span><span class="ttl">函数与递归</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="04-04"><span class="num">04</span><span class="ttl">数组与字符串</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="04-05"><span class="num">05</span><span class="ttl">指针与内存</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="04-06"><span class="num">06</span><span class="ttl">结构体与类</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch07.html" data-ch-link="04-07"><span class="num">07</span><span class="ttl">文件与 I/O</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch08.html" data-ch-link="04-08"><span class="num">08</span><span class="ttl">调试与工程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html" aria-current="page"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="04" data-total="8"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="index.html">册 04 程序设计基础</a></span><span>考点与自测</span></nav>
+<header class="page-head"><p class="kicker">册 04 · 程序设计基础（C/C++）</p><h1>册末 · 考点与自测</h1><p class="lead">「考点与丢分点」汇总本册最容易出错的地方；「自测」是综合题，答案折叠，先做再对。</p></header>
+<article class="article">
+<section id="a-points" aria-labelledby="a-points-h"><h2 id="a-points-h">考点与丢分点</h2><div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">考点</th><th style="text-align:left">常见错</th><th style="text-align:left">一句话提醒</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">有符号整数溢出与无符号整数回绕</td><td style="text-align:left">认为所有整数溢出都会自动回绕</td><td style="text-align:left">有符号整数算术溢出属于未定义行为，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> 位无符号整数运算按模 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>N</mi></msup></mrow><annotation encoding="application/x-tex">2^N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8413em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8413em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.109em;">N</span></span></span></span></span></span></span></span></span></span></span> 进行</td></tr>
+<tr><td style="text-align:left">整数除法与强制类型转换</td><td style="text-align:left">写成 <code>(double)(a / b)</code> 试图保留小数</td><td style="text-align:left"><code>a</code>、<code>b</code> 均为整数时，应在除法前转换，如 <code>(double)a / b</code></td></tr>
+<tr><td style="text-align:left">浮点数比较与精度损失</td><td style="text-align:left">直接用 <code>0.1 + 0.2 == 0.3</code> 判断数学意义上的相等</td><td style="text-align:left">浮点运算存在舍入误差，应根据数值尺度选取合理的误差容限</td></tr>
+<tr><td style="text-align:left">运算符优先级与结合性</td><td style="text-align:left">将 <code>x &amp; 1 == 0</code> 理解为判断偶数</td><td style="text-align:left"><code>==</code> 的优先级高于按位与，正确写法是 <code>(x &amp; 1) == 0</code></td></tr>
+<tr><td style="text-align:left">自增运算与求值顺序</td><td style="text-align:left">给 <code>i++ + ++i</code> 算出一个确定结果</td><td style="text-align:left">同一表达式中对同一标量对象进行无序列关系的多次修改属于未定义行为</td></tr>
+<tr><td style="text-align:left">循环边界与无符号倒计数</td><td style="text-align:left">使用 <code>unsigned i</code> 配合 <code>i &gt;= 0</code> 倒序循环</td><td style="text-align:left">无符号数恒非负，减到零后再次递减会回绕</td></tr>
+<tr><td style="text-align:left">嵌套循环中的 <code>break</code> 与 <code>continue</code></td><td style="text-align:left">认为 <code>break</code> 能直接退出所有嵌套循环</td><td style="text-align:left"><code>break</code> 退出最内层循环或 <code>switch</code>，<code>continue</code> 针对最内层循环</td></tr>
+<tr><td style="text-align:left">值传递、指针传递与引用传递</td><td style="text-align:left">在函数内交换两个值形参，期望实参也交换</td><td style="text-align:left">修改实参可使用指针间接访问，C++ 还可使用引用形参</td></tr>
+<tr><td style="text-align:left">递归调用次数与栈空间</td><td style="text-align:left">把递归总调用次数当成最大栈深度</td><td style="text-align:left">时间复杂度关注总工作量，栈空间复杂度关注同时存在的最大调用层数</td></tr>
+<tr><td style="text-align:left">函数指针声明与调用</td><td style="text-align:left">混淆 <code>int (*p)(int)</code> 和 <code>int *p(int)</code></td><td style="text-align:left">前者是函数指针，后者是返回 <code>int*</code> 的函数</td></tr>
+<tr><td style="text-align:left">二维数组地址计算</td><td style="text-align:left">将 <code>int a[3][4]</code> 当作 <code>int**</code> 使用</td><td style="text-align:left">二维数组按行连续存储，表达式中的 <code>a</code> 通常退化为 <code>int (*)[4]</code></td></tr>
+<tr><td style="text-align:left">数组退化与 <code>sizeof</code></td><td style="text-align:left">在数组形参上用 <code>sizeof(a)</code> 求数组总字节数</td><td style="text-align:left">数组形参会调整为指针，数组长度通常需要单独传入</td></tr>
+<tr><td style="text-align:left">C 字符串长度与结束符</td><td style="text-align:left">为长度为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 的字符串只分配 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个字节</td><td style="text-align:left">C 字符串还需要一个 <code>'\0'</code>，至少分配 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 个字节</td></tr>
+<tr><td style="text-align:left">指针加减与解引用边界</td><td style="text-align:left">认为 <code>p + 1</code> 永远只移动一个字节</td><td style="text-align:left">指针按所指元素的大小移动，尾后指针可以形成但不能解引用</td></tr>
+<tr><td style="text-align:left"><code>const</code> 修饰位置</td><td style="text-align:left">混淆 <code>const int *p</code> 与 <code>int *const p</code></td><td style="text-align:left">前者不能通过 <code>p</code> 修改所指整数，后者不能改变 <code>p</code> 自身保存的地址</td></tr>
+<tr><td style="text-align:left">动态内存分配与释放</td><td style="text-align:left">混用 <code>malloc</code>、<code>delete</code>、<code>delete[]</code></td><td style="text-align:left"><code>malloc</code> 配 <code>free</code>，<code>new</code> 配 <code>delete</code>，<code>new[]</code> 配 <code>delete[]</code></td></tr>
+<tr><td style="text-align:left">构造、析构与成员初始化顺序</td><td style="text-align:left">认为成员按初始化列表中的书写顺序构造</td><td style="text-align:left">成员按类内声明顺序构造，析构顺序与构造顺序相反</td></tr>
+<tr><td style="text-align:left">拷贝构造、赋值与 RAII</td><td style="text-align:left">对拥有动态资源的对象直接进行默认浅拷贝</td><td style="text-align:left">初始化新对象调用拷贝构造，已有对象之间调用赋值运算符，资源所有权必须明确</td></tr>
+<tr><td style="text-align:left">文件读取与流状态判断</td><td style="text-align:left">使用 <code>while (!fin.eof())</code> 控制读取</td><td style="text-align:left">用读取操作本身作为循环条件，读取成功后再处理数据</td></tr>
+<tr><td style="text-align:left">编译诊断、断点与断言</td><td style="text-align:left">忽略第一条编译错误，或把必要操作写入 <code>assert</code></td><td style="text-align:left">优先定位首条相关错误，断言在定义 <code>NDEBUG</code> 后可能完全不执行</td></tr>
+</tbody></table></div>
+</section>
+<section id="a-selftest" aria-labelledby="a-selftest-h"><h2 id="a-selftest-h">自测</h2><div class="js-only" style="margin-bottom:12px"><button type="button" class="btn details-toggle">全部展开</button></div><div data-details-scope><h3 id="st-1">1. 类型转换与表达式求值</h3>
+<p>阅读以下 C++ 程序，写出每行输出，并解释原因。假设 <code>unsigned int</code> 为 32 位。</p>
+<div class="code-block" data-lang="cpp"><pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int a = 7, b = 2;
+    unsigned int x = 0;
+
+    cout &lt;&lt; a / b &lt;&lt; '\n';
+    cout &lt;&lt; (double)(a / b) &lt;&lt; '\n';
+    cout &lt;&lt; (double)a / b &lt;&lt; '\n';
+    cout &lt;&lt; x - 1 &lt;&lt; '\n';
+    cout &lt;&lt; (4 &amp; 1 == 0) &lt;&lt; '\n';
+}</code></pre></div>
+<p>若将 <code>x</code> 换为有符号整数，并执行 <code>INT_MAX + 1</code>，结果是否也能按照回绕规则确定？</p>
+<details class="explain answer"><summary>答案</summary><div class="explain-body">
+<p>输出：</p>
+<div class="code-block" data-lang="text"><pre><code>3
+3
+3.5
+4294967295
+0</code></pre></div>
+<ul>
+<li><code>a / b</code>：整数除法，向零截断，结果为 <code>3</code>。</li>
+<li><code>(double)(a / b)</code>：整数除法已经完成，转换后为 <code>3.0</code>，默认输出格式显示为 <code>3</code>。</li>
+<li><code>(double)a / b</code>：除法前已将操作数转换为浮点类型，结果为 <code>3.5</code>。</li>
+<li><code>x - 1</code>：进行无符号整数运算，结果为</li>
+</ul>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0</mn><mo>−</mo><mn>1</mn><mo>≡</mo><msup><mn>2</mn><mn>32</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>4294967295</mn><mspace></mspace><mspace width="1em"/><mo stretchy="false">(</mo><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow><mspace width="0.3333em"/><msup><mn>2</mn><mn>32</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">0-1\equiv 2^{32}-1=4294967295\pmod{2^{32}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≡</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.9474em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">32</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4294967295</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:1em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1141em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.3333em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">32</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></span></div>
+<ul>
+<li><code>4 &amp; 1 == 0</code>：实际解析为 <code>4 &amp; (1 == 0)</code>，即 <code>4 &amp; 0</code>，结果为 <code>0</code>。</li>
+</ul>
+<p>判断偶数应写成：</p>
+<div class="code-block" data-lang="cpp"><pre><code>(4 &amp; 1) == 0</code></pre></div>
+<p><code>INT_MAX + 1</code> 会导致有符号整数算术溢出，属于未定义行为，不能依据语言标准推断出确定结果。</p>
+</div></details>
+<h3 id="st-2">2. 嵌套循环与死循环</h3>
+<p>阅读以下代码，写出最终输出，并说明两个跳转语句分别影响哪一层循环。</p>
+<div class="code-block" data-lang="cpp"><pre><code>int s = 0;
+
+for (int i = 1; i &lt;= 3; ++i) {
+    for (int j = 1; j &lt;= 4; ++j) {
+        if (j == 2)
+            continue;
+        if (i + j &gt; 5)
+            break;
+        s += i * j;
+    }
+}
+
+cout &lt;&lt; s;</code></pre></div>
+<p>下面的倒序循环能否正常结束？给出一种修改方法。</p>
+<div class="code-block" data-lang="cpp"><pre><code>for (unsigned int i = 5; i &gt;= 0; --i)
+    cout &lt;&lt; i &lt;&lt; ' ';</code></pre></div>
+<details class="explain answer"><summary>答案</summary><div class="explain-body">
+<p>最终输出：</p>
+<div class="code-block" data-lang="text"><pre><code>19</code></pre></div>
+<p>逐轮分析：</p>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left"><code>i</code></th><th style="text-align:left">实际参与累加的 <code>j</code></th><th style="text-align:right">本轮增加量</th><th style="text-align:right">累计 <code>s</code></th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">1</td><td style="text-align:left">1、3、4</td><td style="text-align:right">8</td><td style="text-align:right">8</td></tr>
+<tr><td style="text-align:left">2</td><td style="text-align:left">1、3</td><td style="text-align:right">8</td><td style="text-align:right">16</td></tr>
+<tr><td style="text-align:left">3</td><td style="text-align:left">1</td><td style="text-align:right">3</td><td style="text-align:right">19</td></tr>
+</tbody></table></div>
+<ul>
+<li><code>continue</code> 跳过当前内层循环剩余语句，转去执行 <code>++j</code>。</li>
+<li><code>break</code> 退出内层循环，外层循环继续执行。</li>
+<li>两个语句都不会直接结束外层循环。</li>
+</ul>
+<p>倒序循环不能正常结束。<code>unsigned int</code> 的取值恒非负，条件 <code>i &gt;= 0</code> 恒为真；当 <code>i</code> 为零时继续递减，会回绕到该类型的最大值。</p>
+<p>可改用有符号整数：</p>
+<div class="code-block" data-lang="cpp"><pre><code>for (int i = 5; i &gt;= 0; --i)
+    cout &lt;&lt; i &lt;&lt; ' ';</code></pre></div>
+<p>也可以保留无符号类型：</p>
+<div class="code-block" data-lang="cpp"><pre><code>for (unsigned int i = 6; i-- &gt; 0; )
+    cout &lt;&lt; i &lt;&lt; ' ';</code></pre></div>
+<p>两种写法均输出：</p>
+<div class="code-block" data-lang="text"><pre><code>5 4 3 2 1 0</code></pre></div>
+</div></details>
+<h3 id="st-3">3. 函数传参与递归转迭代</h3>
+<p>阅读以下 C++ 代码：</p>
+<div class="code-block" data-lang="cpp"><pre><code>void change(int a, int &amp;b, int *c) {
+    ++a;
+    ++b;
+    ++(*c);
+}
+
+int f(int n) {
+    if (n &lt;= 1)
+        return 1;
+    return n * f(n - 1);
+}
+
+int main() {
+    int x = 2, y = 3, z = 4;
+    change(x, y, &amp;z);
+
+    int (*p)(int) = f;
+
+    cout &lt;&lt; x &lt;&lt; ' ' &lt;&lt; y &lt;&lt; ' ' &lt;&lt; z &lt;&lt; '\n';
+    cout &lt;&lt; p(5) &lt;&lt; '\n';
+}</code></pre></div>
+<p>回答：</p>
+<ol>
+<li>程序输出什么？</li>
+<li><code>p</code> 的类型是什么？</li>
+<li>写出 <code>f(5)</code> 的递归展开过程。</li>
+<li>将 <code>f</code> 改写为迭代函数，并比较两种实现的时间与辅助空间复杂度。</li>
+</ol>
+<p>假设输入为非负整数，计算结果不溢出。</p>
+<details class="explain answer"><summary>答案</summary><div class="explain-body">
+<p>输出：</p>
+<div class="code-block" data-lang="text"><pre><code>2 4 5
+120</code></pre></div>
+<p>参数传递分析：</p>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">形参</th><th style="text-align:left">传递方式</th><th style="text-align:left">对实参的影响</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left"><code>int a</code></td><td style="text-align:left">值传递</td><td style="text-align:left">修改副本，不影响 <code>x</code></td></tr>
+<tr><td style="text-align:left"><code>int &amp;b</code></td><td style="text-align:left">引用传递</td><td style="text-align:left"><code>b</code> 是 <code>y</code> 的别名，修改后 <code>y = 4</code></td></tr>
+<tr><td style="text-align:left"><code>int *c</code></td><td style="text-align:left">指针值传递</td><td style="text-align:left">通过解引用修改 <code>z</code>，得到 <code>z = 5</code></td></tr>
+</tbody></table></div>
+<p><code>p</code> 是指向函数的指针，所指函数接受一个 <code>int</code> 参数，返回 <code>int</code>。</p>
+<p>以下两种调用方式等价：</p>
+<div class="code-block" data-lang="cpp"><pre><code>p(5);
+(*p)(5);</code></pre></div>
+<p>递归展开：</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi>f</mi><mo stretchy="false">(</mo><mn>5</mn><mo stretchy="false">)</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mn>5</mn><mi>f</mi><mo stretchy="false">(</mo><mn>4</mn><mo stretchy="false">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mn>5</mn><mo>×</mo><mn>4</mn><mi>f</mi><mo stretchy="false">(</mo><mn>3</mn><mo stretchy="false">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>3</mn><mi>f</mi><mo stretchy="false">(</mo><mn>2</mn><mo stretchy="false">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>2</mn><mi>f</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>1</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mn>120</mn></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+f(5)&amp;=5f(4)\\
+&amp;=5\times4f(3)\\
+&amp;=5\times4\times3f(2)\\
+&amp;=5\times4\times3\times2f(1)\\
+&amp;=5\times4\times3\times2\times1\\
+&amp;=120
+\end{aligned}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:8.7em;vertical-align:-4.1em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:4.6em;"><span style="top:-6.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord">5</span><span class="mclose">)</span></span></span><span style="top:-5.26em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:-3.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:-2.26em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:-0.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:0.74em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:4.1em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:4.6em;"><span style="top:-6.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">5</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord">4</span><span class="mclose">)</span></span></span><span style="top:-5.26em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">4</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord">3</span><span class="mclose">)</span></span></span><span style="top:-3.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">3</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord">2</span><span class="mclose">)</span></span></span><span style="top:-2.26em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span><span style="top:-0.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span><span style="top:0.74em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">120</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:4.1em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>迭代实现：</p>
+<div class="code-block" data-lang="cpp"><pre><code>int f_iter(int n) {
+    int result = 1;
+
+    for (int i = 2; i &lt;= n; ++i)
+        result *= i;
+
+    return result;
+}</code></pre></div>
+<p>复杂度比较：</p>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">实现</th><th style="text-align:left">时间复杂度</th><th style="text-align:left">辅助空间复杂度</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">递归</td><td style="text-align:left"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td><td style="text-align:left"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td></tr>
+<tr><td style="text-align:left">迭代</td><td style="text-align:left"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td><td style="text-align:left"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span></td></tr>
+</tbody></table></div>
+<p>按通常的函数调用模型，递归调用需要保存尚未完成的栈帧；迭代实现只需维护固定数量的局部变量。</p>
+</div></details>
+<h3 id="st-4">4. 二维数组、指针算术与字符串</h3>
+<p>已知：</p>
+<div class="code-block" data-lang="cpp"><pre><code>int a[3][4] = {
+    {1,  2,  3,  4},
+    {5,  6,  7,  8},
+    {9, 10, 11, 12}
+};
+
+int (*p)[4] = a;
+char s[] = "hello";</code></pre></div>
+<p>假设 <code>sizeof(int) == 4</code>，<code>a</code> 的起始字节地址为 <code>0x1000</code>。</p>
+<p>回答：</p>
+<ol>
+<li><code>sizeof(a)</code>、<code>sizeof(a[0])</code> 分别是多少？</li>
+<li><code>p + 1</code> 和 <code>&amp;a[2][1]</code> 对应的字节地址分别是多少？</li>
+<li><code>*(*(p + 1) + 2)</code> 的值是多少？</li>
+<li><code>sizeof(s)</code> 与 <code>strlen(s)</code> 分别是多少？</li>
+<li><code>a[0][4]</code> 是否可以作为 <code>a[1][0]</code> 的等价写法？</li>
+<li>指出下面代码的问题并修改。</li>
+</ol>
+<div class="code-block" data-lang="cpp"><pre><code>char t[5];
+strcpy(t, s);</code></pre></div>
+<details class="explain answer"><summary>答案</summary><div class="explain-body">
+<p class="lbl-key"><strong>1. 数组大小</strong></p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">sizeof</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>=</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">\operatorname{sizeof}(a)=3\times4\times4=48</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm" style="margin-right:0.0778em;">sizeof</span></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">48</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">sizeof</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">[</mo><mn>0</mn><mo stretchy="false">]</mo><mo stretchy="false">)</mo><mo>=</mo><mn>4</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\operatorname{sizeof}(a[0])=4\times4=16</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm" style="margin-right:0.0778em;">sizeof</span></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mopen">[</span><span class="mord">0</span><span class="mclose">])</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">16</span></span></span></span></span></div>
+<p>单位均为字节。</p>
+<p class="lbl-key"><strong>2. 地址计算</strong></p>
+<p><code>p</code> 指向包含 4 个整数的一维数组，因此 <code>p + 1</code> 跨过整整一行：</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext mathvariant="monospace">0x1000</mtext><mo>+</mo><mn>16</mn><mo>=</mo><mtext mathvariant="monospace">0x1010</mtext></mrow><annotation encoding="application/x-tex">\texttt{0x1000}+16=\texttt{0x1010}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord texttt">0x1000</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">16</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6111em;"></span><span class="mord text"><span class="mord texttt">0x1010</span></span></span></span></span></span></div>
+<p>二维数组按行连续存储。对于具有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span></span></span></span> 行、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> 列的数组，元素 <code>a[i][j]</code> 相对于数组起始地址的字节偏移量为</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><mi>i</mi><mi>N</mi><mo>+</mo><mi>j</mi><mo stretchy="false">)</mo><mo>×</mo><mi mathvariant="normal">sizeof</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">[</mo><mn>0</mn><mo stretchy="false">]</mo><mo stretchy="false">[</mo><mn>0</mn><mo stretchy="false">]</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(iN+j)\times\operatorname{sizeof}(a[0][0])</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm" style="margin-right:0.0778em;">sizeof</span></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mopen">[</span><span class="mord">0</span><span class="mclose">]</span><span class="mopen">[</span><span class="mord">0</span><span class="mclose">])</span></span></span></span></span></div>
+<p>因此 <code>a[2][1]</code> 的偏移量为</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><mn>2</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>×</mo><mn>4</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">(2\times4+1)\times4=36</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">36</span></span></span></span></span></div>
+<p>对应地址为 <code>0x1024</code>。</p>
+<p class="lbl-key"><strong>3. 解引用结果</strong></p>
+<div class="code-block" data-lang="cpp"><pre><code>*(*(p + 1) + 2)</code></pre></div>
+<p>等价于：</p>
+<div class="code-block" data-lang="cpp"><pre><code>p[1][2]</code></pre></div>
+<p>即 <code>a[1][2]</code>，结果为 <code>7</code>。</p>
+<p class="lbl-key"><strong>4. 字符串长度</strong></p>
+<div class="code-block" data-lang="cpp"><pre><code>sizeof(s)  // 6
+strlen(s)  // 5</code></pre></div>
+<p>数组实际存储：</p>
+<div class="code-block" data-lang="text"><pre><code>'h' 'e' 'l' 'l' 'o' '\0'</code></pre></div>
+<p><code>sizeof</code> 计算整个数组的字节数，<code>strlen</code> 不计末尾的空字符。</p>
+<p class="lbl-key"><strong>5. 越界问题</strong></p>
+<p><code>a[0][4]</code> 不能作为 <code>a[1][0]</code> 的合法等价写法。</p>
+<p>虽然两者按常见内存布局计算出的地址相同，但 <code>a[0]</code> 只有 4 个元素，合法下标为 <code>0</code> 至 <code>3</code>。访问 <code>a[0][4]</code> 属于越界访问，行为未定义。</p>
+<p class="lbl-key"><strong>6. 字符串复制</strong></p>
+<p><code>strcpy</code> 会连同 <code>'\0'</code> 一起复制，需要至少 6 个字节。原代码的目标数组容量不足。</p>
+<p>修改为：</p>
+<div class="code-block" data-lang="cpp"><pre><code>char t[sizeof(s)];
+strcpy(t, s);</code></pre></div>
+<p>这里的 <code>s</code> 是数组而不是指针，因此 <code>sizeof(s)</code> 可以得到所需容量。</p>
+</div></details>
+<h3 id="st-5">5. 动态内存、对象拷贝与 RAII</h3>
+<p>阅读以下 C++ 类：</p>
+<div class="code-block" data-lang="cpp"><pre><code>class Buffer {
+private:
+    int *data;
+
+public:
+    Buffer(int n) {
+        data = new int[n]{};
+    }
+
+    ~Buffer() {
+        delete[] data;
+    }
+};
+
+int main() {
+    Buffer a(5);
+    Buffer b = a;
+
+    Buffer c(3);
+    c = a;
+}</code></pre></div>
+<p>回答：</p>
+<ol>
+<li><code>Buffer b = a;</code> 与 <code>c = a;</code> 分别调用什么特殊成员函数？</li>
+<li>编译器生成的默认拷贝操作会造成哪些内存问题？</li>
+<li>正常离开作用域时，三个局部对象的预定析构顺序是什么？</li>
+<li>使用 <code>std::vector&lt;int&gt;</code> 改写该类，使其具有正确的资源管理与拷贝语义。</li>
+<li>如果必须使用原始指针管理资源，应重点实现哪三个特殊成员函数？</li>
+</ol>
+<details class="explain answer"><summary>答案</summary><div class="explain-body">
+<p class="lbl-key"><strong>1. 特殊成员函数</strong></p>
+<div class="code-block" data-lang="cpp"><pre><code>Buffer b = a;</code></pre></div>
+<p>用已有对象初始化新对象，调用拷贝构造函数。</p>
+<div class="code-block" data-lang="cpp"><pre><code>c = a;</code></pre></div>
+<p>两个对象均已存在，调用拷贝赋值运算符。</p>
+<p class="lbl-key"><strong>2. 默认浅拷贝的问题</strong></p>
+<p>编译器生成的默认拷贝操作逐成员复制，因此复制的是指针保存的地址，而不是动态数组中的全部元素。</p>
+<p>执行 <code>Buffer b = a;</code> 后：</p>
+<div class="code-block" data-lang="text"><pre><code>a.data ──┐
+         ├──→ 动态数组 A（5 个整数）
+b.data ──┘</code></pre></div>
+<p>执行 <code>c = a;</code> 后：</p>
+<div class="code-block" data-lang="text"><pre><code>a.data ──┐
+b.data ──┼──→ 动态数组 A（5 个整数）
+c.data ──┘
+
+              动态数组 C（3 个整数，无指针持有）</code></pre></div>
+<p>产生的问题包括：</p>
+<ul>
+<li><strong>内存泄漏</strong>：<code>c</code> 原先拥有的动态数组失去访问入口。</li>
+<li><strong>非预期共享</strong>：三个对象指向同一块内存，无法独立修改数据。</li>
+<li><strong>悬垂指针</strong>：某个对象释放数组后，其他对象保存的地址失效。</li>
+<li><strong>重复释放</strong>：多个析构函数尝试释放同一块内存，导致未定义行为。</li>
+</ul>
+<p class="lbl-key"><strong>3. 析构顺序</strong></p>
+<p>局部对象按照构造顺序的逆序析构：</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>c</mi><mo>→</mo><mi>b</mi><mo>→</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">c\rightarrow b\rightarrow a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span></span></div>
+<p>这是正常离开作用域时的预定顺序。原程序在重复释放时会出现未定义行为，不能保证实际运行能够完成全部析构。</p>
+<p class="lbl-key"><strong>4. 使用 RAII 改写</strong></p>
+<div class="code-block" data-lang="cpp"><pre><code>#include &lt;vector&gt;
+#include &lt;cstddef&gt;
+
+class Buffer {
+private:
+    std::vector&lt;int&gt; data;
+
+public:
+    explicit Buffer(std::size_t n) : data(n) {}
+};</code></pre></div>
+<p><code>std::vector</code> 自动管理动态内存：</p>
+<ul>
+<li>构造时获取资源。</li>
+<li>析构时释放资源。</li>
+<li>拷贝构造时复制元素。</li>
+<li>拷贝赋值时妥善处理原有资源。</li>
+<li>不需要手写 <code>delete[]</code>。</li>
+</ul>
+<p>这体现了 RAII（资源获取即初始化）思想，也符合零法则（Rule of Zero）。</p>
+<p class="lbl-key"><strong>5. 三法则</strong></p>
+<p>直接拥有动态资源的类通常需要同时考虑：</p>
+<div class="code-block" data-lang="cpp"><pre><code>Buffer(const Buffer&amp; other);             // 拷贝构造
+Buffer&amp; operator=(const Buffer&amp; other);  // 拷贝赋值
+~Buffer();                              // 析构</code></pre></div>
+<p>拷贝操作需要实现深拷贝，赋值操作还应正确处理原有资源、自赋值与异常安全。</p>
+<p>现代 C++ 中，若还需要支持移动语义，应进一步考虑移动构造函数和移动赋值运算符，即五法则（Rule of Five）。</p>
+</div></details>
+<h3 id="st-6">6. 文件读取、流状态与二进制 I/O</h3>
+<p>文本文件 <code>data.txt</code> 的内容为以下一行，行末有换行符：</p>
+<div class="code-block" data-lang="text"><pre><code>10 20 30</code></pre></div>
+<p>阅读代码：</p>
+<div class="code-block" data-lang="cpp"><pre><code>#include &lt;fstream&gt;
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    ifstream fin("data.txt");
+
+    int x = 0;
+    int sum = 0;
+    int count = 0;
+
+    while (!fin.eof()) {
+        fin &gt;&gt; x;
+        sum += x;
+        ++count;
+    }
+
+    cout &lt;&lt; sum &lt;&lt; ' ' &lt;&lt; count;
+}</code></pre></div>
+<p>回答：</p>
+<ol>
+<li>为什么这段代码可能重复统计最后一个整数？在给定文件内容下输出什么？</li>
+<li>改写读取循环，使其正确计算总和、数量和平均值，平均值保留两位小数。</li>
+<li><code>eofbit</code>、<code>failbit</code>、<code>badbit</code> 分别表示什么？</li>
+<li>编写代码，将整数数组 <code>{10, 20, 30}</code> 以二进制形式写入文件，再完整读回并检查是否成功。</li>
+</ol>
+<details class="explain answer"><summary>答案</summary><div class="explain-body">
+<p class="lbl-key"><strong>1. 错误原因</strong></p>
+<p><code>eof()</code> 检查的是流当前是否已经设置文件结束标志，而不是预测下一次读取是否成功。</p>
+<p>由于文件末尾存在换行符，读取 <code>30</code> 后尚未检测到文件结束，循环会再次进入。下一次读取在跳过空白字符时遇到文件末尾，提取失败，<code>x</code> 保留原来的值 <code>30</code>，但代码仍执行累加和计数。</p>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">循环次数</th><th style="text-align:left">读取结果</th><th style="text-align:right"><code>sum</code></th><th style="text-align:right"><code>count</code></th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">1</td><td style="text-align:left">10</td><td style="text-align:right">10</td><td style="text-align:right">1</td></tr>
+<tr><td style="text-align:left">2</td><td style="text-align:left">20</td><td style="text-align:right">30</td><td style="text-align:right">2</td></tr>
+<tr><td style="text-align:left">3</td><td style="text-align:left">30</td><td style="text-align:right">60</td><td style="text-align:right">3</td></tr>
+<tr><td style="text-align:left">4</td><td style="text-align:left">失败，<code>x</code> 仍为 30</td><td style="text-align:right">90</td><td style="text-align:right">4</td></tr>
+</tbody></table></div>
+<p>给定条件下输出：</p>
+<div class="code-block" data-lang="text"><pre><code>90 4</code></pre></div>
+<p>若文件中出现无法解析为整数的字符，原循环还可能因 <code>failbit</code> 已设置而 <code>eofbit</code> 未设置，陷入死循环。</p>
+<p class="lbl-key"><strong>2. 正确读取与格式化输出</strong></p>
+<div class="code-block" data-lang="cpp"><pre><code>#include &lt;fstream&gt;
+#include &lt;iostream&gt;
+#include &lt;iomanip&gt;
+using namespace std;
+
+int main() {
+    ifstream fin("data.txt");
+
+    if (!fin) {
+        cerr &lt;&lt; "Open failed\n";
+        return 1;
+    }
+
+    int x;
+    long long sum = 0;
+    int count = 0;
+
+    while (fin &gt;&gt; x) {
+        sum += x;
+        ++count;
+    }
+
+    if (fin.bad() || (fin.fail() &amp;&amp; !fin.eof())) {
+        cerr &lt;&lt; "Read failed\n";
+        return 1;
+    }
+
+    cout &lt;&lt; sum &lt;&lt; ' ' &lt;&lt; count &lt;&lt; '\n';
+
+    if (count &gt; 0) {
+        cout &lt;&lt; fixed &lt;&lt; setprecision(2)
+             &lt;&lt; static_cast&lt;double&gt;(sum) / count
+             &lt;&lt; '\n';
+    }
+}</code></pre></div>
+<p>输出：</p>
+<div class="code-block" data-lang="text"><pre><code>60 3
+20.00</code></pre></div>
+<p><code>fixed</code> 与 <code>setprecision(2)</code> 配合使用，表示保留两位小数。转换为 <code>double</code> 后再做除法，可以避免整数截断。</p>
+<p class="lbl-key"><strong>3. 流状态位</strong></p>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">状态位</th><th style="text-align:left">含义</th><th style="text-align:left">典型情况</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left"><code>goodbit</code></td><td style="text-align:left">没有设置错误状态位</td><td style="text-align:left">正常读写</td></tr>
+<tr><td style="text-align:left"><code>eofbit</code></td><td style="text-align:left">已检测到输入末尾</td><td style="text-align:left">读取时遇到文件结束</td></tr>
+<tr><td style="text-align:left"><code>failbit</code></td><td style="text-align:left">操作未能完成</td><td style="text-align:left">格式不匹配、提取失败</td></tr>
+<tr><td style="text-align:left"><code>badbit</code></td><td style="text-align:left">底层流发生严重错误</td><td style="text-align:left">底层设备或缓冲区读写异常</td></tr>
+</tbody></table></div>
+<p>多个状态位可以同时设置。单独设置 <code>eofbit</code> 不一定表示刚刚完成的读取失败。</p>
+<p class="lbl-key"><strong>4. 二进制读写</strong></p>
+<div class="code-block" data-lang="cpp"><pre><code>#include &lt;fstream&gt;
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int a[3] = {10, 20, 30};
+    int b[3] = {};
+
+    {
+        ofstream out("data.bin", ios::binary);
+
+        if (!out.write(
+                reinterpret_cast&lt;const char*&gt;(a),
+                sizeof(a))) {
+            cerr &lt;&lt; "Write failed\n";
+            return 1;
+        }
+
+        out.close();
+
+        if (!out) {
+            cerr &lt;&lt; "Close failed\n";
+            return 1;
+        }
+    }
+
+    ifstream in("data.bin", ios::binary);
+
+    if (!in.read(
+            reinterpret_cast&lt;char*&gt;(b),
+            sizeof(b))) {
+        cerr &lt;&lt; "Read failed\n";
+        return 1;
+    }
+
+    for (int x : b)
+        cout &lt;&lt; x &lt;&lt; ' ';
+}</code></pre></div>
+<p>输出：</p>
+<div class="code-block" data-lang="text"><pre><code>10 20 30</code></pre></div>
+<p>注意：</p>
+<ul>
+<li><code>read</code>、<code>write</code> 的长度参数以字节为单位。</li>
+<li><code>ios::binary</code> 表示以二进制模式打开文件。</li>
+<li>直接保存整数的内存表示依赖整数宽度、字节序等平台特性。</li>
+<li>含有指针、<code>std::string</code> 或 <code>std::vector</code> 等成员的对象，不能简单地通过保存对象原始字节来持久化其完整内容。</li>
+</ul>
+</div></details>
+<h3 id="st-7">7. 综合调试与最小 Makefile</h3>
+<p>某工程包含三个文件。</p>
+<p><code>sum.h</code>：</p>
+<div class="code-block" data-lang="cpp"><pre><code>#ifndef SUM_H
+#define SUM_H
+
+int sum(const int *a, int n);
+
+#endif</code></pre></div>
+<p><code>sum.cpp</code>：</p>
+<div class="code-block" data-lang="cpp"><pre><code>#include "sum.h"
+
+int sum(const int *a, int n) {
+    int result = 0;
+
+    for (int i = 0; i &lt;= n; ++i)
+        result += a[i];
+
+    return result;
+}</code></pre></div>
+<p><code>main.cpp</code>：</p>
+<div class="code-block" data-lang="cpp"><pre><code>#include &lt;iostream&gt;
+#include &lt;cassert&gt;
+#include "sum.h"
+
+int main() {
+    int a[] = {1, 2, 3, 4, 5};
+    int n = sizeof(a) / sizeof(a[0]);
+
+    int ans = sum(a, n);
+
+    assert(ans == 15);
+    std::cout &lt;&lt; ans &lt;&lt; '\n';
+}</code></pre></div>
+<p>回答：</p>
+<ol>
+<li>指出程序中的错误，并解释为什么程序有时可能输出正确结果。</li>
+<li>只执行 <code>g++ main.cpp -o app</code>，通常会出现编译错误还是链接错误？为什么？</li>
+<li>写出带调试信息、关闭优化并启用常见警告的编译命令。</li>
+<li>使用 GDB 在 <code>sum</code> 函数处设置断点，查看参数和循环变量，并观察调用栈。</li>
+<li>修改 <code>sum</code>，增加合理的参数断言，并说明断言能否替代运行时错误处理。</li>
+<li>编写支持增量编译和 <code>clean</code> 目标的最小 Makefile。</li>
+</ol>
+<details class="explain answer"><summary>答案</summary><div class="explain-body">
+<p class="lbl-key"><strong>1. 数组越界</strong></p>
+<p>错误位于：</p>
+<div class="code-block" data-lang="cpp"><pre><code>for (int i = 0; i &lt;= n; ++i)</code></pre></div>
+<p>长度为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 的数组，合法下标范围为</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>i</mi><mo>&lt;</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">0\leq i&lt;n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7804em;vertical-align:-0.136em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6986em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span></div>
+<p>当 <code>i == n</code> 时，程序访问 <code>a[n]</code>，即数组末尾之后的位置，属于未定义行为。</p>
+<p>正确写法：</p>
+<div class="code-block" data-lang="cpp"><pre><code>for (int i = 0; i &lt; n; ++i)</code></pre></div>
+<p>越界读取不一定立即导致程序崩溃，也可能碰巧读到零，使结果看起来正确。一次运行结果正确不能证明程序不存在越界访问。</p>
+<p class="lbl-key"><strong>2. 链接错误</strong></p>
+<div class="code-block" data-lang="bash"><pre><code>g++ main.cpp -o app</code></pre></div>
+<p>通常会产生类似诊断：</p>
+<div class="code-block" data-lang="text"><pre><code>undefined reference to `sum(int const*, int)'</code></pre></div>
+<p><code>sum.h</code> 提供了函数声明，编译器可以检查调用时的参数与返回类型，但链接阶段没有找到 <code>sum</code> 的函数定义。</p>
+<p>应同时编译并链接两个源文件：</p>
+<div class="code-block" data-lang="bash"><pre><code>g++ main.cpp sum.cpp -o app</code></pre></div>
+<p>常见错误阶段：</p>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">阶段</th><th style="text-align:left">典型错误</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left">预处理</td><td style="text-align:left">找不到头文件</td></tr>
+<tr><td style="text-align:left">编译</td><td style="text-align:left">语法错误、类型不匹配、名称未声明</td></tr>
+<tr><td style="text-align:left">链接</td><td style="text-align:left">符号未定义、符号重复定义</td></tr>
+<tr><td style="text-align:left">运行</td><td style="text-align:left">数组越界、无效指针访问、断言失败</td></tr>
+</tbody></table></div>
+<p class="lbl-key"><strong>3. 调试编译命令</strong></p>
+<div class="code-block" data-lang="bash"><pre><code>g++ -std=c++17 -g -O0 -Wall -Wextra \
+    main.cpp sum.cpp -o app</code></pre></div>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">选项</th><th style="text-align:left">作用</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left"><code>-std=c++17</code></td><td style="text-align:left">指定 C++17 标准</td></tr>
+<tr><td style="text-align:left"><code>-g</code></td><td style="text-align:left">生成调试信息</td></tr>
+<tr><td style="text-align:left"><code>-O0</code></td><td style="text-align:left">关闭编译优化，便于源码级调试</td></tr>
+<tr><td style="text-align:left"><code>-Wall</code></td><td style="text-align:left">启用一组常见警告</td></tr>
+<tr><td style="text-align:left"><code>-Wextra</code></td><td style="text-align:left">启用额外警告</td></tr>
+</tbody></table></div>
+<p class="lbl-key"><strong>4. GDB 调试</strong></p>
+<p>启动调试器：</p>
+<div class="code-block" data-lang="bash"><pre><code>gdb ./app</code></pre></div>
+<p>在 GDB 中执行：</p>
+<div class="code-block" data-lang="text"><pre><code>(gdb) break sum
+(gdb) run
+(gdb) info args
+(gdb) print n
+(gdb) print a[0]@5
+(gdb) list
+(gdb) next
+(gdb) next
+(gdb) print i
+(gdb) print result
+(gdb) backtrace</code></pre></div>
+<p>可在累加语句所在行设置条件断点。按题中 <code>sum.cpp</code> 的行号：</p>
+<div class="code-block" data-lang="text"><pre><code>(gdb) break sum.cpp:7 if i == n
+(gdb) continue
+(gdb) print i
+(gdb) print n
+(gdb) backtrace</code></pre></div>
+<p>当 <code>i == n</code> 时，断点触发，此时即将发生越界访问。只需比较下标与数组长度，就能定位循环条件错误。</p>
+<p>常用命令：</p>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">命令</th><th style="text-align:left">作用</th></tr></thead>
+<tbody>
+<tr><td style="text-align:left"><code>break</code> / <code>b</code></td><td style="text-align:left">设置断点</td></tr>
+<tr><td style="text-align:left"><code>run</code> / <code>r</code></td><td style="text-align:left">启动程序</td></tr>
+<tr><td style="text-align:left"><code>next</code> / <code>n</code></td><td style="text-align:left">单步执行，不进入被调用函数</td></tr>
+<tr><td style="text-align:left"><code>step</code> / <code>s</code></td><td style="text-align:left">单步执行，可进入被调用函数</td></tr>
+<tr><td style="text-align:left"><code>print</code> / <code>p</code></td><td style="text-align:left">查看表达式的值</td></tr>
+<tr><td style="text-align:left"><code>info locals</code></td><td style="text-align:left">查看当前栈帧的局部变量</td></tr>
+<tr><td style="text-align:left"><code>backtrace</code> / <code>bt</code></td><td style="text-align:left">查看调用栈</td></tr>
+<tr><td style="text-align:left"><code>continue</code> / <code>c</code></td><td style="text-align:left">继续运行</td></tr>
+<tr><td style="text-align:left"><code>quit</code> / <code>q</code></td><td style="text-align:left">退出调试器</td></tr>
+</tbody></table></div>
+<p class="lbl-key"><strong>5. 修正函数并增加断言</strong></p>
+<div class="code-block" data-lang="cpp"><pre><code>#include "sum.h"
+#include &lt;cassert&gt;
+
+int sum(const int *a, int n) {
+    assert(n &gt;= 0);
+    assert(a != nullptr || n == 0);
+
+    int result = 0;
+
+    for (int i = 0; i &lt; n; ++i)
+        result += a[i];
+
+    return result;
+}</code></pre></div>
+<p>这里约定长度为零时允许传入空指针，并假设求和结果不超出 <code>int</code> 的表示范围。</p>
+<p>断言只能检查给定条件，不能仅凭一个指针判断其背后实际分配的数组长度。</p>
+<p>定义 <code>NDEBUG</code> 后，标准 <code>assert</code> 宏不会执行条件表达式，因此不能用断言替代必要的输入验证和运行时错误处理。</p>
+<p>错误示例：</p>
+<div class="code-block" data-lang="cpp"><pre><code>assert(fin &gt;&gt; x);</code></pre></div>
+<p>应将必要操作独立写出：</p>
+<div class="code-block" data-lang="cpp"><pre><code>if (!(fin &gt;&gt; x)) {
+    std::cerr &lt;&lt; "Input failed\n";
+    return 1;
+}</code></pre></div>
+<p class="lbl-key"><strong>6. 最小 Makefile</strong></p>
+<div class="code-block" data-lang="makefile"><pre><code>CXX := g++
+CXXFLAGS := -std=c++17 -g -O0 -Wall -Wextra
+
+TARGET := app
+OBJS := main.o sum.o
+
+$(TARGET): $(OBJS)
+	$(CXX) $(CXXFLAGS) $(OBJS) -o $(TARGET)
+
+main.o: main.cpp sum.h
+	$(CXX) $(CXXFLAGS) -c main.cpp -o main.o
+
+sum.o: sum.cpp sum.h
+	$(CXX) $(CXXFLAGS) -c sum.cpp -o sum.o
+
+.PHONY: clean
+
+clean:
+	rm -f $(OBJS) $(TARGET)</code></pre></div>
+<p>命令行开头使用 Tab 字符，不能直接替换为普通空格。</p>
+<p>执行：</p>
+<div class="code-block" data-lang="bash"><pre><code>make
+./app
+make clean</code></pre></div>
+<p>依赖关系：</p>
+<div class="code-block" data-lang="text"><pre><code>app
+├── main.o
+│   ├── main.cpp
+│   └── sum.h
+└── sum.o
+    ├── sum.cpp
+    └── sum.h</code></pre></div>
+<ul>
+<li>修改 <code>main.cpp</code>：重新编译 <code>main.o</code> 并链接。</li>
+<li>修改 <code>sum.cpp</code>：重新编译 <code>sum.o</code> 并链接。</li>
+<li>修改 <code>sum.h</code>：两个目标文件均需重新编译并链接。</li>
+<li>未修改任何依赖文件：通常无需重新构建。</li>
+<li><code>make clean</code>：删除目标文件和可执行文件。</li>
+</ul>
+<p>修正越界错误后，程序输出：</p>
+<div class="code-block" data-lang="text"><pre><code>15</code></pre></div>
+</div></details>
+</div></section>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="ch08.html"><span class="dir">← 上一页</span><span class="ttl">调试与工程</span></a><a class="next" href="../05/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：Python 程序设计</span></a></nav>
+<nav class="vol-nav" aria-label="相邻各册"><a href="../03/index.html">← 上一册：册 03 解析几何</a><a href="../05/index.html">下一册：册 05 Python 程序设计 →</a></nav>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 08 复变函数 — 信息与计算科学学习站</title>
+<meta name="description" content="复变函数：共 8 章 26 节，前置 册01。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 08 · 复变函数</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="08-01"><span class="num">01</span><span class="ttl">复数与复平面</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="08-02"><span class="num">02</span><span class="ttl">解析函数</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="08-03"><span class="num">03</span><span class="ttl">复积分</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="08-04"><span class="num">04</span><span class="ttl">级数展开</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="08-05"><span class="num">05</span><span class="ttl">留数</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="08-06"><span class="num">06</span><span class="ttl">共形映射</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch07.html" data-ch-link="08-07"><span class="num">07</span><span class="ttl">调和函数</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch08.html" data-ch-link="08-08"><span class="num">08</span><span class="ttl">应用</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="08" data-total="8"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 08</span></nav>
+<header class="page-head">
+<p class="kicker">篇二　分析 · 册 08</p>
+<h1>复变函数</h1>
+<p class="lead">核心问题：Cauchy 公式、留数</p>
+<div class="meta-row"><span class="tag">8 章 · 26 节</span><span class="tag">3.8 万字</span><span class="tag">前置：<a href="../01/index.html">册 01 数学分析</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="08" data-total="8"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：复可微（解析）为何如此刚性，以致积分只由奇点决定、函数由局部决定整体。<strong>框架树</strong>：</p>
+<ol>
+<li>复数与复平面——几何表示、区域与边界、辐角与多值性</li>
+<li>解析函数——Cauchy-Riemann 方程、调和性、初等函数与分支</li>
+<li>复积分——Cauchy 定理、原函数、Cauchy 积分公式与导数公式</li>
+<li>级数展开——Taylor、Laurent、收敛半径与奇点位置</li>
+<li>留数——孤立奇点分类、留数计算、留数定理、三类实积分</li>
+<li>共形映射——Möbius 变换、分式线性、边界对应、Joukowski</li>
+<li>调和函数——最大模原理、Poisson 公式、Schwarz 引理</li>
+<li>应用——平面流体、静电场、稳定性判据（Nyquist 预备）<strong>必会清单</strong>：Cauchy-Riemann 判解析；用积分公式算围道积分；Laurent 展开分环域；极点阶数判定与留数三种算法；留数算三类实积分（有理、三角、含 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>i</mi><mi>a</mi><mi>x</mi></mrow></msup></mrow><annotation encoding="application/x-tex">e^{iax}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8247em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8247em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">ia</span><span class="mord mathnormal mtight">x</span></span></span></span></span></span></span></span></span></span></span></span>）；Möbius 变换三点定映射；最大模原理的应用格式。<strong>速通顺序</strong>：1 快速过，2→3→4→5 是不可拆的主链（解析→积分公式→展开→留数），6 只看 Möbius、其余跳读，7 记最大模与 Schwarz 陈述，8 可全跳。理由：留数计算是本课的兑现点，前面四章都是为它铺路。<strong>出处与连接</strong>：41 册册 08 第 1–8 章，册末有「考点与丢分点」「自测」。前置 01（级数与一致收敛）。后续支撑 24 信号处理（z 变换即 Laurent）、26 控制（Nyquist）、27 数学物理方法（留数算逆变换）；调和函数与 11 Laplace 方程是同一对象。<strong>合并提醒</strong>：调和函数与 11 第 5 章重复，合并到 11 学边值问题、此处只看共轭调和与解析的联系；级数展开与 01 第 7 章重复基础、此处只看 Laurent 与奇点增量；共形映射应用与 13 微分几何的等温坐标相关，只认 Möbius 即可；Nyquist 到 26 再学判据，此处不展开。</li>
+</ol>
+<p><strong>深挖要点</strong>：①卡点一是解析的刚性来源：复可微要求沿任意方向差商一致，Cauchy-Riemann 方程只是必要条件，还需偏导连续等附加条件才充分；二是 Laurent 展开依赖环域，同一函数在不同环域展开不同、留数只取 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mi>z</mi><mo>−</mo><msub><mi>z</mi><mn>0</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">1/(z-z_0)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.044em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> 系数，展开前先定环域与奇点位置；三是分支与多值，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>log</mi><mo>⁡</mo><mi>z</mi></mrow><annotation encoding="application/x-tex">\log z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.044em;">z</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>z</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{z}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.2397em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8003em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal" style="margin-right:0.044em;">z</span></span></span><span style="top:-2.7603em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2397em;"><span></span></span></span></span></span></span></span></span> 必须先割平面选分支，否则辐角差 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">2\pi</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.0359em;">π</span></span></span></span> 使结果错位。②典型任务：用 Cauchy 积分公式算围道积分；判奇点类型并算留数；用留数计算有理函数、三角函数、含 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>i</mi><mi>a</mi><mi>x</mi></mrow></msup></mrow><annotation encoding="application/x-tex">e^{iax}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8247em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8247em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">ia</span><span class="mord mathnormal mtight">x</span></span></span></span></span></span></span></span></span></span></span></span> 的三类实积分，选围道时说明为何半圆弧积分消失。计算留数时按极点阶数选公式：一阶用极限、高阶用导数公式、本性奇点只能展开取系数；选错公式或漏掉围道内奇点，是留数题最常见的失分方式。围道方向取逆时针为正，方向反了整体差一个负号，须先标明。③过关标志：看到围道积分能先定位奇点、判类型，再决定用公式、展开还是留数。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="08-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　复数与复平面</h3><p class="ch-sum">几何表示、区域与边界、辐角与多值性</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a></span></span><span class="ch-side"><span>约 4,313 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="08-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　解析函数</h3><p class="ch-sum">Cauchy-Riemann、调和性、初等复函数与分支</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a></span></span><span class="ch-side"><span>约 4,256 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="08-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　复积分</h3><p class="ch-sum">Cauchy 定理、原函数、Cauchy 积分公式与导数公式</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a></span></span><span class="ch-side"><span>约 4,319 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="08-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　级数展开</h3><p class="ch-sum">Taylor、Laurent、收敛半径与奇点位置</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a></span></span><span class="ch-side"><span>约 4,351 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="08-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　留数</h3><p class="ch-sum">孤立奇点分类、留数计算、留数定理、三类实积分</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a><a href="ch05.html#s-5-4">5.4</a></span></span><span class="ch-side"><span>约 4,333 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="08-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　共形映射</h3><p class="ch-sum">Möbius 变换、分式线性、边界对应、Joukowski</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a><a href="ch06.html#s-6-4">6.4</a></span></span><span class="ch-side"><span>约 5,346 字</span></span></a><a class="chapter-item" href="ch07.html" data-card-ch="08-07"><span class="ch-no">07</span><span class="ch-main"><h3>第 7 章　调和函数</h3><p class="ch-sum">最大模原理、Poisson 公式、Schwarz 引理</p><span class="ch-secs"><a href="ch07.html#s-7-1">7.1</a><a href="ch07.html#s-7-2">7.2</a><a href="ch07.html#s-7-3">7.3</a></span></span><span class="ch-side"><span>约 4,151 字</span></span></a><a class="chapter-item" href="ch08.html" data-card-ch="08-08"><span class="ch-no">08</span><span class="ch-main"><h3>第 8 章　应用</h3><p class="ch-sum">平面流体、静电场、稳定性判据（Nyquist 预备）</p><span class="ch-secs"><a href="ch08.html#s-8-1">8.1</a><a href="ch08.html#s-8-2">8.2</a><a href="ch08.html#s-8-3">8.3</a></span></span><span class="ch-side"><span>约 4,468 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../07/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：常微分方程</span></a><a class="next" href="../09/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：实变函数</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

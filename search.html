@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全站搜索 — 信息与计算科学学习站</title>
+<meta name="description" content="对 41 册全量速通手册、框架手册与速通页做离线全文搜索，可按册筛选。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="index.html">首页</a><a href="framework.html">框架速通</a><a href="courses/index.html">全部册</a><a href="sprint/index.html">7 天速通</a><a href="terms.html">术语表</a><a href="about.html">关于</a></nav>
+<form class="searchbox" action="search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+
+<div class="shell no-side">
+
+<main class="main narrow" id="main">
+<header class="page-head"><p class="kicker">离线全文搜索 · 可按册筛选</p><h1>全站搜索</h1></header>
+<div class="search-page">
+<form class="search-big" action="search.html" method="get" role="search" id="search-form"><input type="search" name="q" id="q" placeholder="输入关键词，多个词用空格分隔（须同时出现）" autocomplete="off"><button type="submit" class="btn btn-primary">搜索</button></form>
+<div class="search-filters"><label for="filter-course">范围</label><select id="filter-course"><option value="">全部（41 册 + 框架手册 + 速通）</option><optgroup label="篇一　基础"><option value="01">册 01 数学分析（I–III）</option><option value="02">册 02 高等代数（I–II）</option><option value="03">册 03 解析几何</option><option value="04">册 04 程序设计基础（C/C++）</option><option value="05">册 05 Python 程序设计</option><option value="06">册 06 离散数学</option></optgroup><optgroup label="篇二　分析"><option value="07">册 07 常微分方程</option><option value="08">册 08 复变函数</option><option value="09">册 09 实变函数</option><option value="10">册 10 泛函分析</option><option value="11">册 11 偏微分方程</option></optgroup><optgroup label="篇三　代数与几何"><option value="12">册 12 抽象代数</option><option value="13">册 13 微分几何</option><option value="14">册 14 拓扑学</option></optgroup><optgroup label="篇四　概率统计"><option value="15">册 15 概率论</option><option value="16">册 16 数理统计</option><option value="17">册 17 随机过程</option></optgroup><optgroup label="篇五　计算数学"><option value="18">册 18 运筹与优化</option><option value="19">册 19 数值分析</option><option value="20">册 20 数值代数</option><option value="21">册 21 微分方程数值解</option></optgroup><optgroup label="篇六　信息与计算"><option value="22">册 22 信息科学基础（信息论）</option><option value="23">册 23 编码理论</option><option value="24">册 24 数字信号处理</option><option value="25">册 25 数据分析/统计计算</option><option value="26">册 26 控制论基础</option><option value="27">册 27 数学物理方法</option><option value="28">册 28 并行计算</option><option value="29">册 29 科学可视化/科学计算实践</option></optgroup><optgroup label="篇七　计算机"><option value="30">册 30 数据结构</option><option value="31">册 31 计算机组成原理</option><option value="32">册 32 算法设计与分析</option><option value="33">册 33 操作系统</option><option value="34">册 34 数据库</option><option value="35">册 35 编译原理</option><option value="36">册 36 计算机网络</option></optgroup><optgroup label="篇八　综合与实践"><option value="37">册 37 数学建模</option><option value="38">册 38 机器学习导论</option><option value="39">册 39 软件工程/团队项目</option><option value="40">册 40 大学物理</option></optgroup><optgroup label="篇九　实践"><option value="41">册 41 数学实验</option></optgroup><option value="framework">框架速通手册</option><option value="sprint">7 天速通</option></select><label><input type="checkbox" id="only-title"> 只搜标题</label><span class="search-status" id="status" aria-live="polite"></span></div>
+<div id="results"></div>
+<noscript><p class="search-empty">搜索需要浏览器启用 JavaScript；索引在本机加载，不联网。</p></noscript>
+<div class="suggest">可以试试：确界原理 · 一致收敛 · Riemann 和 · 特征值 · 条件数 · 最大流 · 红黑树 · KKT · 互信息 · Viterbi</div>
+</div>
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="assets/js/../vendor/katex/katex.min.js"></script><script defer src="assets/js/search.js"></script><script defer src="assets/js/site.js"></script>
+</body>
+</html>

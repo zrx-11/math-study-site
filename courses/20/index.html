@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 20 数值代数 — 信息与计算科学学习站</title>
+<meta name="description" content="数值代数：共 6 章 21 节，前置 册02、册19。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 20 · 数值代数</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="20-01"><span class="num">01</span><span class="ttl">范数与扰动</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="20-02"><span class="num">02</span><span class="ttl">分解进阶</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="20-03"><span class="num">03</span><span class="ttl">QR 与最小二乘</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="20-04"><span class="num">04</span><span class="ttl">特征值算法</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="20-05"><span class="num">05</span><span class="ttl">SVD</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="20-06"><span class="num">06</span><span class="ttl">Krylov 迭代</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="20" data-total="6"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 20</span></nav>
+<header class="page-head">
+<p class="kicker">篇五　计算数学 · 册 20</p>
+<h1>数值代数</h1>
+<p class="lead">核心问题：QR、SVD、Krylov</p>
+<div class="meta-row"><span class="tag">6 章 · 21 节</span><span class="tag">3.1 万字</span><span class="tag">前置：<a href="../02/index.html">册 02 高等代数</a>、<a href="../19/index.html">册 19 数值分析</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="20" data-total="6"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：大规模矩阵问题怎样分解得快、算得稳，并提取低秩与特征结构。<strong>框架树</strong>：</p>
+<ol>
+<li>范数与扰动——向量/矩阵范数、条件数与向后误差量化矩阵问题敏感度。</li>
+<li>分解进阶——LU 主元、Cholesky、带状与稀疏存储决定直接法成本。</li>
+<li>QR 与最小二乘——Gram-Schmidt、Householder、正规方程病态与 SVD 求解。</li>
+<li>特征值算法——幂法、反幂、QR 迭代、Schur 分解与对称三对角化。</li>
+<li>SVD——<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>U</mi><mi mathvariant="normal">Σ</mi><msup><mi>V</mi><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">A=U\Sigma V^T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8413em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mord">Σ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8413em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span></span></span></span></span></span></span></span> 的几何意义、低秩逼近、伪逆与主成分联系。</li>
+<li>Krylov 迭代——CG、GMRES、预处理与收敛判据处理大型稀疏系统。<strong>必会清单</strong>：常用范数与谱半径关系；Householder 反射；QR 解最小二乘；幂法收敛比；QR 迭代位移思想；截断 SVD 误差；CG 的共轭方向与预处理作用。<strong>速通顺序</strong>：先 1→2→3 建稳健求解线，再 5→4 看结构提取，最后 6；稀疏存储格式可跳读，CG/GMRES 适用条件（对称正定/一般非对称）必须分清。<strong>出处与连接</strong>：具体内容在册 20 第 1–6 章，册末有「考点与丢分点」「自测」；前置<a class="xref" href="../02/index.html">册 02</a> 特征值/正交化、<a class="xref" href="../19/index.html">册 19</a> 误差与迭代，后续连接<a class="xref" href="../21/index.html">册 21</a> 大型离散系统、<a class="xref" href="../26/index.html">册 26</a> 状态空间、<a class="xref" href="../28/index.html">册 28</a> 并行矩阵算法。<strong>合并提醒</strong>：线性系统、特征值、正交化在<a class="xref" href="../02/index.html">册 02</a> 主学理论，此处只看浮点稳定性与算法增量；最小二乘与<a class="xref" href="../16/index.html">册 16</a>/19/25/38 分工为“此处主学 QR/SVD 求解”；误差与迭代承接<a class="xref" href="../19/index.html">册 19</a>，不重推基础收敛阶。</li>
+</ol>
+<p><strong>深挖要点</strong>：最易混的是“数学上等价、浮点上不等价”：正规方程 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>T</mi></msup><mi>A</mi><mi>x</mi><mo>=</mo><msup><mi>A</mi><mi>T</mi></msup><mi>b</mi></mrow><annotation encoding="application/x-tex">A^TAx=A^Tb</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8413em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8413em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span></span></span></span></span><span class="mord mathnormal">A</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8413em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8413em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span></span></span></span></span><span class="mord mathnormal">b</span></span></span></span> 把条件数平方，经典 Gram–Schmidt 在近相关列上丢正交性；突破口是优先 Householder QR、修正 Gram–Schmidt 与 SVD。第二，特征值算法只记幂法，遇到等模最大特征值、复特征值便失效，须理解 QR 迭代与 Schur 形才是通用路线。第三，CG 误用于非对称或非正定矩阵，GMRES 又忽视重启与预处理；先查矩阵结构再选 Krylov 方法。典型任务：一是手算小矩阵的 Householder 反射与 QR 最小二乘；二是编程用截断 SVD 压缩图像并算相对误差；三是对稀疏正定系统比较 CG、预处理 CG 的迭代次数。低秩逼近也要看奇异值衰减谱：衰减慢时截断省不了多少存储，伪逆对小奇异值的截断阈值更直接决定噪声放大；幂法则须归一化防溢出，并用 Rayleigh 商估特征值。过关标志：能按规模、稀疏性、条件数选分解或迭代法，并用残差与向后误差验收。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="20-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　范数与扰动</h3><p class="ch-sum">向量与矩阵范数、条件数、向后误差</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a></span></span><span class="ch-side"><span>约 5,036 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="20-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　分解进阶</h3><p class="ch-sum">LU 主元策略、Cholesky、带状与稀疏存储</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a></span></span><span class="ch-side"><span>约 4,402 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="20-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　QR 与最小二乘</h3><p class="ch-sum">Gram-Schmidt 与 Householder、正规方程的病态、SVD 求 LS</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a><a href="ch03.html#s-3-3">3.3</a></span></span><span class="ch-side"><span>约 4,549 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="20-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　特征值算法</h3><p class="ch-sum">幂法与反幂、QR 迭代、Schur 分解、对称三对角化</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a><a href="ch04.html#s-4-4">4.4</a></span></span><span class="ch-side"><span>约 4,695 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="20-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　SVD</h3><p class="ch-sum">几何意义、低秩逼近、伪逆、主成分联系</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a><a href="ch05.html#s-5-4">5.4</a></span></span><span class="ch-side"><span>约 4,973 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="20-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　Krylov 迭代</h3><p class="ch-sum">CG、GMRES、预处理、收敛判据</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a><a href="ch06.html#s-6-4">6.4</a></span></span><span class="ch-side"><span>约 4,512 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../19/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：数值分析</span></a><a class="next" href="../21/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：微分方程数值解</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

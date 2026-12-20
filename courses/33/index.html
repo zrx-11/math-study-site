@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>册 33 操作系统 — 信息与计算科学学习站</title>
+<meta name="description" content="操作系统：共 7 章 24 节，前置 册30、册31。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#fw"><span class="num">◇</span><span class="ttl">框架速览</span></a><a href="#toc"><span class="num">☰</span><span class="ttl">本册目录</span></a><a href="#app"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 33 · 操作系统</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="33-01"><span class="num">01</span><span class="ttl">进程与线程</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="33-02"><span class="num">02</span><span class="ttl">调度</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="33-03"><span class="num">03</span><span class="ttl">同步与互斥</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="33-04"><span class="num">04</span><span class="ttl">内存管理</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="33-05"><span class="num">05</span><span class="ttl">文件系统</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="33-06"><span class="num">06</span><span class="ttl">I/O 与设备</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch07.html" data-ch-link="33-07"><span class="num">07</span><span class="ttl">并发与虚拟化</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="33" data-total="7"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span>册 33</span></nav>
+<header class="page-head">
+<p class="kicker">篇七　计算机 · 册 33</p>
+<h1>操作系统</h1>
+<p class="lead">核心问题：调度、同步、文件系统</p>
+<div class="meta-row"><span class="tag">7 章 · 24 节</span><span class="tag">4.6 万字</span><span class="tag">前置：<a href="../30/index.html">册 30 数据结构</a>、<a href="../31/index.html">册 31 计算机组成原理</a></span><span class="tag">原文</span><span class="progress-line" data-progress-course="33" data-total="7"><span class="bar"><i></i></span><b></b></span></div>
+</header>
+<div class="page-body">
+
+<section class="framework-box" id="fw" aria-labelledby="fw-h"><h2 id="fw-h">框架速览 <small>摘自《框架速通手册》</small></h2><div class="fw-course"><p><strong>核心问题</strong>：如何把一份 CPU、一块内存、一堆设备，安全高效地分给许多互相竞争的程序？<strong>框架树</strong>：</p>
+<ol>
+<li>进程与线程——PCB 与状态机管理执行流，切换代价决定粒度。</li>
+<li>调度——FCFS/SJF/RR/多级反馈在周转、响应、公平间取舍。</li>
+<li>同步与互斥——信号量、管程保临界区，死锁靠四条件预防与银行家算法避免。</li>
+<li>内存管理——分页加 TLB 做地址翻译，置换算法与工作集防抖动。</li>
+<li>文件系统——inode 存元数据，分配与日志保一致性。</li>
+<li>I/O 与设备——中断、DMA、缓冲与驱动分层隔离硬件差异。</li>
+<li>并发与虚拟化——原子操作与内存序定并发语义，容器用命名空间隔离。<strong>必会清单</strong>：进程状态转换与上下文切换；调度指标计算与优先级反转；生产者-消费者、读者-写者信号量解；银行家算法；分页地址换算、OPT/LRU/FIFO 与 Belady 异常；inode 直接/间接块寻址；死锁四条件。<strong>速通顺序</strong>：先 1→3→4（核心计算题），再 2、5，6、7 后补；第 7 章内存序与虚拟化细节可跳读，只记原子操作与命名空间概念。<strong>出处与连接</strong>：细节在册 33 第 1–7 章，册末「考点与丢分点」「自测」练调度与置换计算；前接<a class="xref" href="../30/index.html">册 30</a> 队列/哈希、<a class="xref" href="../31/index.html">册 31</a> 中断与 Cache，后供<a class="xref" href="../36/index.html">册 36</a> 网络编程、39 部署。<strong>合并提醒</strong>：虚拟内存/TLB 与<a class="xref" href="../31/ch04.html">册 31 第 4 章</a>合并，此处只看页表与置换增量；中断/DMA 与<a class="xref" href="../31/ch05.html">册 31 第 5 章</a>合并，此处看驱动与缓冲；调度与<a class="xref" href="../18/index.html">册 18</a> 优化、<a class="xref" href="../36/index.html">册 36</a> 拥塞控制思想相通但不重复学；文件 B 树索引归<a class="xref" href="../34/index.html">册 34</a>，此处只看 inode 与分配。</li>
+</ol>
+<p><strong>深挖要点</strong>：第一难是同步题的信号量初值与 P/V 顺序：生产者—消费者卡在把互斥量与资源量混用、或在临界区内等待导致死锁，突破口是先列共享变量与不变式（如空位+满位=容量），再决定每个信号量守什么。第二难是调度与页面置换的“指标口径”：周转、等待、响应时间定义不同，LRU 与 OPT 要按未来/过去引用算，FIFO 的 Belady 异常说明帧多未必缺页少，须逐时刻画甘特图与帧表。第三难是分页地址换算与抖动：逻辑地址拆页号偏移、经页表与 TLB 到物理地址，工作集大于可用帧时缺页率陡升，不能只背置换名。典型任务：一是手算调度指标、银行家算法安全序列、缺页次数；二是写信号量解读者—写者并查死锁；三是编程模拟置换算法并画缺页率曲线。复习时把进程状态、调度、同步、分页四张图连起来看，一次缺页如何阻塞进程并触发调度，正是综合题的常见入口。过关标志：给并发伪代码能指出竞态点，给引用串能算置换并解释抖动成因。</p>
+</div></section>
+
+
+<section id="toc" aria-labelledby="toc-h"><h2 id="toc-h">本册目录</h2><p class="section-lead">每章读完后可勾选「已学」，进度保存在本机浏览器里。</p><div class="chapter-list"><a class="chapter-item" href="ch01.html" data-card-ch="33-01"><span class="ch-no">01</span><span class="ch-main"><h3>第 1 章　进程与线程</h3><p class="ch-sum">状态机、PCB、上下文切换开销、线程模型</p><span class="ch-secs"><a href="ch01.html#s-1-1">1.1</a><a href="ch01.html#s-1-2">1.2</a><a href="ch01.html#s-1-3">1.3</a><a href="ch01.html#s-1-4">1.4</a></span></span><span class="ch-side"><span>约 6,326 字</span></span></a><a class="chapter-item" href="ch02.html" data-card-ch="33-02"><span class="ch-no">02</span><span class="ch-main"><h3>第 2 章　调度</h3><p class="ch-sum">FCFS/SJF/RR/多级反馈、实时调度、优先级反转</p><span class="ch-secs"><a href="ch02.html#s-2-1">2.1</a><a href="ch02.html#s-2-2">2.2</a><a href="ch02.html#s-2-3">2.3</a></span></span><span class="ch-side"><span>约 5,498 字</span></span></a><a class="chapter-item" href="ch03.html" data-card-ch="33-03"><span class="ch-no">03</span><span class="ch-main"><h3>第 3 章　同步与互斥</h3><p class="ch-sum">临界区、信号量、管程、死锁四条件与银行家算法</p><span class="ch-secs"><a href="ch03.html#s-3-1">3.1</a><a href="ch03.html#s-3-2">3.2</a></span></span><span class="ch-side"><span>约 6,593 字</span></span></a><a class="chapter-item" href="ch04.html" data-card-ch="33-04"><span class="ch-no">04</span><span class="ch-main"><h3>第 4 章　内存管理</h3><p class="ch-sum">分页分段、页表与 TLB、页面置换算法与抖动、工作集</p><span class="ch-secs"><a href="ch04.html#s-4-1">4.1</a><a href="ch04.html#s-4-2">4.2</a><a href="ch04.html#s-4-3">4.3</a><a href="ch04.html#s-4-4">4.4</a></span></span><span class="ch-side"><span>约 6,225 字</span></span></a><a class="chapter-item" href="ch05.html" data-card-ch="33-05"><span class="ch-no">05</span><span class="ch-main"><h3>第 5 章　文件系统</h3><p class="ch-sum">inode、目录结构、分配方式、日志与一致性</p><span class="ch-secs"><a href="ch05.html#s-5-1">5.1</a><a href="ch05.html#s-5-2">5.2</a><a href="ch05.html#s-5-3">5.3</a><a href="ch05.html#s-5-4">5.4</a></span></span><span class="ch-side"><span>约 5,722 字</span></span></a><a class="chapter-item" href="ch06.html" data-card-ch="33-06"><span class="ch-no">06</span><span class="ch-main"><h3>第 6 章　I/O 与设备</h3><p class="ch-sum">中断、DMA、缓冲、驱动程序分层</p><span class="ch-secs"><a href="ch06.html#s-6-1">6.1</a><a href="ch06.html#s-6-2">6.2</a><a href="ch06.html#s-6-3">6.3</a><a href="ch06.html#s-6-4">6.4</a></span></span><span class="ch-side"><span>约 6,155 字</span></span></a><a class="chapter-item" href="ch07.html" data-card-ch="33-07"><span class="ch-no">07</span><span class="ch-main"><h3>第 7 章　并发与虚拟化</h3><p class="ch-sum">原子操作、内存序、容器与命名空间</p><span class="ch-secs"><a href="ch07.html#s-7-1">7.1</a><a href="ch07.html#s-7-2">7.2</a><a href="ch07.html#s-7-3">7.3</a></span></span><span class="ch-side"><span>约 5,295 字</span></span></a></div></section>
+
+<div class="link-cards" id="app"><a class="link-card" href="appendix.html#a-points"><b>考点与丢分点</b><span>本册最容易丢分的考点与一句话提醒</span></a><a class="link-card" href="appendix.html#a-selftest"><b>册末自测</b><span>综合题，答案可折叠，先做再对</span></a></div>
+
+<div class="page-body-tail">
+<nav class="pager" aria-label="翻页"><a class="prev" href="../32/index.html"><span class="dir">← 上一页</span><span class="ttl">上一册：算法设计与分析</span></a><a class="next" href="../34/index.html"><span class="dir">下一页 →</span><span class="ttl">下一册：数据库</span></a></nav>
+</div>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>

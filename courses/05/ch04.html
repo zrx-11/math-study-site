@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python 程序设计 · 第 4 章 类与对象 — 信息与计算科学学习站</title>
+<meta name="description" content="Python 程序设计 第 4 章「类与对象」：继承与方法解析、魔术方法、dataclass、属性控制">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css"><script>if(location.protocol==="file:"){document.write('<link rel="stylesheet" href="../../assets/vendor/katex/katex-embed.css">')}</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var t=null;try{t=localStorage.getItem("ics-theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="readbar" aria-hidden="true"><i></i></div>
+<header class="topbar">
+<button class="icon-btn menu-toggle" type="button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">Σ</span>信息与计算科学<small>· 学习站</small></a>
+<nav class="topnav" aria-label="站点导航"><a href="../../index.html">首页</a><a href="../../framework.html">框架速通</a><a href="../index.html" aria-current="page">全部册</a><a href="../../sprint/index.html">7 天速通</a><a href="../../about.html">关于</a></nav>
+<form class="searchbox" action="../../search.html" method="get" role="search"><input type="search" name="q" placeholder="搜索全站（按 / 聚焦）" aria-label="搜索全站"><button type="submit">搜索</button></form>
+<button class="icon-btn theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题"><span class="icon-light" aria-hidden="true">☾</span><span class="icon-dark" aria-hidden="true">☀</span></button>
+</header>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-group"><div class="side-title">本页目录</div><nav class="toc" id="toc" aria-label="本页目录"><a href="#s-4-1"><span class="num">4.1</span><span class="ttl">继承与方法解析</span></a><a href="#s-4-2"><span class="num">4.2</span><span class="ttl">魔术方法</span></a><a href="#s-4-3"><span class="num">4.3</span><span class="ttl">dataclass</span></a><a href="#s-4-4"><span class="num">4.4</span><span class="ttl">属性控制</span></a></nav></div>
+<div class="side-group"><div class="side-title"><a href="index.html">册 05 · Python 程序设计</a></div>
+<nav class="chapter-nav" aria-label="本册章节"><a href="ch01.html" data-ch-link="05-01"><span class="num">01</span><span class="ttl">语法与类型</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch02.html" data-ch-link="05-02"><span class="num">02</span><span class="ttl">容器</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch03.html" data-ch-link="05-03"><span class="num">03</span><span class="ttl">函数与作用域</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch04.html" data-ch-link="05-04" aria-current="page"><span class="num">04</span><span class="ttl">类与对象</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch05.html" data-ch-link="05-05"><span class="num">05</span><span class="ttl">文件与异常</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch06.html" data-ch-link="05-06"><span class="num">06</span><span class="ttl">NumPy</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="ch07.html" data-ch-link="05-07"><span class="num">07</span><span class="ttl">Pandas 与 Matplotlib</span><span class="done-mark" aria-hidden="true">✓</span></a><a href="appendix.html"><span class="num">末</span><span class="ttl">考点与自测</span></a></nav>
+<div class="side-progress progress-line" data-progress-course="05" data-total="7"><span class="bar"><i></i></span><b></b></div>
+</div>
+<div class="side-group"><div class="side-title">快速入口</div><nav class="chapter-nav"><a href="../index.html"><span class="num">☰</span><span class="ttl">全部 41 册</span></a><a href="../../framework.html"><span class="num">◇</span><span class="ttl">框架速通手册</span></a><a href="../../search.html"><span class="num">⌕</span><span class="ttl">全站搜索</span></a><a href="../../sprint/index.html"><span class="num">7</span><span class="ttl">7 天速通</span></a></nav></div>
+</aside>
+<main class="main" id="main">
+<nav class="breadcrumb" aria-label="面包屑"><span><a href="../../index.html">首页</a></span><span><a href="../index.html">全部册</a></span><span><a href="index.html">册 05 Python 程序设计</a></span><span>第 4 章　类与对象</span></nav>
+<header class="page-head">
+<p class="kicker">册 05 · Python 程序设计 · 篇一　基础</p>
+<h1>第 4 章　类与对象</h1>
+<p class="lead">继承与方法解析、魔术方法、dataclass、属性控制</p>
+<div class="meta-row">
+<span class="tag">4 节</span><span class="tag">约 5,805 字</span>
+<span class="tag">待拓充</span>
+<button type="button" class="learned-btn" data-learned="05-04"><span class="cbx" aria-hidden="true">✓</span><span class="lbl">标记为已学</span></button>
+</div></header>
+<article class="article">
+<section class="sec" aria-labelledby="s-4-1"><h2 id="s-4-1"><span class="sec-num">4.1</span>继承与方法解析</h2>
+<p>子类可以改写父类的方法，也可以只改其中一步，把余下的工作交给已有实现。单继承时，沿父类向上找通常就能读懂代码。多继承时，同一个祖先可能经由两条路径到达。没有统一的查找顺序，就无法判断一次调用会选中哪个实现，也无法解释 <code>super()</code> 为什么有时会调用另一个分支的方法。</p>
+<p class="lbl-key"><strong>继承与覆盖。</strong> 在 <code>class D(B, C):</code> 中，<code>B</code>、<code>C</code> 是 <code>D</code> 的直接基类。按普通继承关系判断，<code>D</code> 的实例也是两个基类的实例。<code>isinstance(d, B)</code> 接受子类实例，<code>type(d) is B</code> 则要求实际类型恰好是 <code>B</code>。子类定义同名方法就能覆盖父类实现，解释器不检查两者的参数表是否兼容。父类方法内部的 <code>self.f()</code> 仍按 <code>self</code> 的实际类型查找，可能调用子类的实现。</p>
+<p class="lbl-key"><strong>方法解析顺序。</strong> 普通 Python 类采用 C3 算法计算方法解析顺序，简称 MRO。结果保存在类的 <code>__mro__</code> 元组中。设类 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span></span></span></span> 的直接基类依次为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>B</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">B_1,\ldots,B_k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0502em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0502em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>，用 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo stretchy="false">(</mo><mi>D</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">L(D)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">L</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mclose">)</span></span></span></span> 表示其解析序列，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>+</mo></mrow><annotation encoding="application/x-tex">+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">+</span></span></span></span> 表示序列拼接，则</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>L</mi><mo stretchy="false">(</mo><mi>D</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">[</mo><mi>D</mi><mo stretchy="false">]</mo><mo>+</mo><mi mathvariant="normal">merge</mi><mo>⁡</mo><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mi>L</mi><mo stretchy="false">(</mo><msub><mi>B</mi><mn>1</mn></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><mi>L</mi><mo stretchy="false">(</mo><msub><mi>B</mi><mi>k</mi></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mo stretchy="false">[</mo><msub><mi>B</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>B</mi><mi>k</mi></msub><mo stretchy="false">]</mo><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">L(D)=[D]+\operatorname{merge}\bigl(L(B_1),\ldots,L(B_k),[B_1,\ldots,B_k]\bigr).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">L</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mop"><span class="mord mathrm">merge</span></span><span class="mopen"><span class="delimsizing size1">(</span></span><span class="mord mathnormal">L</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0502em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">L</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0502em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mopen">[</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0502em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0502em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">]</span><span class="mclose"><span class="delimsizing size1">)</span></span><span class="mord">.</span></span></span></span></span></div>
+<p>合并时，从左向右检查各非空序列的表头。候选类不能出现在任何序列的尾部，即去掉表头后的部分。取出第一个合格者，加入结果，并从各序列的表头删去它。重复到所有序列为空。若仍有元素却找不到合格者，类定义就会触发 <code>TypeError</code>。尾部检查保证已有的先后关系不会在子类中被颠倒。</p>
+<p class="lbl-key"><strong>判断调用链。</strong> 设 <code>B</code>、<code>C</code> 都直接继承 <code>A</code>，<code>A</code> 直接继承 <code>object</code>，且 <code>D</code> 的基类依次为 <code>B</code>、<code>C</code>。取出 <code>B</code> 后，<code>A</code> 虽已成为一个表头，却还在另一序列 <code>[C, A, object]</code> 的尾部。故</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>L</mi><mo stretchy="false">(</mo><mi>D</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">[</mo><mi>D</mi><mo separator="true">,</mo><mi>B</mi><mo separator="true">,</mo><mi>C</mi><mo separator="true">,</mo><mi>A</mi><mo separator="true">,</mo><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">b</mi><mi mathvariant="normal">j</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">t</mi></mrow><mo stretchy="false">]</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">L(D)=[D,B,C,A,\mathrm{object}].</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">L</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathrm">object</span></span><span class="mclose">]</span><span class="mord">.</span></span></span></span></span></div>
+<p>若 <code>B.f</code> 中写了 <code>super().f()</code>，且 <code>self</code> 是 <code>D</code> 的实例，就从上述序列中 <code>B</code> 的后一项开始找。若 <code>C</code> 定义了 <code>f</code>，调用的就是 <code>C.f</code>。换成 <code>B</code> 的实例，查找才从 <code>A</code> 开始。</p>
+<p>读协作式继承代码时，先写出实际类型的 MRO，再标出每个方法定义在哪个类中。遇到 <code>super()</code> 就从定义该方法的类之后继续找。某个实现没有继续转交，调用链便在这里停止。各实现还得约定兼容的传参方式。</p>
+<p class="lbl-pit"><strong>错法</strong></p>
+<ul>
+<li>把 <code>super()</code> 理解成当前类的直接父类，会在菱形继承中判错调用目标。</li>
+<li>子类改写 <code>__init__</code> 后，父类的 <code>__init__</code> 不会自动补调。</li>
+<li>在两个分支中分别点名调用共同祖先的初始化方法，可能使同一实例被重复初始化。</li>
+</ul>
+<p class="lbl-sub"><strong>看懂这一节</strong></p>
+<p>读继承代码时，最容易混淆两个问题：正在执行的方法写在哪个类里，调用这个方法的对象属于哪个类。父类的方法被子类实例调用时，方法体里的 <code>self</code> 仍指向那个子类实例。若方法体又通过 <code>self</code> 调用别的方法，查找起点仍是子类。</p>
+<p>这就解释了为什么只改写一个方法，也能改变父类已有方法的执行结果。多继承还要解决查找顺序的冲突。某个类已经排到一条序列的最前面，不代表它现在就能入选。只要它还在另一条序列的尾部，就说明有别的类必须排在它前面。</p>
+<p>跳过这个检查，子类就可能颠倒基类已经确定的顺序。做调用题时，在纸上写出实际类型的完整解析序列，给每个定义了目标方法的类做标记。遇到 <code>super()</code>，从当前方法的定义位置往后找标记；遇到 <code>self</code> 上的普通方法调用，就回到序列开头查找。</p>
+<p>这里承接此前实例与类的关系，下一节要用类型上的查找规则解释内置操作为什么不一定采用实例提供的方法。</p>
+<p class="lbl-ex"><strong>例 1</strong>　设 <code>A</code> 直接继承 <code>object</code>，其余继承关系及方法如下。求 <code>D().f()</code> 和 <code>B().f()</code> 的值。</p>
+<div class="code-block"><pre><code>class A:
+    def f(self):
+        return 2
+
+class B(A):
+    def f(self):
+        return super().f() + 3
+
+class C(A):
+    def f(self):
+        return super().f() * 4
+
+class D(B, C):
+    pass</code></pre></div>
+<p class="lbl-sol"><strong>解</strong>　两次调用都会进入 <code>B.f</code>，区别在于 <code>self</code> 的实际类型。</p>
+<p>对 <code>D()</code>，取出 <code>B</code> 后，<code>A</code> 仍在 <code>[C, A, object]</code> 的尾部，必须让 <code>C</code> 排在它前面。解析序列为 <code>[D, B, C, A, object]</code>。</p>
+<p><code>B.f</code> 转交给 <code>C.f</code>，<code>C.f</code> 再转交给 <code>A.f</code>。计算返回值时从最深处往回算，故 <code>D().f()</code> 的值为</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>11.</mn></mrow><annotation encoding="application/x-tex">2\times 4+3=11.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">11.</span></span></span></span></span></div>
+<p>对 <code>B()</code>，解析序列为 <code>[B, A, object]</code>。<code>B.f</code> 直接取得 <code>A.f</code> 返回的值，故 <code>B().f()</code> 的值为</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5.</mn></mrow><annotation encoding="application/x-tex">2+3=5.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5.</span></span></span></span></span></div>
+<p>错法：按方法进入的顺序计算成 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo stretchy="false">)</mo><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(2+3)\times 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">3</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>，颠倒了返回时的运算顺序。</p>
+<p class="lbl-ex"><strong>例 2</strong>　阅读代码，求 <code>d.f()</code> 和 <code>A.f(d)</code> 的值，并判断 <code>isinstance(d, A)</code> 与 <code>type(d) is A</code> 的结果。</p>
+<div class="code-block"><pre><code>class A:
+    def f(self):
+        return self.g() + 1
+
+    def g(self):
+        return 3
+
+class D(A):
+    def g(self):
+        return 8
+
+d = D()</code></pre></div>
+<p class="lbl-sol"><strong>解</strong>　<code>D</code> 没有定义 <code>f</code>，所以 <code>d.f()</code> 进入 <code>A.f</code>。此时 <code>self</code> 是 <code>d</code>，查找 <code>self.g()</code> 要从 <code>D</code> 开始，命中 <code>D.g</code>，结果为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">8+1=9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span>。</p>
+<p><code>A.f(d)</code> 点名选择了 <code>A.f</code>，但传进去的仍是 <code>d</code>。方法体里的 <code>self.g()</code> 仍命中 <code>D.g</code>，结果也是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn></mrow><annotation encoding="application/x-tex">9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span>。</p>
+<p><code>D</code> 继承自 <code>A</code>，故 <code>isinstance(d, A)</code> 为 <code>True</code>。实际类型是 <code>D</code>，故 <code>type(d) is A</code> 为 <code>False</code>。</p>
+<p>错法：点名调用父类方法不会把传入的子类实例转换成父类实例。</p>
+</section>
+<section class="sec" aria-labelledby="s-4-2"><h2 id="s-4-2"><span class="sec-num">4.2</span>魔术方法</h2>
+<p>自定义对象能放进列表，却未必能用 <code>in</code> 搜到另一个内容相同的对象。给类写了 <code>__eq__</code>，原本能当字典键的实例又可能变得不可哈希。原因在于 Python 把运算符和内置操作交给一组特殊方法处理，部分方法之间还存在必须同时满足的约束。</p>
+<p class="lbl-key"><strong>特殊方法的查找。</strong> 名字两端都有双下划线、由 Python 为特定操作约定的方法，常称魔术方法。对普通实例 <code>x</code>，<code>len(x)</code> 的隐式查找从 <code>type(x)</code> 及其基类进行，通常跳过实例字典。可以用 <code>type(x).__len__(x)</code> 理解这次调用，但不能把所有运算符都机械改写成左操作数的方法调用。</p>
+<p class="lbl-key"><strong>真值与长度。</strong> 判断对象真值时，若类型定义了 <code>__bool__</code>，就调用它，返回值必须是 <code>bool</code>。没有该方法才看 <code>__len__</code>，其结果应为非负整数，长度为零时对象为假。两者都没有时，对象默认为真。若已有的 <code>__bool__</code> 返回整数 <code>1</code>，解释器会报错，不会转去尝试长度方法。</p>
+<p class="lbl-key"><strong>相等与哈希。</strong> <code>__eq__</code> 遇到不支持的比较类型时，可返回单例 <code>NotImplemented</code>，让解释器有机会尝试另一方的实现。若右操作数的类型是左操作数类型的严格子类，右方的比较实现有优先权。双方都未提供有效实现时，<code>==</code> 回退到身份判断，<code>!=</code> 回退到身份不等判断。</p>
+<p>可哈希对象的哈希值在其生存期内必须保持不变。对任意两个可哈希对象 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo separator="true">,</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x,y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span>，还要求</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>x</mi><mo>=</mo><mi>y</mi><mtext> </mtext><mo>⟹</mo><mtext> </mtext><mi mathvariant="normal">hash</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="normal">hash</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">x=y\ \Longrightarrow\ \operatorname{hash}(x)=\operatorname{hash}(y).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7194em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace"> </span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">⟹</span><span class="mspace"> </span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">hash</span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">hash</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></div>
+<p>逆命题不成立。字典允许不同的键具有相同的哈希值。类若定义了 <code>__eq__</code>，却没有显式定义 <code>__hash__</code>，Python 会把该类的 <code>__hash__</code> 设为 <code>None</code>，实例因而不可哈希。</p>
+<p class="lbl-key"><strong>判断能否作键。</strong> 设 <code>Point</code> 按坐标比较相等，两个不同实例的坐标都是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1,2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)</span></span></span></span>。若沿用按身份计算的哈希，就无法保证它们的哈希值相同。若改用 <code>hash((self.x, self.y))</code>，又得检查坐标能否修改。插入字典后改动坐标，原键可能连用它自己都查不到。对允许这样修改的点，保留不可哈希的设计更合适。</p>
+<p class="lbl-pit"><strong>错法</strong></p>
+<ul>
+<li>给单个实例赋值 <code>x.__len__</code>，通常不能改变 <code>len(x)</code> 的结果。</li>
+<li><code>NotImplemented</code> 是表示操作未实现的返回值，不是应当抛出的异常。</li>
+<li><code>__eq__</code> 直接返回 <code>False</code> 已经给出了比较结论，不等于请求尝试另一方的实现。</li>
+</ul>
+<p class="lbl-sub"><strong>看懂这一节</strong></p>
+<p>看到 <code>len(x)</code>，容易把它当成 <code>x.__len__()</code> 的简写。两者在普通例子里经常得到相同结果，查找路径却不同。显式写出方法名属于普通属性访问，实例字典里的同名值可能生效；内置长度操作通常直接到类型上寻找约定的方法。</p>
+<p>判断真值时还要区分方法不存在和方法执行出错。只有类型没有提供真值方法，解释器才会尝试长度方法。已有方法返回了不合要求的值，说明对象违反了操作约定，解释器不会替它挑另一种算法。相等比较与字典查找的联系更隐蔽。</p>
+<p>字典借助哈希值缩小查找范围，两个对象若明明相等却给出不同的哈希值，查找就可能错过已有的键。因此，设计相等规则时必须检查哪些数据决定相等，以及这些数据在对象存活期间能否改变。做题遇到字典赋值，还得分清是新增键还是改写已有键对应的值。</p>
+<p>上一节确定了继承关系中的方法查找顺序，下一节要据此判断数据类自动生成的比较方法会怎样影响对象的行为。</p>
+<p class="lbl-ex"><strong>例 1</strong>　给实例单独设置长度方法后，下列三个表达式各得到什么结果？</p>
+<div class="code-block"><pre><code>class A:
+    def __len__(self):
+        return 4
+
+    def __bool__(self):
+        return False
+
+x = A()
+x.__len__ = lambda: 9
+
+x.__len__()
+len(x)
+bool(x)</code></pre></div>
+<p class="lbl-sol"><strong>解</strong>　<code>lambda: 9</code> 是一个不接收参数、直接返回 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn></mrow><annotation encoding="application/x-tex">9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span> 的函数。它保存在实例字典中。显式访问 <code>x.__len__</code> 会取到这个函数，故 <code>x.__len__()</code> 得到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn></mrow><annotation encoding="application/x-tex">9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span>。</p>
+<p><code>len(x)</code> 从类型 <code>A</code> 上查找长度方法，调用类中定义的 <code>__len__</code>，得到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>。</p>
+<p><code>bool(x)</code> 找到 <code>A.__bool__</code>，直接采用它返回的 <code>False</code>。长度虽为正，也不影响结果。</p>
+<p>错法：只有类型未提供 <code>__bool__</code> 时，才能根据长度判断对象的真值。</p>
+<p class="lbl-ex"><strong>例 2</strong>　类 <code>Point</code> 用整数坐标 <code>x</code> 判断相等。下列代码中，<code>p == q</code> 和 <code>q in [p]</code> 各得到什么结果？执行 <code>d = {p: 10}</code> 会怎样？</p>
+<div class="code-block"><pre><code>class Point:
+    def __init__(self, x):
+        self.x = x
+
+    def __eq__(self, other):
+        if not isinstance(other, Point):
+            return NotImplemented
+        return self.x == other.x
+
+p = Point(3)
+q = Point(3)</code></pre></div>
+<p class="lbl-sol"><strong>解</strong>　<code>p</code> 和 <code>q</code> 是不同实例，但都属于 <code>Point</code>，坐标均为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span>。比较方法返回 <code>True</code>，故 <code>p == q</code> 为 <code>True</code>。</p>
+<p><code>[p]</code> 是只含 <code>p</code> 的列表。列表成员检查可以通过相等比较确认匹配，不要求元素可哈希，故 <code>q in [p]</code> 为 <code>True</code>。</p>
+<p>构造字典 <code>d</code> 时，解释器要取得键 <code>p</code> 的哈希值。<code>Point</code> 定义了 <code>__eq__</code>，没有显式定义 <code>__hash__</code>，其 <code>__hash__</code> 被设为 <code>None</code>。构造字典触发 <code>TypeError</code>。由于 <code>p.x</code> 还允许改动，直接按当前坐标计算哈希也不稳妥。</p>
+<p>错法：能通过列表成员检查的对象不一定能作字典键。</p>
+</section>
+<section class="sec" aria-labelledby="s-4-3"><h2 id="s-4-3"><span class="sec-num">4.3</span>dataclass</h2>
+<p>手写记录类时，给对象添一个字段，很容易只改了初始化方法，却漏改相等比较。这样两个记录即使在新字段上取值不同，也可能被判为相等。<code>dataclass</code> 把字段声明作为生成方法的共同依据。读题时若认错了字段，连构造函数能接收几个参数都会算错。</p>
+<p class="lbl-key"><strong>字段与生成规则。</strong> 标准库 <code>dataclasses</code> 提供类装饰器 <code>@dataclass</code>。普通情况下，类体中带类型注解的变量成为字段，声明顺序决定生成方法中的字段顺序。仅写 <code>count = 0</code> 不会声明字段。标成 <code>ClassVar</code> 的变量属于类变量；标成 <code>InitVar</code> 的变量只作初始化参数，两者都不是真正的字段。注解本身不负责运行时类型检查。</p>
+<p>默认配置下，若类没有自行定义相应方法，装饰器会生成 <code>__init__</code>、<code>__repr__</code> 和 <code>__eq__</code>，不会生成大小比较方法。生成的相等比较要求双方类型完全相同；Python 3.12 及以前按字段元组比较，Python 3.13 起对不同实例逐字段比较，不保证与字段元组比较完全等价。设参与比较的字段为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>f</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">f_1,\ldots,f_k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>，对应的元组为</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>T</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mi>x</mi><mi mathvariant="normal">.</mi><msub><mi>f</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><mi>x</mi><mi mathvariant="normal">.</mi><msub><mi>f</mi><mi>k</mi></msub><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">T(x)=\bigl(x.f_1,\ldots,x.f_k\bigr).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mopen"><span class="delimsizing size1">(</span></span><span class="mord mathnormal">x</span><span class="mord">.</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mord">.</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="delimsizing size1">)</span></span><span class="mord">.</span></span></span></span></span></div>
+<p>Python 3.12 及以前，同类型实例的比较结果取决于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>T</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">T(x)=T(y)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span>；Python 3.13 起，对不同的同类型实例，生成的方法按顺序对参与比较的字段执行 <code>==</code>，并用 <code>and</code> 连接比较结果。<code>field(compare=False)</code> 可让某个字段退出比较，但不会自动把它从构造参数中删掉。控制是否进入生成的初始化参数表，用的是 <code>init=False</code>。</p>
+<p class="lbl-key"><strong>推构造参数。</strong> 读下面的声明，关键是判断两次无参构造是否共享列表。</p>
+<div class="code-block"><pre><code>from dataclasses import dataclass, field
+
+@dataclass
+class Group:
+    names: list[str] = field(default_factory=list)
+    size: int = field(init=False)
+
+    def __post_init__(self):
+        self.size = len(self.names)</code></pre></div>
+<p>生成的 <code>__init__</code> 在调用者省略 <code>names</code> 时调用零参数工厂 <code>list</code>，每次得到独立列表。若两次显式传入同一个列表，两个实例仍会共享它。<code>size</code> 不接收构造实参，由生成的 <code>__init__</code> 在字段赋值后调用 <code>__post_init__</code> 算出。此后向 <code>names</code> 追加元素，<code>size</code> 不会跟着更新。若要求它始终等于当前人数，应改用只读计算属性。</p>
+<p>遇到继承题，还要把数据类基类的字段计入参数表。对参加初始化的非仅限关键字字段，无默认值的字段不能排在有默认值的字段之后。即使前者来自子类、后者来自基类，违反顺序也会触发 <code>TypeError</code>。</p>
+<p class="lbl-pit"><strong>错法</strong></p>
+<ul>
+<li>把 <code>names: list[str] = []</code> 当成每个实例各建一个列表的写法，会在数据类装饰时直接报错。</li>
+<li>自行编写 <code>__init__</code> 后，装饰器不会替它补上对 <code>__post_init__</code> 的调用。</li>
+<li><code>frozen=True</code> 限制字段重新赋值，却不能禁止修改字段所引用列表的内容。</li>
+</ul>
+<p class="lbl-sub"><strong>看懂这一节</strong></p>
+<p>读数据类时，别急着把类体里的变量全部抄进构造函数。装饰器生成不同方法时，采用的字段范围可能不同。一个字段可以由调用者传入，却不参与相等比较；也可以不接收构造实参，却参与比较。做题时给每个真正的字段分别标明是否接收实参、是否参与比较，就能看出两个开关各管哪件事。</p>
+<p>遇到列表字段，还要查清列表是在什么时候创建的。默认工厂只负责在调用者省略参数时提供对象，显式传入的列表不会因此被复制。判断两次构造是否共享数据，关键要看两次赋值拿到的是不是同一个列表，而不是看列表内容是否相同。</p>
+<p>初始化后的计算也有时间限制。生成的初始化方法完成字段赋值后，会调用已定义的初始化后处理方法。此时算出的人数只是当时的记录，修改名单并不会重新执行构造过程。</p>
+<p>上一节讲了相等比较等特殊方法的行为，这里改由装饰器生成相应实现，下一节则处理派生数据怎样才能在每次读取时都保持准确。</p>
+<p class="lbl-ex"><strong>例 1</strong>　数据类 <code>Record</code> 表示一条成绩记录。写出 <code>a</code> 和 <code>b</code> 的显示结果，判断 <code>a == b</code>，并说明 <code>Record(7, 90, 1)</code> 能否构造成功。</p>
+<div class="code-block"><pre><code>from dataclasses import dataclass, field
+
+@dataclass
+class Record:
+    number: int
+    score: int = field(compare=False)
+    level: int = field(init=False)
+    count = 0
+
+    def __post_init__(self):
+        self.level = self.score // 10
+
+a = Record(7, 90)
+b = Record(7, 98)</code></pre></div>
+<p class="lbl-sol"><strong>解</strong>　<code>count</code> 没有类型注解，不是字段。<code>level</code> 不接收构造实参，因此两个位置参数依次赋给 <code>number</code> 和 <code>score</code>。</p>
+<p><code>//</code> 表示向下取整的除法。两次初始化算出的 <code>level</code> 都是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn></mrow><annotation encoding="application/x-tex">9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span>。三个字段都保留了默认的显示设置，故显示结果为</p>
+<div class="code-block"><pre><code>Record(number=7, score=90, level=9)
+Record(number=7, score=98, level=9)</code></pre></div>
+<p>比较时略过 <code>score</code>，只看 <code>number</code> 和 <code>level</code>。两项分别相等，故 <code>a == b</code> 为 <code>True</code>。</p>
+<p><code>Record(7, 90, 1)</code> 多传了一个位置实参，触发 <code>TypeError</code>。</p>
+<p>错法：<code>init=False</code> 不会让 <code>level</code> 自动退出相等比较。</p>
+<p class="lbl-ex"><strong>例 2</strong>　下列代码执行后，<code>a.size</code>、<code>b.size</code>、<code>len(b.names)</code> 和 <code>len(c.names)</code> 各是多少？</p>
+<div class="code-block"><pre><code>from dataclasses import dataclass, field
+
+@dataclass
+class Group:
+    names: list[str] = field(default_factory=list)
+    size: int = field(init=False)
+
+    def __post_init__(self):
+        self.size = len(self.names)
+
+names = ["甲", "乙"]
+a = Group(names)
+b = Group(names)
+c = Group()
+a.names.append("丙")</code></pre></div>
+<p class="lbl-sol"><strong>解</strong>　构造 <code>a</code> 和 <code>b</code> 时显式传入了同一个列表 <code>names</code>，两次都不会调用默认工厂。初始化时列表长度为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span>，故两个实例的 <code>size</code> 都被赋为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span>。</p>
+<p>构造 <code>c</code> 时省略了名单参数，工厂 <code>list</code> 创建一个独立的空列表。</p>
+<p><code>append</code> 向原列表末尾追加元素。通过 <code>a.names</code> 追加的“丙”也能从 <code>b.names</code> 读到，但两个实例的初始化后处理方法都不会再次执行。所求结果依次为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo separator="true">,</mo><mn>2</mn><mo separator="true">,</mo><mn>3</mn><mo separator="true">,</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2,2,3,0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span></span></span></span>。</p>
+<p>错法：<code>default_factory=list</code> 不会为显式传入的列表创建副本。</p>
+</section>
+<section class="sec" aria-labelledby="s-4-4"><h2 id="s-4-4"><span class="sec-num">4.4</span>属性控制</h2>
+<p><code>group.size</code> 若保存的是初始化时的人数，名单一改，人数就可能失真。把它改成方法能解决同步问题，却要求调用者把所有读取都改成 <code>group.size()</code>。<code>property</code> 可以保留原有的属性访问形式。要解释它为什么还能阻止同名实例属性遮住计算结果，就得看属性查找的优先级。</p>
+<p class="lbl-key"><strong>描述符。</strong> 若某个对象的类型定义了 <code>__get__</code>、<code>__set__</code> 或 <code>__delete__</code> 中的至少一个方法，该对象就是描述符。把它放在类属性的位置，访问时就可能触发相应方法。定义了 <code>__set__</code> 或 <code>__delete__</code> 的是数据描述符；只有 <code>__get__</code> 的是非数据描述符。类体中用 <code>def</code> 定义的普通函数属于后者，实例读取它时会得到绑定方法。</p>
+<p class="lbl-key"><strong>读取顺序。</strong> 对采用 <code>object.__getattribute__</code> 默认实现的实例 <code>x</code>，读取 <code>x.a</code> 时，沿 <code>type(x)</code> 的 MRO 找到首个含有名字 <code>a</code> 的类字典。若找到的对象是带 <code>__get__</code> 的数据描述符，直接调用其读取方法。否则检查实例字典，存在同名项就返回该项。实例字典未命中时，才处理先前找到的类属性：有 <code>__get__</code> 就调用，没有就返回对象本身。两处都找不到则抛出 <code>AttributeError</code>。</p>
+<p>对点号访问，若上述过程抛出 <code>AttributeError</code>，且类定义了 <code>__getattr__</code>，解释器会调用它尝试补救。即使异常来自属性读取方法内部，也可能触发这条路径。排查意外的默认值时，不能只查属性名是否拼错。</p>
+<p class="lbl-key"><strong>判断读写行为。</strong> 在 <code>Group</code> 中删去原来的 <code>size</code> 字段及初始化钩子，换成下面的定义：</p>
+<div class="code-block"><pre><code>@property
+def size(self):
+    return len(self.names)</code></pre></div>
+<p><code>property</code> 对象属于数据描述符。即使没写设置方法，它仍有 <code>__set__</code>，执行 <code>group.size = 3</code> 会触发 <code>AttributeError</code>。即使实例有字典，且手动写入 <code>group.__dict__["size"] = 3</code>，再读 <code>group.size</code> 得到的仍是名单长度。</p>
+<p>若属性允许写入，可用 <code>@age.setter</code> 给已有的 <code>age</code> 属性配置设置方法。检查取值后应写入另一个名字，如 <code>self._age</code>。在设置方法内写 <code>self.age = value</code> 会再次进入同一设置方法，直至递归超限。</p>
+<p class="lbl-pit"><strong>错法</strong></p>
+<ul>
+<li>把实例字典排在所有类属性之前，会判错数据描述符的读取结果。</li>
+<li>在 <code>__getattribute__</code> 内直接读取 <code>self.__dict__</code> 会再次触发该方法，宜改用 <code>object.__getattribute__(self, "__dict__")</code>。</li>
+<li>双下划线开头且不以双下划线结尾的类内标识符会发生名字改写，这不构成访问权限限制。</li>
+</ul>
+<p class="lbl-sub"><strong>看懂这一节</strong></p>
+<p>同样写成 <code>group.size</code>，读到的可能是实例保存的数，也可能是刚刚计算出来的名单长度。要判断结果，光看实例字典里有没有 <code>size</code> 不够，还要看类上同名对象是否有权优先处理读取。采用默认属性查找时，沿实际类型的解析序列定位第一个含有该名字的类字典。</p>
+<p>这里必须停下，因为后面基类里的同名对象已经被遮住，不能跨过前面的定义去挑优先级更高的描述符。若找到的是能处理读取的数据描述符，实例字典里的同名值就不起作用。普通方法属于非数据描述符，反而可能被实例字典里的值遮住。</p>
+<p>判断写入时，别把没有配置设置方法理解成没人处理赋值。只读属性仍会接管写入并报错。若要允许写入，设置方法必须把验证通过的值存到另一个名字下，否则赋值会反复调用它自己。</p>
+<p>上一节留下了名单变化后人数失真的问题，这里用计算属性解决；进入后续内容时，仍可沿用这套顺序判断对象对外提供的属性究竟从哪里取值。</p>
+<p class="lbl-ex"><strong>例 1</strong>　实例字典里已经写入 <code>size</code>，下列两次读取 <code>g.size</code> 各得到什么结果？执行末行赋值会怎样？</p>
+<div class="code-block"><pre><code>class Group:
+    def __init__(self):
+        self.names = ["甲", "乙"]
+
+    @property
+    def size(self):
+        return len(self.names)
+
+g = Group()
+g.__dict__["size"] = 10
+print(g.size)
+g.names.append("丙")
+print(g.size)
+g.size = 5</code></pre></div>
+<p class="lbl-sol"><strong>解</strong>　直接修改 <code>g.__dict__</code> 确实写入了整数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">10</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span>。但沿类型查找 <code>size</code> 时，会找到 <code>Group</code> 上的 <code>property</code> 对象。它是带读取方法的数据描述符，优先于实例字典。</p>
+<p>第一次读取时名单有两人，输出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span>。追加“丙”后，第二次读取重新计算长度，输出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span>。</p>
+<p>末行通过点号赋值，触发属性对象的写入处理。由于没有配置设置方法，解释器抛出 <code>AttributeError</code>，实例字典里的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">10</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span> 也没有被改成 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn></mrow><annotation encoding="application/x-tex">5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span>。</p>
+<p>错法：直接写入实例字典成功，不代表以后通过点号就能读到该值。</p>
+<p class="lbl-ex"><strong>例 2</strong>　父类定义了只读属性，子类却定义了同名整数。下列两次输出分别是多少？</p>
+<div class="code-block"><pre><code>class A:
+    @property
+    def size(self):
+        return 8
+
+class B(A):
+    size = 4
+
+b = B()
+print(b.size)
+b.size = 6
+print(b.size)</code></pre></div>
+<p class="lbl-sol"><strong>解</strong>　<code>B</code> 的解析序列为 <code>[B, A, object]</code>。查找 <code>size</code> 时，在 <code>B</code> 的类字典里已经找到整数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>，类上的查找就此停止。<code>A</code> 中的只读属性不参与这次优先级判断。</p>
+<p>整数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 不是数据描述符。第一次读取时，实例字典里还没有 <code>size</code>，故输出类属性的值 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>。</p>
+<p>执行 <code>b.size = 6</code> 时，<code>B</code> 上的同名整数没有接管写入，赋值在实例字典中建立了 <code>size</code> 项。第二次读取时，实例字典优先于普通类属性，故输出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn></mrow><annotation encoding="application/x-tex">6</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">6</span></span></span></span>。</p>
+<p>错法：数据描述符的优先级不能让父类属性越过子类已有的同名定义。</p>
+</section>
+
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="ch03.html"><span class="dir">← 上一页</span><span class="ttl">函数与作用域</span></a><a class="next" href="ch05.html"><span class="dir">下一页 →</span><span class="ttl">文件与异常</span></a></nav>
+<nav class="vol-nav" aria-label="相邻各册"><a href="../04/index.html">← 上一册：册 04 程序设计基础</a><a href="../06/index.html">下一册：册 06 离散数学 →</a></nav>
+
+<footer class="site-footer"><span>底稿：《信息与计算科学学习成果包》《数学速通手册》 · 公式由 KaTeX 本地预渲染</span>
+<span><a href="../../about.html">关于本站</a> · <a href="../../search.html">全站搜索</a> · <a href="../../framework.html">框架速通</a></span></footer>
+
+</main>
+</div>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script defer src="../../assets/js/site.js"></script>
+</body>
+</html>
